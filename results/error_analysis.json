@@ -1,0 +1,2847 @@
+{
+  "development": {
+    "split": "development",
+    "comparison_sha256": "205ac99489267ec52382ed50e07bdcfc7022be47a89493d1cb6853d6408cc628",
+    "detector_sha256": "be41b1c764b31a55e70c20f11020f736cd6794d0a6f6a0da4ab21071ef7aec8b",
+    "analysis_kind": "post-hoc explanation; no retuning",
+    "metrics": {
+      "tp": 231,
+      "fp": 60,
+      "tn": 545,
+      "fn": 60,
+      "x_lines": 88,
+      "x_predicted_lines": 42,
+      "conflicting_lines": 1,
+      "conflicting_predicted_lines": 0,
+      "unlabeled_predicted_lines": 22,
+      "precision_labeled": 0.7938144329896907,
+      "recall_labeled": 0.7938144329896907,
+      "f1_labeled": 0.7938144329896907
+    },
+    "file_extensions": {
+      ".sh": 9,
+      ".yml": 10,
+      ".conf": 6,
+      ".example": 3,
+      ".json": 9,
+      ".py": 36,
+      "(no extension)": 5,
+      ".md": 5,
+      ".env": 1,
+      ".ppk": 1,
+      ".js": 55,
+      ".ini": 2,
+      ".c": 1,
+      ".cpp": 1,
+      ".go": 33,
+      ".markdown": 3,
+      ".sbt": 2,
+      ".scala": 19,
+      ".properties": 1,
+      ".rb": 28,
+      ".storyboard": 9,
+      ".php": 3,
+      ".pl": 3,
+      ".exs": 2,
+      ".erl": 4,
+      ".mk": 1,
+      ".rs": 1,
+      ".ts": 5,
+      ".html": 3
+    },
+    "annotated_T_F_lines": {
+      "F": 605,
+      "T": 291
+    },
+    "fp_trigger_groups": {
+      "config_assignment": 9,
+      "key_entropy": 10,
+      "assignment": 38,
+      "assignment + entropy": 3
+    },
+    "fp_annotation_categories": {
+      "Token": 12,
+      "Password": 21,
+      "Secret": 12,
+      "Key": 10,
+      "Auth:Token": 4,
+      "Password:Token": 1
+    },
+    "fn_annotation_categories": {
+      "Key": 8,
+      "Auth:Key": 1,
+      "Password": 22,
+      "SQL Password": 4,
+      "UUID": 7,
+      "Secret": 1,
+      "CMD Password:Password": 5,
+      "CMD Password:Key:Password": 1,
+      "Password:URL Credentials": 1,
+      "Auth": 9,
+      "Auth:Token:UUID": 1
+    },
+    "by_repository": {
+      "c2d95db7": {
+        "fp": 8,
+        "tn": 45,
+        "tp": 69,
+        "fn": 11
+      },
+      "0401c075": {
+        "tp": 3,
+        "tn": 26,
+        "fn": 5
+      },
+      "177cf0f9": {
+        "tn": 45,
+        "fp": 2,
+        "tp": 5,
+        "fn": 6
+      },
+      "07715e92": {
+        "tn": 60,
+        "fn": 1,
+        "tp": 11,
+        "fp": 1
+      },
+      "69d49010": {
+        "tn": 72,
+        "fp": 9,
+        "tp": 84,
+        "fn": 26
+      },
+      "c49fdc37": {
+        "tn": 52,
+        "fp": 4,
+        "tp": 6
+      },
+      "20b9d2a4": {
+        "tn": 77,
+        "fp": 9,
+        "tp": 3,
+        "fn": 5
+      },
+      "9abeea1b": {
+        "tn": 68,
+        "fn": 2,
+        "fp": 4
+      },
+      "80815938": {
+        "tn": 73,
+        "fp": 14,
+        "tp": 46
+      },
+      "87e029df": {
+        "tn": 27,
+        "fp": 9,
+        "tp": 4,
+        "fn": 4
+      }
+    },
+    "cases": [
+      {
+        "path": "data/c2d95db7/_/6ac3f79f.yml",
+        "line": 50,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/_/a3046da0.example",
+        "line": 852,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/_/a3046da0.example",
+        "line": 453,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/sample/conf/f7a7d349.env",
+        "line": 4,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Auth",
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/_/a3046da0.example",
+        "line": 439,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/conf/be5fd676.conf",
+        "line": 67,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/_/a3046da0.example",
+        "line": 936,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/conf/be5fd676.conf",
+        "line": 69,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/document/7ccdfb29.md",
+        "line": 1353,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/_/a3046da0.example",
+        "line": 697,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/_/a3046da0.example",
+        "line": 651,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/_/a3046da0.example",
+        "line": 673,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/_/a3046da0.example",
+        "line": 677,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/_/a3046da0.example",
+        "line": 695,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/docker/8e165a9d.sh",
+        "line": 372,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/conf/docker/init/e5b8b06d.sh",
+        "line": 9,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "SQL Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/docker/init/144e9765.sh",
+        "line": 9,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "SQL Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/docker/init/26876d81.sh",
+        "line": 9,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "SQL Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c2d95db7/docker/init/30730ae3.sh",
+        "line": 9,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "SQL Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/0401c075/test/src/6489c9cc.cpp",
+        "line": 186,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/0401c075/test/src/6489c9cc.cpp",
+        "line": 249,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/0401c075/test/src/6489c9cc.cpp",
+        "line": 250,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/0401c075/test/src/6489c9cc.cpp",
+        "line": 376,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/0401c075/test/src/6489c9cc.cpp",
+        "line": 377,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/177cf0f9/test/c13cba72.go",
+        "line": 63,
+        "outcome": "fp",
+        "trigger_methods": [
+          "key_entropy"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/177cf0f9/test/690e077f.go",
+        "line": 49,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/177cf0f9/test/conf/0b7f43aa.go",
+        "line": 210,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "UUID"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/177cf0f9/test/conf/c9373636.go",
+        "line": 76,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "UUID"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/177cf0f9/test/conf/c9373636.go",
+        "line": 106,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "UUID"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/177cf0f9/test/conf/c9373636.go",
+        "line": 271,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "UUID"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/177cf0f9/test/conf/c9373636.go",
+        "line": 327,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "UUID"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/177cf0f9/test/conf/cb994933.go",
+        "line": 33,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/07715e92/test/src/setting/0a16d4f2.scala",
+        "line": 13,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/07715e92/_/2a57a045.markdown",
+        "line": 23,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/50261f6e.py",
+        "line": 34,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/api/24cbbb32.py",
+        "line": 654,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/secret/api/057ca7ba.py",
+        "line": 42,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/e7bdc301.py",
+        "line": 20,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment",
+          "entropy"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/docker/1b7e760f",
+        "line": 14,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "CMD Password",
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/docker/1b7e760f",
+        "line": 16,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "CMD Password",
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/docker/1b7e760f",
+        "line": 10,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "CMD Password",
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/docker/1b7e760f",
+        "line": 8,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "CMD Password",
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/docker/1b7e760f",
+        "line": 11,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "CMD Password",
+          "Key",
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/docker/1b7e760f",
+        "line": 18,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "CMD Password",
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/util/85d52436.py",
+        "line": 236,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/util/85d52436.py",
+        "line": 248,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/util/85d52436.py",
+        "line": 234,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/e7bdc301.py",
+        "line": 21,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/util/85d52436.py",
+        "line": 241,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/5aad918a.py",
+        "line": 250,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/util/85d52436.py",
+        "line": 243,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/5aad918a.py",
+        "line": 269,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/5aad918a.py",
+        "line": 292,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/5aad918a.py",
+        "line": 319,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/5aad918a.py",
+        "line": 346,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/5aad918a.py",
+        "line": 374,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/api/24cbbb32.py",
+        "line": 679,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/util/85d52436.py",
+        "line": 257,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/50261f6e.py",
+        "line": 57,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/secret/api/057ca7ba.py",
+        "line": 53,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/secret/api/057ca7ba.py",
+        "line": 64,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/5aad918a.py",
+        "line": 403,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/util/85d52436.py",
+        "line": 279,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password",
+          "URL Credentials"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/5aad918a.py",
+        "line": 258,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/5aad918a.py",
+        "line": 277,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/5aad918a.py",
+        "line": 303,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/5aad918a.py",
+        "line": 329,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/5aad918a.py",
+        "line": 356,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/69d49010/test/5aad918a.py",
+        "line": 240,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c49fdc37/conf/locale/spec/68d37082.yml",
+        "line": 14,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c49fdc37/assets/vendor/bcdd1ef5.js",
+        "line": 4845,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c49fdc37/conf/spec/e5cb0875.rb",
+        "line": 30,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/c49fdc37/test/faff1af3.yml",
+        "line": 67,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/20b9d2a4/_/7def8d97.storyboard",
+        "line": 18,
+        "outcome": "fp",
+        "trigger_methods": [
+          "key_entropy"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/20b9d2a4/_/7c40b392.storyboard",
+        "line": 22,
+        "outcome": "fp",
+        "trigger_methods": [
+          "key_entropy"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/20b9d2a4/_/11a52a74.storyboard",
+        "line": 18,
+        "outcome": "fp",
+        "trigger_methods": [
+          "key_entropy"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/20b9d2a4/_/033f0d66.storyboard",
+        "line": 18,
+        "outcome": "fp",
+        "trigger_methods": [
+          "key_entropy"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/20b9d2a4/_/bd9982d1.storyboard",
+        "line": 22,
+        "outcome": "fp",
+        "trigger_methods": [
+          "key_entropy"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/20b9d2a4/_/fa00e97f.storyboard",
+        "line": 22,
+        "outcome": "fp",
+        "trigger_methods": [
+          "key_entropy"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/20b9d2a4/_/cea2025e.storyboard",
+        "line": 17,
+        "outcome": "fp",
+        "trigger_methods": [
+          "key_entropy"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/20b9d2a4/_/f0162a7f.storyboard",
+        "line": 17,
+        "outcome": "fp",
+        "trigger_methods": [
+          "key_entropy"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/20b9d2a4/_/7ef83a4b.storyboard",
+        "line": 18,
+        "outcome": "fp",
+        "trigger_methods": [
+          "key_entropy"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/20b9d2a4/_/2929473b.pl",
+        "line": 14,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/20b9d2a4/_/6bdcf0b9.pl",
+        "line": 14,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/20b9d2a4/_/6d322d26.pl",
+        "line": 14,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/20b9d2a4/src/resource/app/bb7ef4b3.yml",
+        "line": 6,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "UUID"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/20b9d2a4/src/resource/app/bb7ef4b3.yml",
+        "line": 4,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "UUID"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/9abeea1b/_/6ac3f79f.yml",
+        "line": 12,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/9abeea1b/_/6ac3f79f.yml",
+        "line": 10,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/9abeea1b/_/053150b6.json",
+        "line": 418,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/9abeea1b/_/053150b6.json",
+        "line": 3281,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/9abeea1b/_/053150b6.json",
+        "line": 4838,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Auth",
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/9abeea1b/_/99905145.json",
+        "line": 2479,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/80815938/test/server/modul/99aa1839.js",
+        "line": 236,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/80815938/test/server/modul/99aa1839.js",
+        "line": 286,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/80815938/test/server/modul/99aa1839.js",
+        "line": 305,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment",
+          "entropy"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/80815938/test/conf/server/modul/63d38edd.js",
+        "line": 708,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/80815938/test/conf/server/modul/63d38edd.js",
+        "line": 698,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/80815938/test/client/modul/ccfc9194.js",
+        "line": 30,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/80815938/_/dedb6c21.json",
+        "line": 17,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/80815938/client/modul/8a2fb73c.html",
+        "line": 18,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/80815938/test/server/modul/13e08bda.js",
+        "line": 902,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Password",
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/80815938/test/client/modul/f6916fde.js",
+        "line": 103,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment",
+          "entropy"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/80815938/test/client/modul/f6916fde.js",
+        "line": 80,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/80815938/test/conf/server/modul/63d38edd.js",
+        "line": 717,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/80815938/test/conf/server/modul/63d38edd.js",
+        "line": 726,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/80815938/test/client/modul/f6916fde.js",
+        "line": 163,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/87e029df/test/util/client/ee5ca20a.js",
+        "line": 26,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/87e029df/test/util/client/86549715.js",
+        "line": 22,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/87e029df/test/util/client/a5c553bb.js",
+        "line": 50,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/87e029df/test/util/17a6313f.js",
+        "line": 88,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Auth",
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/87e029df/test/conf/6f634e8e.ini",
+        "line": 5,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Auth",
+          "Token",
+          "UUID"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/87e029df/test/util/17a6313f.js",
+        "line": 99,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Auth",
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/87e029df/test/util/17a6313f.js",
+        "line": 160,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Auth",
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/87e029df/test/util/client/ee5ca20a.js",
+        "line": 34,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/87e029df/test/util/client/ee5ca20a.js",
+        "line": 43,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/87e029df/test/util/client/86549715.js",
+        "line": 30,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/87e029df/test/util/17a6313f.js",
+        "line": 123,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/87e029df/test/util/17a6313f.js",
+        "line": 145,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/87e029df/test/util/17a6313f.js",
+        "line": 151,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      }
+    ],
+    "caution": "Category describes dataset annotation; trigger group identifies matching detector rule, not verified semantic root cause. Category combinations are exact groups; each error counted once."
+  },
+  "evaluation": {
+    "split": "evaluation",
+    "comparison_sha256": "ec331b5a9d90f4dd6def0f9477a2aaea63714557f06cb1ac5a9ab9742f771571",
+    "detector_sha256": "be41b1c764b31a55e70c20f11020f736cd6794d0a6f6a0da4ab21071ef7aec8b",
+    "analysis_kind": "post-hoc explanation; no retuning",
+    "metrics": {
+      "tp": 21,
+      "fp": 86,
+      "tn": 1104,
+      "fn": 20,
+      "x_lines": 14,
+      "x_predicted_lines": 10,
+      "conflicting_lines": 0,
+      "conflicting_predicted_lines": 0,
+      "unlabeled_predicted_lines": 44,
+      "precision_labeled": 0.19626168224299065,
+      "recall_labeled": 0.5121951219512195,
+      "f1_labeled": 0.28378378378378377
+    },
+    "file_extensions": {
+      ".sql": 1,
+      ".java": 58,
+      ".yml": 11,
+      ".py": 12,
+      ".token": 1,
+      ".json": 3,
+      ".js": 19,
+      ".gradle": 3,
+      ".go": 110,
+      ".tmpl": 3,
+      ".build": 1,
+      ".ipynb": 4,
+      ".yaml": 8,
+      ".mod": 1,
+      ".sh": 2,
+      ".proto": 4,
+      ".txt": 1,
+      "(no extension)": 3,
+      ".md": 2,
+      ".vue": 1
+    },
+    "annotated_T_F_lines": {
+      "F": 1190,
+      "T": 41
+    },
+    "fp_trigger_groups": {
+      "config_assignment": 10,
+      "key_entropy": 5,
+      "url_password": 2,
+      "assignment": 67,
+      "entropy": 2
+    },
+    "fp_annotation_categories": {
+      "Token": 6,
+      "Auth:Key": 1,
+      "Key": 10,
+      "URL Credentials": 2,
+      "Secret": 53,
+      "API": 1,
+      "Auth:Token": 1,
+      "Auth": 10,
+      "Password": 2
+    },
+    "fn_annotation_categories": {
+      "BASE64 Private Key": 1,
+      "Token:UUID": 1,
+      "Google Multi": 4,
+      "Password": 6,
+      "SQL Password": 1,
+      "UUID": 5,
+      "API:Anthropic API Key:Key": 1,
+      "Key": 1
+    },
+    "by_repository": {
+      "d2926eb1": {
+        "tn": 83,
+        "fp": 4,
+        "fn": 1,
+        "tp": 3
+      },
+      "63800a10": {
+        "tn": 14,
+        "tp": 3,
+        "fn": 5
+      },
+      "75e7c64d": {
+        "tn": 47,
+        "tp": 4
+      },
+      "fa71ac83": {
+        "tn": 76,
+        "tp": 2,
+        "fn": 5
+      },
+      "4ac7004a": {
+        "tn": 6
+      },
+      "b82c1b9d": {
+        "fp": 5,
+        "fn": 2,
+        "tn": 10,
+        "tp": 3
+      },
+      "262e8107": {
+        "tn": 4,
+        "fn": 5
+      },
+      "fd501154": {
+        "tn": 804,
+        "fp": 77,
+        "tp": 5,
+        "fn": 1
+      },
+      "56a33894": {
+        "tn": 3,
+        "tp": 1
+      },
+      "369d561d": {
+        "tn": 57,
+        "fn": 1
+      }
+    },
+    "cases": [
+      {
+        "path": "data/d2926eb1/src/conf/resource/app/6631b0fe.yml",
+        "line": 84,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/d2926eb1/src/conf/resource/app/866297db.yml",
+        "line": 83,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/d2926eb1/src/sys/modul/c6a3159b.java",
+        "line": 168,
+        "outcome": "fp",
+        "trigger_methods": [
+          "key_entropy"
+        ],
+        "annotation_categories": [
+          "Auth",
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/d2926eb1/src/sys/modul/e5b9a6c8.java",
+        "line": 51,
+        "outcome": "fp",
+        "trigger_methods": [
+          "key_entropy"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/d2926eb1/_/038f6de7.sql",
+        "line": 745,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "BASE64 Private Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/63800a10/_/6ac3f79f.yml",
+        "line": 32,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Token",
+          "UUID"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/63800a10/test/secret/client/160d3634.json",
+        "line": 3,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Google Multi"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/63800a10/test/secret/client/160d3634.json",
+        "line": 4,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Google Multi"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/63800a10/test/secret/client/160d3634.json",
+        "line": 5,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Google Multi"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/63800a10/test/secret/client/160d3634.json",
+        "line": 7,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Google Multi"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fa71ac83/test/7593a72b.js",
+        "line": 18,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fa71ac83/test/a654b738.js",
+        "line": 144,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fa71ac83/conf/9aa3c9b2.js",
+        "line": 73,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fa71ac83/test/7593a72b.js",
+        "line": 230,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fa71ac83/test/7593a72b.js",
+        "line": 231,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/b82c1b9d/_/cc8dd8e7.go",
+        "line": 53,
+        "outcome": "fp",
+        "trigger_methods": [
+          "url_password"
+        ],
+        "annotation_categories": [
+          "URL Credentials"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/b82c1b9d/docker/14fa99bf.build",
+        "line": 25,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "SQL Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/b82c1b9d/test/opt/2fc06eaa.go",
+        "line": 20,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/b82c1b9d/internal/2950491b.go",
+        "line": 59,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/b82c1b9d/test/opt/2fc06eaa.go",
+        "line": 22,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/b82c1b9d/test/opt/2fc06eaa.go",
+        "line": 24,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/b82c1b9d/_/cc8dd8e7.go",
+        "line": 55,
+        "outcome": "fp",
+        "trigger_methods": [
+          "url_password"
+        ],
+        "annotation_categories": [
+          "URL Credentials"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/262e8107/_/31497014.ipynb",
+        "line": 33,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "UUID"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/262e8107/_/31497014.ipynb",
+        "line": 66,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "API",
+          "Anthropic API Key",
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/262e8107/_/31497014.ipynb",
+        "line": 166,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "UUID"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/262e8107/_/31497014.ipynb",
+        "line": 264,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "UUID"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/262e8107/_/31497014.ipynb",
+        "line": 297,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "UUID"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/42206d7b.go",
+        "line": 5849,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/security/spec/vendor/bbd193eb.go",
+        "line": 26,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "API"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/tool/api/client/vendor/018b61cc.go",
+        "line": 102,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Auth",
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/3a1d7907.go",
+        "line": 63,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/util/client/vendor/97a1e1c4.go",
+        "line": 36,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/util/client/vendor/97a1e1c4.go",
+        "line": 38,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/42206d7b.go",
+        "line": 5835,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/util/client/vendor/97a1e1c4.go",
+        "line": 40,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/42206d7b.go",
+        "line": 5844,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/42206d7b.go",
+        "line": 5783,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/42206d7b.go",
+        "line": 5832,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/42206d7b.go",
+        "line": 5775,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/pkg/api/kube/vendor/5bd285b8.go",
+        "line": 26,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/42206d7b.go",
+        "line": 5802,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/42206d7b.go",
+        "line": 5811,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/pkg/api/kube/vendor/802a4beb.go",
+        "line": 5008,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/42206d7b.go",
+        "line": 5853,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/42206d7b.go",
+        "line": 5821,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/util/pkg/f180d707.go",
+        "line": 19,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/pkg/api/server/vendor/ac9862e1.yaml",
+        "line": 81,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/kube/663cd11b.yaml",
+        "line": 72,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/_/17df05fd.yaml",
+        "line": 39,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/_/be6728fa.yaml",
+        "line": 40,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/_/a64af0cd.yaml",
+        "line": 49,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/_/a64af0cd.yaml",
+        "line": 52,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/server/57fd727e.yaml",
+        "line": 109,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 88,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 91,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 126,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 127,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 128,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 129,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 142,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 164,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 165,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 192,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 551,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 718,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 861,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 1643,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 1824,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 1998,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 2176,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 2177,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 2290,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 2441,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 2458,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/pkg/api/kube/vendor/802a4beb.go",
+        "line": 4972,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/pkg/api/kube/vendor/802a4beb.go",
+        "line": 4980,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/pkg/api/kube/vendor/802a4beb.go",
+        "line": 4999,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/pkg/api/kube/vendor/802a4beb.go",
+        "line": 5018,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/pkg/api/kube/vendor/802a4beb.go",
+        "line": 5029,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/pkg/api/kube/vendor/802a4beb.go",
+        "line": 5032,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/pkg/api/kube/vendor/802a4beb.go",
+        "line": 5042,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/pkg/api/kube/vendor/802a4beb.go",
+        "line": 5047,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/pkg/api/kube/vendor/802a4beb.go",
+        "line": 5051,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/kube/663cd11b.yaml",
+        "line": 75,
+        "outcome": "fp",
+        "trigger_methods": [
+          "config_assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/3a1d7907.go",
+        "line": 83,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/5f531002.go",
+        "line": 42,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 100,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 178,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 179,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 204,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 731,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 880,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 1840,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Auth"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 2016,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 2303,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/42206d7b.go",
+        "line": 3040,
+        "outcome": "fp",
+        "trigger_methods": [
+          "entropy"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 574,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 2124,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Secret"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/internal/server/vendor/etc/a832680d.go",
+        "line": 57,
+        "outcome": "fp",
+        "trigger_methods": [
+          "entropy"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/conf/rest/client/vendor/7dce9e3f.go",
+        "line": 187,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Password"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/pkg/api/server/vendor/ac9862e1.yaml",
+        "line": 18,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "UUID"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 1166,
+        "outcome": "fp",
+        "trigger_methods": [
+          "key_entropy"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 2332,
+        "outcome": "fp",
+        "trigger_methods": [
+          "key_entropy"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/api/vendor/2fcc1f89.go",
+        "line": 2357,
+        "outcome": "fp",
+        "trigger_methods": [
+          "key_entropy"
+        ],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/fd501154/conf/rest/client/vendor/7dce9e3f.go",
+        "line": 190,
+        "outcome": "fp",
+        "trigger_methods": [
+          "assignment"
+        ],
+        "annotation_categories": [
+          "Token"
+        ],
+        "skipped_file": false
+      },
+      {
+        "path": "data/369d561d/src/aa37a9b2.java",
+        "line": 30,
+        "outcome": "fn",
+        "trigger_methods": [],
+        "annotation_categories": [
+          "Key"
+        ],
+        "skipped_file": false
+      }
+    ],
+    "caution": "Category describes dataset annotation; trigger group identifies matching detector rule, not verified semantic root cause. Category combinations are exact groups; each error counted once."
+  }
+}

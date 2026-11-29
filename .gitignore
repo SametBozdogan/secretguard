@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+
+# Local tool environments and binaries
+.venv/
+.tools/
+.work-docs/
+.claude/
+.codex/
+
+# Datasets and generated AI samples (not redistributed)
+data/external/
+data/ai_experiment/
+
+# Unrelated folders/files in this workspace (not part of SecretGuard)
+arXivisual-main/
+arXivisual-pdf.zip
+NVIDIA Corporation/
+.work-hmac-lesson/
+Intro_to_Cyber_Security.pdf
+Ekran görüntüsü*.png
+docs/handoff/
+docs/CLAUDE_HANDOFF_AUDIT.json
+
+# Results are masked (path/line/rule only, value "[REDACTED]"); checked before commit.
+results/*
+!results/*.json
+!results/ui_checks/

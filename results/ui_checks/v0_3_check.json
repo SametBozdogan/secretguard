@@ -1,0 +1,22 @@
+{
+  "version": "0.3.0",
+  "browser_verified": [
+    "new 736-file comparison",
+    "AI remeasurement"
+  ],
+  "downloads": [
+    {
+      "file": "secretguard_comparison (1).csv",
+      "rows": 8,
+      "sha256": "a16f8cdfb31ef4ed218dadf2c495707e69431746597e584796a16ec18164c03a",
+      "passed": true
+    },
+    {
+      "file": "secretguard_ai_comparison (1).csv",
+      "rows": 5,
+      "sha256": "4f7962e085a33d9bad3f5ce7e5f32aa376229f7841da9ec3e28eb43ff0b9c427",
+      "passed": true
+    }
+  ],
+  "unit_tests_passed": 40
+}

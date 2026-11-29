@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-11-29T20:27:43.630473+00:00",
+  "secretguard_version": "0.5.0",
+  "hashes": {
+    "secretguard/__init__.py": "b2a49ef4a1a7ceb8b737707dc12afce4395d54da7031d74c5b71c963af20b236",
+    "secretguard/scanner.py": "5001c2877a2ca17df9b23311547ed3acd69df098d79e55f39cb68c0caf7d5a60",
+    "secretguard/benchmark.py": "5848c2bfbab57c0866e37f47140a13fa17ed29960516819e43a88e59bdebe7e5",
+    "secretguard/compare.py": "dc0bd5a80c59408dbf24bf3c4ab365343ee46db6c9c323048ed225abc1db1271",
+    "secretguard/supplement.py": "83de1f81e95ee363cc30f79daf02fb8d6afb068be2a7d85b90138a65576d6601",
+    "secretguard/final_eval.py": "e0b439db87ca5089b3539d2246ffb7ff80c0d2366f77c19dfad3da4d5b2f3434",
+    "experiments/frozen_v0_4_scanner.py": "484cdce4ae1b50c2f4eaa18d5ff0658c5eb3d25632a89317787472e8281505cf",
+    ".tools/gitleaks.exe": "17157e2ee8b76fc8b1d8bee607a250e34b8a8023c8bc81822d4b5ee4d78fcb7c",
+    ".venv/Scripts/detect-secrets.exe": "58b15bfa0b6c6a421cad60929a0eb3bd5b8d8deccb5aa507b779ff0e509f0739",
+    "experiments/creddata_final_manifest.json": "7710629c5ca65f2604e12c8dfb1d66a63755da85483e608f4ac8f22fbde719dc"
+  },
+  "policy": "v0.5 frozen after development-only tuning on 40 observed repos. Compare v0.4 and v0.5 with Gitleaks and detect-secrets on identical new inputs. One run; no tuning after it."
+}

@@ -1,0 +1,1414 @@
+{
+  "status": "complete",
+  "split": "evaluation",
+  "evaluation_split_scanned": true,
+  "manifest_sha256": "7542f0eededd5bf65eb27c1a6d5b91390a752d0a88719b37b8cf595e2e5b35d8",
+  "creddata_commit": "01e3d135a90f46c9a7965683b24a05d12e136b33",
+  "secretguard": {
+    "status": "heldout_evaluation",
+    "secretguard_version": "0.4.0",
+    "creddata_commit": "01e3d135a90f46c9a7965683b24a05d12e136b33",
+    "scoring_unit": "unique annotated file/line",
+    "scanned_files": 172,
+    "skipped_files": [],
+    "unscanned_annotated_lines": 0,
+    "coverage_policy": "Skipped files remain in denominators; missing T predictions count as FN",
+    "evaluation_split_scanned": true,
+    "settings": {
+      "entropy_threshold": 4.0,
+      "entropy_min_length": 20,
+      "entropy_max_length": 256,
+      "max_file_bytes": 1000000,
+      "generic_key_min_length": 16,
+      "generic_key_min_entropy": 3.5,
+      "filtered_entropy_requires_secret_context": true
+    },
+    "modes": {
+      "regex": {
+        "tp": 58,
+        "fp": 42,
+        "tn": 344,
+        "fn": 110,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 69,
+        "precision_labeled": 0.58,
+        "recall_labeled": 0.34523809523809523,
+        "f1_labeled": 0.43283582089552236,
+        "findings": 212,
+        "predicted_lines": 211,
+        "seconds": 0.685
+      },
+      "regex_entropy": {
+        "tp": 81,
+        "fp": 53,
+        "tn": 333,
+        "fn": 87,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 412,
+        "precision_labeled": 0.6044776119402985,
+        "recall_labeled": 0.48214285714285715,
+        "f1_labeled": 0.5364238410596026,
+        "findings": 603,
+        "predicted_lines": 588,
+        "seconds": 0.7613
+      },
+      "filtered": {
+        "tp": 71,
+        "fp": 40,
+        "tn": 346,
+        "fn": 97,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 67,
+        "precision_labeled": 0.6396396396396397,
+        "recall_labeled": 0.4226190476190476,
+        "f1_labeled": 0.5089605734767025,
+        "findings": 220,
+        "predicted_lines": 220,
+        "seconds": 0.7695
+      }
+    },
+    "detector_sha256": "484cdce4ae1b50c2f4eaa18d5ff0658c5eb3d25632a89317787472e8281505cf"
+  },
+  "input_files": 172,
+  "input_bytes": 2877227,
+  "external_tools": {
+    "gitleaks": {
+      "status": "complete",
+      "version": "8.30.1",
+      "executable_sha256": "17157e2ee8b76fc8b1d8bee607a250e34b8a8023c8bc81822d4b5ee4d78fcb7c",
+      "arguments": [
+        "dir",
+        ".",
+        "--exit-code",
+        "0",
+        "--redact=100",
+        "--report-format",
+        "json",
+        "--report-path",
+        "<temporary-report>",
+        "--no-banner",
+        "--no-color"
+      ],
+      "seconds": 0.4964,
+      "metrics": {
+        "tp": 38,
+        "fp": 4,
+        "tn": 382,
+        "fn": 130,
+        "x_lines": 45,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 3,
+        "precision_labeled": 0.9047619047619048,
+        "recall_labeled": 0.2261904761904762,
+        "f1_labeled": 0.3619047619047619
+      },
+      "findings_count": 45,
+      "predicted_lines": 45,
+      "findings": [
+        {
+          "path": "data/4f40bf46/app/3b3ed452.json",
+          "line": 32,
+          "end_line": 32,
+          "rule": "gcp-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4f40bf46/app/601b257a.json",
+          "line": 32,
+          "end_line": 32,
+          "rule": "gcp-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4f40bf46/app/0c8dd11e.json",
+          "line": 32,
+          "end_line": 32,
+          "rule": "gcp-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4f40bf46/app/0c8dd11e.json",
+          "line": 76,
+          "end_line": 76,
+          "rule": "gcp-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4f40bf46/app/34c598c9.json",
+          "line": 32,
+          "end_line": 32,
+          "rule": "gcp-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4f40bf46/app/34c598c9.json",
+          "line": 76,
+          "end_line": 76,
+          "rule": "gcp-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/73ae7ce6/_/563dafbd.md",
+          "line": 11,
+          "end_line": 11,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/73ae7ce6/src/3ed6d708.java",
+          "line": 24,
+          "end_line": 24,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/73ae7ce6/_/29b0e54f.md",
+          "line": 133,
+          "end_line": 133,
+          "rule": "jwt",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/73ae7ce6/src/96ed48e5.java",
+          "line": 26,
+          "end_line": 26,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/73ae7ce6/test/src/template/0226af4f.java",
+          "line": 32,
+          "end_line": 32,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f499d55/docs/b346f284.json",
+          "line": 2,
+          "end_line": 2,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/bf09b9d0.py",
+          "line": 38,
+          "end_line": 38,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/bf09b9d0.py",
+          "line": 51,
+          "end_line": 51,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/bf09b9d0.py",
+          "line": 65,
+          "end_line": 65,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/bf09b9d0.py",
+          "line": 80,
+          "end_line": 80,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/73ae7ce6/_/13d90538.md",
+          "line": 73,
+          "end_line": 73,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/73ae7ce6/_/13d90538.md",
+          "line": 74,
+          "end_line": 74,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/73ae7ce6/_/13d90538.md",
+          "line": 215,
+          "end_line": 215,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/73ae7ce6/_/13d90538.md",
+          "line": 216,
+          "end_line": 216,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/73ae7ce6/_/13d90538.md",
+          "line": 255,
+          "end_line": 255,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/5aefaef8/api/54ad8eef.md",
+          "line": 1531,
+          "end_line": 1531,
+          "rule": "curl-auth-header",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 80,
+          "end_line": 80,
+          "rule": "twitch-api-token",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 81,
+          "end_line": 81,
+          "rule": "twitch-api-token",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 38,
+          "end_line": 38,
+          "rule": "linkedin-client-id",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 17,
+          "end_line": 17,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 21,
+          "end_line": 21,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 27,
+          "end_line": 27,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 30,
+          "end_line": 30,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 36,
+          "end_line": 36,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 41,
+          "end_line": 41,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 44,
+          "end_line": 44,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 47,
+          "end_line": 47,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 49,
+          "end_line": 49,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 50,
+          "end_line": 50,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 53,
+          "end_line": 53,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 57,
+          "end_line": 57,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 62,
+          "end_line": 62,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 64,
+          "end_line": 64,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 67,
+          "end_line": 67,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 24,
+          "end_line": 24,
+          "rule": "facebook-secret",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 46,
+          "end_line": 46,
+          "rule": "stripe-access-token",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 32,
+          "end_line": 32,
+          "rule": "twitter-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 33,
+          "end_line": 33,
+          "rule": "twitter-api-secret",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 39,
+          "end_line": 39,
+          "rule": "linkedin-client-secret",
+          "masked_value": "[REDACTED]"
+        }
+      ],
+      "configuration": {}
+    },
+    "detect-secrets": {
+      "status": "complete",
+      "version": "1.5.0",
+      "executable_sha256": "58b15bfa0b6c6a421cad60929a0eb3bd5b8d8deccb5aa507b779ff0e509f0739",
+      "arguments": [
+        "scan",
+        ".",
+        "--all-files",
+        "--no-verify"
+      ],
+      "seconds": 1.7494,
+      "metrics": {
+        "tp": 16,
+        "fp": 7,
+        "tn": 379,
+        "fn": 152,
+        "x_lines": 45,
+        "x_predicted_lines": 12,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 1,
+        "unlabeled_predicted_lines": 13,
+        "precision_labeled": 0.6956521739130435,
+        "recall_labeled": 0.09523809523809523,
+        "f1_labeled": 0.16753926701570682
+      },
+      "findings_count": 51,
+      "predicted_lines": 49,
+      "findings": [
+        {
+          "path": "data/31423103/_/a3046da0.example",
+          "line": 43,
+          "end_line": 43,
+          "rule": "Twilio API Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/api/96080942.pug",
+          "line": 96,
+          "end_line": 96,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/31423103/api/96080942.pug",
+          "line": 117,
+          "end_line": 117,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/3d4074a9/test/024dd9d2.json",
+          "line": 43,
+          "end_line": 43,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/3d4074a9/test/024dd9d2.json",
+          "line": 136,
+          "end_line": 136,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/3d4074a9/test/024dd9d2.json",
+          "line": 167,
+          "end_line": 167,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/3d4074a9/test/024dd9d2.json",
+          "line": 229,
+          "end_line": 229,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/3d4074a9/test/b5a008bd.json",
+          "line": 56,
+          "end_line": 56,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/3d4074a9/test/d8a21666.json",
+          "line": 43,
+          "end_line": 43,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/3d4074a9/test/d8a21666.json",
+          "line": 75,
+          "end_line": 75,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/3d4074a9/test/d8a21666.json",
+          "line": 94,
+          "end_line": 94,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/41d10ede/_/7f6b49c0.txt",
+          "line": 8,
+          "end_line": 8,
+          "rule": "Basic Auth Credentials",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/41d10ede/_/86910f2a.py",
+          "line": 507,
+          "end_line": 507,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/41d10ede/_/b803fcb7.yml",
+          "line": 21,
+          "end_line": 21,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/41d10ede/_/b803fcb7.yml",
+          "line": 51,
+          "end_line": 51,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4f40bf46/app/0c8dd11e.json",
+          "line": 22,
+          "end_line": 22,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4f40bf46/app/0c8dd11e.json",
+          "line": 32,
+          "end_line": 32,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4f40bf46/app/0c8dd11e.json",
+          "line": 76,
+          "end_line": 76,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4f40bf46/app/34c598c9.json",
+          "line": 22,
+          "end_line": 22,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4f40bf46/app/34c598c9.json",
+          "line": 32,
+          "end_line": 32,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4f40bf46/app/34c598c9.json",
+          "line": 76,
+          "end_line": 76,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4f40bf46/app/3b3ed452.json",
+          "line": 22,
+          "end_line": 22,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4f40bf46/app/3b3ed452.json",
+          "line": 32,
+          "end_line": 32,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4f40bf46/app/601b257a.json",
+          "line": 22,
+          "end_line": 22,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4f40bf46/app/601b257a.json",
+          "line": 32,
+          "end_line": 32,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f499d55/_/bdb48f4b.yml",
+          "line": 71,
+          "end_line": 71,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f499d55/_/bdb48f4b.yml",
+          "line": 119,
+          "end_line": 119,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f499d55/_/bdb48f4b.yml",
+          "line": 122,
+          "end_line": 122,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f499d55/_/d9cfa760.libsonnet",
+          "line": 12,
+          "end_line": 12,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f499d55/docs/b346f284.json",
+          "line": 2,
+          "end_line": 2,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f499d55/docs/b346f284.json",
+          "line": 2,
+          "end_line": 2,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/_/b0d2dadb.py",
+          "line": 16,
+          "end_line": 16,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/04efabc2.py",
+          "line": 41,
+          "end_line": 41,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/2500680f.yml",
+          "line": 47,
+          "end_line": 47,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/2500680f.yml",
+          "line": 77,
+          "end_line": 77,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/3d28ff04.py",
+          "line": 77,
+          "end_line": 77,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/679c762b.py",
+          "line": 33,
+          "end_line": 33,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/69b1505a.py",
+          "line": 48,
+          "end_line": 48,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/69b1505a.py",
+          "line": 163,
+          "end_line": 163,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/8d49e17e.py",
+          "line": 15,
+          "end_line": 15,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/8d49e17e.py",
+          "line": 119,
+          "end_line": 119,
+          "rule": "Basic Auth Credentials",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/bf09b9d0.py",
+          "line": 38,
+          "end_line": 38,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/fixture/98820402.json",
+          "line": 5,
+          "end_line": 5,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/fixture/98820402.json",
+          "line": 23,
+          "end_line": 23,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/fixture/98820402.json",
+          "line": 41,
+          "end_line": 41,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9069e3a1/test/setting/5bc1f1a7.py",
+          "line": 4,
+          "end_line": 4,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/92faccc6/docs/c5175610.md",
+          "line": 74,
+          "end_line": 74,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/92faccc6/src/sample/ffb492dd.kt",
+          "line": 71,
+          "end_line": 71,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/92faccc6/src/sample/ffb492dd.kt",
+          "line": 71,
+          "end_line": 71,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/bd7bcb9d/src/f9ec6325.cs",
+          "line": 52,
+          "end_line": 52,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/bd7bcb9d/test/559b517e.cs",
+          "line": 96,
+          "end_line": 96,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        }
+      ],
+      "configuration": {
+        "plugins_used": [
+          {
+            "name": "ArtifactoryDetector"
+          },
+          {
+            "name": "AWSKeyDetector"
+          },
+          {
+            "name": "AzureStorageKeyDetector"
+          },
+          {
+            "name": "Base64HighEntropyString",
+            "limit": 4.5
+          },
+          {
+            "name": "BasicAuthDetector"
+          },
+          {
+            "name": "CloudantDetector"
+          },
+          {
+            "name": "DiscordBotTokenDetector"
+          },
+          {
+            "name": "GitHubTokenDetector"
+          },
+          {
+            "name": "GitLabTokenDetector"
+          },
+          {
+            "name": "HexHighEntropyString",
+            "limit": 3.0
+          },
+          {
+            "name": "IbmCloudIamDetector"
+          },
+          {
+            "name": "IbmCosHmacDetector"
+          },
+          {
+            "name": "IPPublicDetector"
+          },
+          {
+            "name": "JwtTokenDetector"
+          },
+          {
+            "name": "KeywordDetector",
+            "keyword_exclude": ""
+          },
+          {
+            "name": "MailchimpDetector"
+          },
+          {
+            "name": "NpmDetector"
+          },
+          {
+            "name": "OpenAIDetector"
+          },
+          {
+            "name": "PrivateKeyDetector"
+          },
+          {
+            "name": "PypiTokenDetector"
+          },
+          {
+            "name": "SendGridDetector"
+          },
+          {
+            "name": "SlackDetector"
+          },
+          {
+            "name": "SoftlayerDetector"
+          },
+          {
+            "name": "SquareOAuthDetector"
+          },
+          {
+            "name": "StripeDetector"
+          },
+          {
+            "name": "TelegramBotTokenDetector"
+          },
+          {
+            "name": "TwilioKeyDetector"
+          }
+        ],
+        "filters_used": [
+          {
+            "path": "detect_secrets.filters.allowlist.is_line_allowlisted"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_indirect_reference"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_likely_id_string"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_lock_file"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_not_alphanumeric_string"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_potential_uuid"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_prefixed_with_dollar_sign"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_sequential_string"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_swagger_file"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_templated_secret"
+          }
+        ]
+      }
+    }
+  },
+  "notes": [
+    "Metrics concern annotated T/F lines only; unlabeled and X findings are separate.",
+    "Multiline ranges are expanded as reported by each tool. A header-only private-key report does not cover body lines.",
+    "Files are presented equally; tool-specific internal filters may still skip content. Successful exit is not proof every byte was inspected."
+  ],
+  "runner_sha256": "dc0bd5a80c59408dbf24bf3c4ab365343ee46db6c9c323048ed225abc1db1271",
+  "scoring_sha256": "5848c2bfbab57c0866e37f47140a13fa17ed29960516819e43a88e59bdebe7e5",
+  "previous_version_same_inputs": {
+    "status": "heldout_evaluation",
+    "secretguard_version": "0.3.0",
+    "creddata_commit": "01e3d135a90f46c9a7965683b24a05d12e136b33",
+    "scoring_unit": "unique annotated file/line",
+    "scanned_files": 172,
+    "skipped_files": [],
+    "unscanned_annotated_lines": 0,
+    "coverage_policy": "Skipped files remain in denominators; missing T predictions count as FN",
+    "evaluation_split_scanned": true,
+    "settings": {
+      "entropy_threshold": 4.0,
+      "entropy_min_length": 20,
+      "entropy_max_length": 256,
+      "max_file_bytes": 1000000,
+      "generic_key_min_length": 16,
+      "generic_key_min_entropy": 3.5,
+      "filtered_entropy_requires_secret_context": true
+    },
+    "modes": {
+      "regex": {
+        "tp": 46,
+        "fp": 39,
+        "tn": 347,
+        "fn": 122,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 59,
+        "precision_labeled": 0.5411764705882353,
+        "recall_labeled": 0.27380952380952384,
+        "f1_labeled": 0.36363636363636365,
+        "findings": 187,
+        "predicted_lines": 186,
+        "seconds": 0.5995
+      },
+      "regex_entropy": {
+        "tp": 69,
+        "fp": 50,
+        "tn": 336,
+        "fn": 99,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 402,
+        "precision_labeled": 0.5798319327731093,
+        "recall_labeled": 0.4107142857142857,
+        "f1_labeled": 0.4808362369337979,
+        "findings": 578,
+        "predicted_lines": 563,
+        "seconds": 0.6362
+      },
+      "filtered": {
+        "tp": 59,
+        "fp": 37,
+        "tn": 349,
+        "fn": 109,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 60,
+        "precision_labeled": 0.6145833333333334,
+        "recall_labeled": 0.35119047619047616,
+        "f1_labeled": 0.44696969696969696,
+        "findings": 198,
+        "predicted_lines": 198,
+        "seconds": 0.633
+      }
+    }
+  },
+  "current_settings": {
+    "plaintext_config_suffixes_added": [
+      ".cnf",
+      ".txt",
+      ".md",
+      ".markdown",
+      ".npmrc"
+    ],
+    "crypto_context_lines_each_side": 8,
+    "crypto_hex_length_range": [
+      10,
+      512
+    ],
+    "filtered_crypto_hex_min_entropy": 3.0,
+    "auth_validation": "Basic requires decoded nonempty user:password; Bearer literal only",
+    "jwt_validation": "JSON-object header/payload and non-none alg; no signature or account verification"
+  },
+  "freeze_sha256": "3c68a34c7f0c32226fc1999dbacb14cdcba29b114ed24b0db9dde1d002702655",
+  "completed_at": "2026-11-17T12:21:31.549135+00:00",
+  "supplementary_views": {
+    "0.3.0 regex": {
+      "pem_blocks": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": null,
+        "recall_labeled": null,
+        "f1_labeled": null
+      },
+      "non_pem_lines": {
+        "tp": 46,
+        "fp": 39,
+        "tn": 347,
+        "fn": 122,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 59,
+        "precision_labeled": 0.5411764705882353,
+        "recall_labeled": 0.27380952380952384,
+        "f1_labeled": 0.36363636363636365
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 46,
+        "fp": 39,
+        "tn": 347,
+        "fn": 122,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 59,
+        "precision_labeled": 0.5411764705882353,
+        "recall_labeled": 0.27380952380952384,
+        "f1_labeled": 0.36363636363636365
+      },
+      "pem_annotation_blocks": 0,
+      "pem_annotation_lines": 0
+    },
+    "0.3.0 regex_entropy": {
+      "pem_blocks": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": null,
+        "recall_labeled": null,
+        "f1_labeled": null
+      },
+      "non_pem_lines": {
+        "tp": 69,
+        "fp": 50,
+        "tn": 336,
+        "fn": 99,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 402,
+        "precision_labeled": 0.5798319327731093,
+        "recall_labeled": 0.4107142857142857,
+        "f1_labeled": 0.4808362369337979
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 69,
+        "fp": 50,
+        "tn": 336,
+        "fn": 99,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 402,
+        "precision_labeled": 0.5798319327731093,
+        "recall_labeled": 0.4107142857142857,
+        "f1_labeled": 0.4808362369337979
+      },
+      "pem_annotation_blocks": 0,
+      "pem_annotation_lines": 0
+    },
+    "0.3.0 filtered": {
+      "pem_blocks": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": null,
+        "recall_labeled": null,
+        "f1_labeled": null
+      },
+      "non_pem_lines": {
+        "tp": 59,
+        "fp": 37,
+        "tn": 349,
+        "fn": 109,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 60,
+        "precision_labeled": 0.6145833333333334,
+        "recall_labeled": 0.35119047619047616,
+        "f1_labeled": 0.44696969696969696
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 59,
+        "fp": 37,
+        "tn": 349,
+        "fn": 109,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 60,
+        "precision_labeled": 0.6145833333333334,
+        "recall_labeled": 0.35119047619047616,
+        "f1_labeled": 0.44696969696969696
+      },
+      "pem_annotation_blocks": 0,
+      "pem_annotation_lines": 0
+    },
+    "0.4.0 regex": {
+      "pem_blocks": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": null,
+        "recall_labeled": null,
+        "f1_labeled": null
+      },
+      "non_pem_lines": {
+        "tp": 58,
+        "fp": 42,
+        "tn": 344,
+        "fn": 110,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 69,
+        "precision_labeled": 0.58,
+        "recall_labeled": 0.34523809523809523,
+        "f1_labeled": 0.43283582089552236
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 58,
+        "fp": 42,
+        "tn": 344,
+        "fn": 110,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 69,
+        "precision_labeled": 0.58,
+        "recall_labeled": 0.34523809523809523,
+        "f1_labeled": 0.43283582089552236
+      },
+      "pem_annotation_blocks": 0,
+      "pem_annotation_lines": 0
+    },
+    "0.4.0 regex_entropy": {
+      "pem_blocks": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": null,
+        "recall_labeled": null,
+        "f1_labeled": null
+      },
+      "non_pem_lines": {
+        "tp": 81,
+        "fp": 53,
+        "tn": 333,
+        "fn": 87,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 412,
+        "precision_labeled": 0.6044776119402985,
+        "recall_labeled": 0.48214285714285715,
+        "f1_labeled": 0.5364238410596026
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 81,
+        "fp": 53,
+        "tn": 333,
+        "fn": 87,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 412,
+        "precision_labeled": 0.6044776119402985,
+        "recall_labeled": 0.48214285714285715,
+        "f1_labeled": 0.5364238410596026
+      },
+      "pem_annotation_blocks": 0,
+      "pem_annotation_lines": 0
+    },
+    "0.4.0 filtered": {
+      "pem_blocks": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": null,
+        "recall_labeled": null,
+        "f1_labeled": null
+      },
+      "non_pem_lines": {
+        "tp": 71,
+        "fp": 40,
+        "tn": 346,
+        "fn": 97,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 67,
+        "precision_labeled": 0.6396396396396397,
+        "recall_labeled": 0.4226190476190476,
+        "f1_labeled": 0.5089605734767025
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 71,
+        "fp": 40,
+        "tn": 346,
+        "fn": 97,
+        "x_lines": 45,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 67,
+        "precision_labeled": 0.6396396396396397,
+        "recall_labeled": 0.4226190476190476,
+        "f1_labeled": 0.5089605734767025
+      },
+      "pem_annotation_blocks": 0,
+      "pem_annotation_lines": 0
+    },
+    "gitleaks": {
+      "pem_blocks": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": null,
+        "recall_labeled": null,
+        "f1_labeled": null
+      },
+      "non_pem_lines": {
+        "tp": 38,
+        "fp": 4,
+        "tn": 382,
+        "fn": 130,
+        "x_lines": 45,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 3,
+        "precision_labeled": 0.9047619047619048,
+        "recall_labeled": 0.2261904761904762,
+        "f1_labeled": 0.3619047619047619
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 38,
+        "fp": 4,
+        "tn": 382,
+        "fn": 130,
+        "x_lines": 45,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 3,
+        "precision_labeled": 0.9047619047619048,
+        "recall_labeled": 0.2261904761904762,
+        "f1_labeled": 0.3619047619047619
+      },
+      "pem_annotation_blocks": 0,
+      "pem_annotation_lines": 0
+    },
+    "detect-secrets": {
+      "pem_blocks": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": null,
+        "recall_labeled": null,
+        "f1_labeled": null
+      },
+      "non_pem_lines": {
+        "tp": 16,
+        "fp": 7,
+        "tn": 379,
+        "fn": 152,
+        "x_lines": 45,
+        "x_predicted_lines": 12,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 1,
+        "unlabeled_predicted_lines": 13,
+        "precision_labeled": 0.6956521739130435,
+        "recall_labeled": 0.09523809523809523,
+        "f1_labeled": 0.16753926701570682
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 16,
+        "fp": 7,
+        "tn": 379,
+        "fn": 152,
+        "x_lines": 45,
+        "x_predicted_lines": 12,
+        "conflicting_lines": 2,
+        "conflicting_predicted_lines": 1,
+        "unlabeled_predicted_lines": 13,
+        "precision_labeled": 0.6956521739130435,
+        "recall_labeled": 0.09523809523809523,
+        "f1_labeled": 0.16753926701570682
+      },
+      "pem_annotation_blocks": 0,
+      "pem_annotation_lines": 0
+    }
+  }
+}

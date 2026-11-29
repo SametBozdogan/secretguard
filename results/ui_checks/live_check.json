@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-17",
+  "method": "Real browser button clicks, completed downloads, then local JSON/CSV parsing",
+  "demo": {
+    "files": 1,
+    "findings": 1,
+    "skipped": 0,
+    "line": 2,
+    "masked": true
+  },
+  "screens_verified": [
+    "folder scan",
+    "heldout comparison",
+    "AI comparison"
+  ],
+  "downloads": [
+    {
+      "filename": "secretguard_scan.json",
+      "bytes": 450,
+      "rows": 1,
+      "utf8_valid": true,
+      "utf8_bom": false,
+      "sha256": "0b889e7e7970c5844d6824f8f9422eb002ba7340b8c256342ef12ed99740cba2",
+      "passed": true
+    },
+    {
+      "filename": "secretguard_findings.csv",
+      "bytes": 171,
+      "rows": 1,
+      "utf8_valid": true,
+      "utf8_bom": true,
+      "sha256": "7324e43d3f4bf9b0d485e75162481ece87d9198d52ba61559c716e7661a22880",
+      "passed": true
+    },
+    {
+      "filename": "secretguard_comparison.csv",
+      "bytes": 337,
+      "rows": 5,
+      "utf8_valid": true,
+      "utf8_bom": true,
+      "sha256": "ea0bb6c9a7efb35cbbe4a6f9854ae39f3cf6b2acbac8d78bbeafdfc52399f93e",
+      "passed": true
+    },
+    {
+      "filename": "secretguard_ai_comparison.csv",
+      "bytes": 340,
+      "rows": 5,
+      "utf8_valid": true,
+      "utf8_bom": true,
+      "sha256": "bd4a31b2e19772d388181298a037ae878b803bf9950122e9167e97e1e18c781a",
+      "passed": true
+    }
+  ]
+}

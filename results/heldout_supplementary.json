@@ -1,0 +1,243 @@
+{
+  "split": "evaluation",
+  "evaluation_split_scanned": true,
+  "comparison_sha256": "ec331b5a9d90f4dd6def0f9477a2aaea63714557f06cb1ac5a9ab9742f771571",
+  "manifest_sha256": "14f4d27cd23db98f4ec96b4b4fc589e3745fdf5562b6f42d5ae36bcb697f4dfe",
+  "supplement_code_sha256": "83de1f81e95ee363cc30f79daf02fb8d6afb068be2a7d85b90138a65576d6601",
+  "secretguard_skipped_paths": [
+    "data/fd501154/api/vendor/5d0acafa.go"
+  ],
+  "policy": "Unique PEM annotation ranges become one unit; any predicted line overlapping the block detects it. Other units remain unique file/line, not individual credentials. Conflicting labels excluded.",
+  "tools": {
+    "SecretGuard regex": {
+      "pem_blocks": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": null,
+        "recall_labeled": null,
+        "f1_labeled": null
+      },
+      "non_pem_lines": {
+        "tp": 21,
+        "fp": 84,
+        "tn": 1106,
+        "fn": 20,
+        "x_lines": 14,
+        "x_predicted_lines": 10,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 19,
+        "precision_labeled": 0.2,
+        "recall_labeled": 0.5121951219512195,
+        "f1_labeled": 0.2876712328767123
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 21,
+        "fp": 84,
+        "tn": 1106,
+        "fn": 20,
+        "x_lines": 14,
+        "x_predicted_lines": 10,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 19,
+        "precision_labeled": 0.2,
+        "recall_labeled": 0.5121951219512195,
+        "f1_labeled": 0.2876712328767123
+      },
+      "pem_annotation_blocks": 0,
+      "pem_annotation_lines": 0
+    },
+    "SecretGuard regex_entropy": {
+      "pem_blocks": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": null,
+        "recall_labeled": null,
+        "f1_labeled": null
+      },
+      "non_pem_lines": {
+        "tp": 24,
+        "fp": 104,
+        "tn": 1086,
+        "fn": 17,
+        "x_lines": 14,
+        "x_predicted_lines": 10,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 1124,
+        "precision_labeled": 0.1875,
+        "recall_labeled": 0.5853658536585366,
+        "f1_labeled": 0.28402366863905326
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 24,
+        "fp": 104,
+        "tn": 1086,
+        "fn": 17,
+        "x_lines": 14,
+        "x_predicted_lines": 10,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 1124,
+        "precision_labeled": 0.1875,
+        "recall_labeled": 0.5853658536585366,
+        "f1_labeled": 0.28402366863905326
+      },
+      "pem_annotation_blocks": 0,
+      "pem_annotation_lines": 0
+    },
+    "SecretGuard filtered": {
+      "pem_blocks": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": null,
+        "recall_labeled": null,
+        "f1_labeled": null
+      },
+      "non_pem_lines": {
+        "tp": 21,
+        "fp": 86,
+        "tn": 1104,
+        "fn": 20,
+        "x_lines": 14,
+        "x_predicted_lines": 10,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 44,
+        "precision_labeled": 0.19626168224299065,
+        "recall_labeled": 0.5121951219512195,
+        "f1_labeled": 0.28378378378378377
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 21,
+        "fp": 86,
+        "tn": 1104,
+        "fn": 20,
+        "x_lines": 14,
+        "x_predicted_lines": 10,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 44,
+        "precision_labeled": 0.19626168224299065,
+        "recall_labeled": 0.5121951219512195,
+        "f1_labeled": 0.28378378378378377
+      },
+      "pem_annotation_blocks": 0,
+      "pem_annotation_lines": 0
+    },
+    "gitleaks": {
+      "pem_blocks": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": null,
+        "recall_labeled": null,
+        "f1_labeled": null
+      },
+      "non_pem_lines": {
+        "tp": 7,
+        "fp": 0,
+        "tn": 1190,
+        "fn": 34,
+        "x_lines": 14,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": 1.0,
+        "recall_labeled": 0.17073170731707318,
+        "f1_labeled": 0.2916666666666667
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 7,
+        "fp": 0,
+        "tn": 1190,
+        "fn": 34,
+        "x_lines": 14,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": 1.0,
+        "recall_labeled": 0.17073170731707318,
+        "f1_labeled": 0.2916666666666667
+      },
+      "pem_annotation_blocks": 0,
+      "pem_annotation_lines": 0
+    },
+    "detect-secrets": {
+      "pem_blocks": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": null,
+        "recall_labeled": null,
+        "f1_labeled": null
+      },
+      "non_pem_lines": {
+        "tp": 17,
+        "fp": 65,
+        "tn": 1125,
+        "fn": 24,
+        "x_lines": 14,
+        "x_predicted_lines": 3,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 68,
+        "precision_labeled": 0.2073170731707317,
+        "recall_labeled": 0.4146341463414634,
+        "f1_labeled": 0.2764227642276423
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 17,
+        "fp": 65,
+        "tn": 1125,
+        "fn": 24,
+        "x_lines": 14,
+        "x_predicted_lines": 3,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 68,
+        "precision_labeled": 0.2073170731707317,
+        "recall_labeled": 0.4146341463414634,
+        "f1_labeled": 0.2764227642276423
+      },
+      "pem_annotation_blocks": 0,
+      "pem_annotation_lines": 0
+    }
+  }
+}

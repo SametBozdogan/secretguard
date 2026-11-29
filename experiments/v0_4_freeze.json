@@ -1,0 +1,15 @@
+{
+  "created_at": "2026-11-17T12:21:23.790661+00:00",
+  "hashes": {
+    "secretguard/scanner.py": "484cdce4ae1b50c2f4eaa18d5ff0658c5eb3d25632a89317787472e8281505cf",
+    "secretguard/benchmark.py": "5848c2bfbab57c0866e37f47140a13fa17ed29960516819e43a88e59bdebe7e5",
+    "secretguard/compare.py": "dc0bd5a80c59408dbf24bf3c4ab365343ee46db6c9c323048ed225abc1db1271",
+    "secretguard/iteration_v04.py": "7bdcb426d13a5a8834376e99b1e25359e5b6adcbdac04d5833fe3d4cc4707cb4",
+    "secretguard/supplement.py": "83de1f81e95ee363cc30f79daf02fb8d6afb068be2a7d85b90138a65576d6601",
+    "experiments/frozen_v0_3_scanner.py": "b3b3abc9b6a657f7f54a40f54bfe69bbbea29875f6e055facd30bb43956c0eac",
+    ".tools/gitleaks.exe": "17157e2ee8b76fc8b1d8bee607a250e34b8a8023c8bc81822d4b5ee4d78fcb7c",
+    ".venv/Scripts/detect-secrets.exe": "58b15bfa0b6c6a421cad60929a0eb3bd5b8d8deccb5aa507b779ff0e509f0739",
+    "experiments/creddata_v0_4_manifest.json": "7542f0eededd5bf65eb27c1a6d5b91390a752d0a88719b37b8cf595e2e5b35d8"
+  },
+  "policy": "v0.4 frozen before new test; compare v0.3 and v0.4 on identical new inputs. No tuning after opening this test."
+}

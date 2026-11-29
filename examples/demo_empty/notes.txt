@@ -1,0 +1,2 @@
+Synthetic demo: this folder has no credentials.
+message = "Hello world"

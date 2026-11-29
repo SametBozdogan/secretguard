@@ -1,0 +1,180 @@
+{
+  "kind": "development only: all 40 previously observed repositories; used for v0.5 tuning",
+  "manifest_sha256": "7710629c5ca65f2604e12c8dfb1d66a63755da85483e608f4ac8f22fbde719dc",
+  "detector_sha256": "5001c2877a2ca17df9b23311547ed3acd69df098d79e55f39cb68c0caf7d5a60",
+  "created_at": "2026-11-29T20:26:33.772644+00:00",
+  "versions": {
+    "0.4.0": {
+      "status": "development_baseline_only",
+      "secretguard_version": "0.4.0",
+      "creddata_commit": "01e3d135a90f46c9a7965683b24a05d12e136b33",
+      "scoring_unit": "unique annotated file/line",
+      "scanned_files": 1414,
+      "skipped_files": [
+        {
+          "path": "data/fd501154/api/vendor/5d0acafa.go",
+          "reason": "too_large"
+        },
+        {
+          "path": "data/8cda00f3/api/vendor/ffd247a3.go",
+          "reason": "too_large"
+        },
+        {
+          "path": "data/8cda00f3/vendor/387aa4d0.c",
+          "reason": "too_large"
+        }
+      ],
+      "unscanned_annotated_lines": 345,
+      "coverage_policy": "Skipped files remain in denominators; missing T predictions count as FN",
+      "evaluation_split_scanned": false,
+      "settings": {
+        "entropy_threshold": 4.0,
+        "entropy_min_length": 20,
+        "entropy_max_length": 256,
+        "max_file_bytes": 1000000,
+        "generic_key_min_length": 16,
+        "generic_key_min_entropy": 3.5,
+        "filtered_entropy_requires_secret_context": true
+      },
+      "modes": {
+        "regex": {
+          "tp": 9858,
+          "fp": 1629,
+          "tn": 7317,
+          "fn": 380,
+          "x_lines": 380,
+          "x_predicted_lines": 317,
+          "conflicting_lines": 17,
+          "conflicting_predicted_lines": 4,
+          "unlabeled_predicted_lines": 421,
+          "precision_labeled": 0.8581875163227997,
+          "recall_labeled": 0.9628833756593085,
+          "f1_labeled": 0.9075258918296893,
+          "findings": 8031,
+          "predicted_lines": 12229,
+          "seconds": 6.4837
+        },
+        "regex_entropy": {
+          "tp": 9961,
+          "fp": 1739,
+          "tn": 7207,
+          "fn": 277,
+          "x_lines": 380,
+          "x_predicted_lines": 321,
+          "conflicting_lines": 17,
+          "conflicting_predicted_lines": 5,
+          "unlabeled_predicted_lines": 7732,
+          "precision_labeled": 0.8513675213675214,
+          "recall_labeled": 0.9729439343621801,
+          "f1_labeled": 0.9081046585832802,
+          "findings": 15667,
+          "predicted_lines": 19758,
+          "seconds": 6.606
+        },
+        "filtered": {
+          "tp": 9912,
+          "fp": 643,
+          "tn": 8303,
+          "fn": 326,
+          "x_lines": 380,
+          "x_predicted_lines": 310,
+          "conflicting_lines": 17,
+          "conflicting_predicted_lines": 4,
+          "unlabeled_predicted_lines": 383,
+          "precision_labeled": 0.9390810042633823,
+          "recall_labeled": 0.9681578433287752,
+          "f1_labeled": 0.9533977780983985,
+          "findings": 7057,
+          "predicted_lines": 11252,
+          "seconds": 6.5941
+        }
+      }
+    },
+    "0.5.0": {
+      "status": "development_baseline_only",
+      "secretguard_version": "0.5.0",
+      "creddata_commit": "01e3d135a90f46c9a7965683b24a05d12e136b33",
+      "scoring_unit": "unique annotated file/line",
+      "scanned_files": 1414,
+      "skipped_files": [
+        {
+          "path": "data/fd501154/api/vendor/5d0acafa.go",
+          "reason": "too_large"
+        },
+        {
+          "path": "data/8cda00f3/api/vendor/ffd247a3.go",
+          "reason": "too_large"
+        },
+        {
+          "path": "data/8cda00f3/vendor/387aa4d0.c",
+          "reason": "too_large"
+        }
+      ],
+      "unscanned_annotated_lines": 345,
+      "coverage_policy": "Skipped files remain in denominators; missing T predictions count as FN",
+      "evaluation_split_scanned": false,
+      "settings": {
+        "entropy_threshold": 4.0,
+        "entropy_min_length": 20,
+        "entropy_max_length": 256,
+        "max_file_bytes": 1000000,
+        "generic_key_min_length": 16,
+        "generic_key_min_entropy": 3.5,
+        "filtered_entropy_requires_secret_context": true
+      },
+      "modes": {
+        "regex": {
+          "tp": 9967,
+          "fp": 1647,
+          "tn": 7299,
+          "fn": 271,
+          "x_lines": 380,
+          "x_predicted_lines": 318,
+          "conflicting_lines": 17,
+          "conflicting_predicted_lines": 7,
+          "unlabeled_predicted_lines": 524,
+          "precision_labeled": 0.8581883933184088,
+          "recall_labeled": 0.9735299863254542,
+          "f1_labeled": 0.9122277137104156,
+          "findings": 8297,
+          "predicted_lines": 12463,
+          "seconds": 5.7777
+        },
+        "regex_entropy": {
+          "tp": 10059,
+          "fp": 1757,
+          "tn": 7189,
+          "fn": 179,
+          "x_lines": 380,
+          "x_predicted_lines": 322,
+          "conflicting_lines": 17,
+          "conflicting_predicted_lines": 8,
+          "unlabeled_predicted_lines": 7835,
+          "precision_labeled": 0.851303317535545,
+          "recall_labeled": 0.9825161164289901,
+          "f1_labeled": 0.9122154711163508,
+          "findings": 15922,
+          "predicted_lines": 19981,
+          "seconds": 6.2587
+        },
+        "filtered": {
+          "tp": 9997,
+          "fp": 547,
+          "tn": 8399,
+          "fn": 241,
+          "x_lines": 380,
+          "x_predicted_lines": 283,
+          "conflicting_lines": 17,
+          "conflicting_predicted_lines": 7,
+          "unlabeled_predicted_lines": 358,
+          "precision_labeled": 0.9481221547799696,
+          "recall_labeled": 0.9764602461418246,
+          "f1_labeled": 0.9620825714560678,
+          "findings": 7024,
+          "predicted_lines": 11192,
+          "seconds": 6.3041
+        }
+      }
+    }
+  }
+}

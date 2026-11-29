@@ -1,0 +1,72 @@
+{
+  "status": "development_baseline_only",
+  "secretguard_version": "0.1.0",
+  "creddata_commit": "01e3d135a90f46c9a7965683b24a05d12e136b33",
+  "scoring_unit": "unique annotated file/line",
+  "scanned_files": 261,
+  "skipped_files": [],
+  "unscanned_annotated_lines": 0,
+  "coverage_policy": "Skipped files remain in denominators; missing T predictions count as FN",
+  "evaluation_split_scanned": false,
+  "settings": {
+    "entropy_threshold": 4.0,
+    "entropy_min_length": 20,
+    "entropy_max_length": 256,
+    "max_file_bytes": 1000000
+  },
+  "modes": {
+    "regex": {
+      "tp": 94,
+      "fp": 38,
+      "tn": 567,
+      "fn": 197,
+      "x_lines": 88,
+      "x_predicted_lines": 50,
+      "conflicting_lines": 1,
+      "conflicting_predicted_lines": 0,
+      "unlabeled_predicted_lines": 4,
+      "precision_labeled": 0.7121212121212122,
+      "recall_labeled": 0.3230240549828179,
+      "f1_labeled": 0.4444444444444444,
+      "findings": 187,
+      "predicted_lines": 186,
+      "seconds": 0.2391
+    },
+    "regex_entropy": {
+      "tp": 101,
+      "fp": 40,
+      "tn": 565,
+      "fn": 190,
+      "x_lines": 88,
+      "x_predicted_lines": 51,
+      "conflicting_lines": 1,
+      "conflicting_predicted_lines": 0,
+      "unlabeled_predicted_lines": 4747,
+      "precision_labeled": 0.7163120567375887,
+      "recall_labeled": 0.3470790378006873,
+      "f1_labeled": 0.4675925925925926,
+      "findings": 4946,
+      "predicted_lines": 4939,
+      "seconds": 0.3061
+    },
+    "filtered": {
+      "tp": 101,
+      "fp": 36,
+      "tn": 569,
+      "fn": 190,
+      "x_lines": 88,
+      "x_predicted_lines": 30,
+      "conflicting_lines": 1,
+      "conflicting_predicted_lines": 0,
+      "unlabeled_predicted_lines": 4740,
+      "precision_labeled": 0.7372262773722628,
+      "recall_labeled": 0.3470790378006873,
+      "f1_labeled": 0.4719626168224299,
+      "findings": 4913,
+      "predicted_lines": 4907,
+      "seconds": 0.3049
+    }
+  },
+  "manifest_sha256": "14f4d27cd23db98f4ec96b4b4fc589e3745fdf5562b6f42d5ae36bcb697f4dfe",
+  "detector_sha256": "9ac9c7104fbf84dfc70d8272f04370164167898af14b54df0223fe3e97c4274b"
+}

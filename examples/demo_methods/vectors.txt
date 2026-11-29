@@ -1,0 +1,4 @@
+# Synthetic crypto test vector for the demo.
+Cipher = AES-128-CBC
+Key = 3f9a1c7e5b2d8f40a6c1e9b7d3f5a2c8
+IV = 00000000000000000000000000000000

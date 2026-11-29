@@ -1,0 +1,6282 @@
+{
+  "status": "complete",
+  "split": "evaluation",
+  "evaluation_split_scanned": true,
+  "manifest_sha256": "7710629c5ca65f2604e12c8dfb1d66a63755da85483e608f4ac8f22fbde719dc",
+  "creddata_commit": "01e3d135a90f46c9a7965683b24a05d12e136b33",
+  "secretguard": {
+    "status": "heldout_evaluation",
+    "secretguard_version": "0.5.0",
+    "creddata_commit": "01e3d135a90f46c9a7965683b24a05d12e136b33",
+    "scoring_unit": "unique annotated file/line",
+    "scanned_files": 657,
+    "skipped_files": [],
+    "unscanned_annotated_lines": 0,
+    "coverage_policy": "Skipped files remain in denominators; missing T predictions count as FN",
+    "evaluation_split_scanned": true,
+    "settings": {
+      "entropy_threshold": 4.0,
+      "entropy_min_length": 20,
+      "entropy_max_length": 256,
+      "max_file_bytes": 1000000,
+      "generic_key_min_length": 16,
+      "generic_key_min_entropy": 3.5,
+      "filtered_entropy_requires_secret_context": true
+    },
+    "modes": {
+      "regex": {
+        "tp": 1377,
+        "fp": 704,
+        "tn": 1143,
+        "fn": 255,
+        "x_lines": 267,
+        "x_predicted_lines": 233,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 562,
+        "precision_labeled": 0.6617011052378664,
+        "recall_labeled": 0.84375,
+        "f1_labeled": 0.7417182870993806,
+        "findings": 2910,
+        "predicted_lines": 2876,
+        "seconds": 1.7985
+      },
+      "regex_entropy": {
+        "tp": 1436,
+        "fp": 800,
+        "tn": 1047,
+        "fn": 196,
+        "x_lines": 267,
+        "x_predicted_lines": 236,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 3246,
+        "precision_labeled": 0.6422182468694096,
+        "recall_labeled": 0.8799019607843137,
+        "f1_labeled": 0.7425025853154085,
+        "findings": 5775,
+        "predicted_lines": 5718,
+        "seconds": 2.0245
+      },
+      "filtered": {
+        "tp": 1382,
+        "fp": 691,
+        "tn": 1156,
+        "fn": 250,
+        "x_lines": 267,
+        "x_predicted_lines": 220,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 541,
+        "precision_labeled": 0.6666666666666666,
+        "recall_labeled": 0.8468137254901961,
+        "f1_labeled": 0.7460188933873144,
+        "findings": 2867,
+        "predicted_lines": 2834,
+        "seconds": 2.0735
+      }
+    },
+    "detector_sha256": "5001c2877a2ca17df9b23311547ed3acd69df098d79e55f39cb68c0caf7d5a60"
+  },
+  "input_files": 657,
+  "input_bytes": 7040562,
+  "external_tools": {
+    "gitleaks": {
+      "status": "complete",
+      "version": "8.30.1",
+      "executable_sha256": "17157e2ee8b76fc8b1d8bee607a250e34b8a8023c8bc81822d4b5ee4d78fcb7c",
+      "arguments": [
+        "dir",
+        ".",
+        "--exit-code",
+        "0",
+        "--redact=100",
+        "--report-format",
+        "json",
+        "--report-path",
+        "<temporary-report>",
+        "--no-banner",
+        "--no-color"
+      ],
+      "seconds": 0.8193,
+      "metrics": {
+        "tp": 749,
+        "fp": 51,
+        "tn": 1796,
+        "fn": 883,
+        "x_lines": 267,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 19,
+        "precision_labeled": 0.93625,
+        "recall_labeled": 0.45894607843137253,
+        "f1_labeled": 0.615953947368421
+      },
+      "findings_count": 191,
+      "predicted_lines": 819,
+      "findings": [
+        {
+          "path": "data/387016a6/build/b25f8b87.gradle",
+          "line": 38,
+          "end_line": 38,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/build/a1e4d7af.gradle",
+          "line": 31,
+          "end_line": 31,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/docs/build/c6a26b2b.gradle",
+          "line": 52,
+          "end_line": 52,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/docs/rest/init/f9e5cd3c.asciidoc",
+          "line": 55,
+          "end_line": 55,
+          "rule": "curl-auth-user",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/docs/rest/init/f9e5cd3c.asciidoc",
+          "line": 72,
+          "end_line": 72,
+          "rule": "curl-auth-user",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/08f889f5.asciidoc",
+          "line": 69,
+          "end_line": 69,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/conf/security/docker/docs/e1bfafc6.asciidoc",
+          "line": 196,
+          "end_line": 196,
+          "rule": "curl-auth-user",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/0b540210.asciidoc",
+          "line": 141,
+          "end_line": 141,
+          "rule": "curl-auth-user",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/build/faa39a43.gradle",
+          "line": 326,
+          "end_line": 326,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/build/c3aca57e.gradle",
+          "line": 38,
+          "end_line": 38,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/a24a43f9.asciidoc",
+          "line": 97,
+          "end_line": 97,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/9b92dfd3.asciidoc",
+          "line": 87,
+          "end_line": 87,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/db1c0971.asciidoc",
+          "line": 50,
+          "end_line": 50,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/db1c0971.asciidoc",
+          "line": 51,
+          "end_line": 51,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/27e24e2f.asciidoc",
+          "line": 81,
+          "end_line": 81,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/89d4a42e.asciidoc",
+          "line": 90,
+          "end_line": 90,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/df705651.asciidoc",
+          "line": 86,
+          "end_line": 86,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/df705651.asciidoc",
+          "line": 89,
+          "end_line": 89,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/5c943f70",
+          "line": 2,
+          "end_line": 2,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/fixture/ee038c44.key",
+          "line": 1,
+          "end_line": 52,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/8930c0cb.asciidoc",
+          "line": 138,
+          "end_line": 138,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/4b6228ca.asciidoc",
+          "line": 84,
+          "end_line": 84,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/4b6228ca.asciidoc",
+          "line": 117,
+          "end_line": 117,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/4b6228ca.asciidoc",
+          "line": 141,
+          "end_line": 141,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/4b6228ca.asciidoc",
+          "line": 144,
+          "end_line": 144,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/4b6228ca.asciidoc",
+          "line": 176,
+          "end_line": 176,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/fixture/fba19b85.properties",
+          "line": 3,
+          "end_line": 3,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/b40522ba.key",
+          "line": 1,
+          "end_line": 30,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/fixture/03839347.java",
+          "line": 44,
+          "end_line": 44,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/document/rest/client/fe72bf0a.java",
+          "line": 486,
+          "end_line": 486,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/internal/security/cluster/ab81ab3a.java",
+          "line": 46,
+          "end_line": 46,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/d3f39ad6.asciidoc",
+          "line": 682,
+          "end_line": 682,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/d3f39ad6.asciidoc",
+          "line": 683,
+          "end_line": 683,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/src/util/conf/lib/ce05eafb.java",
+          "line": 56,
+          "end_line": 57,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/src/util/conf/lib/ce05eafb.java",
+          "line": 58,
+          "end_line": 59,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/src/util/conf/lib/ce05eafb.java",
+          "line": 62,
+          "end_line": 63,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/src/util/conf/lib/ce05eafb.java",
+          "line": 64,
+          "end_line": 65,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/src/util/conf/lib/ce05eafb.java",
+          "line": 66,
+          "end_line": 67,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/4c58bcca.yml",
+          "line": 48,
+          "end_line": 48,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/4c58bcca.yml",
+          "line": 87,
+          "end_line": 87,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/4c58bcca.yml",
+          "line": 100,
+          "end_line": 100,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/4c58bcca.yml",
+          "line": 139,
+          "end_line": 139,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/2cedcd0c.pem",
+          "line": 1,
+          "end_line": 7,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/1d5b0bff.key",
+          "line": 15,
+          "end_line": 34,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/98700ed4.key",
+          "line": 1,
+          "end_line": 16,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/c92f5fd9.key",
+          "line": 1,
+          "end_line": 5,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/20026816.key",
+          "line": 1,
+          "end_line": 27,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/73c36deb.key",
+          "line": 1,
+          "end_line": 6,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/0f388cab.key",
+          "line": 1,
+          "end_line": 52,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/cf06c19c.key",
+          "line": 1,
+          "end_line": 6,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/ec71e8b1.key",
+          "line": 10,
+          "end_line": 21,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/2a6fe145.key",
+          "line": 1,
+          "end_line": 52,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/353717b0.key",
+          "line": 1,
+          "end_line": 28,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/caceef37.key",
+          "line": 1,
+          "end_line": 52,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/020efc06.asciidoc",
+          "line": 156,
+          "end_line": 156,
+          "rule": "curl-auth-header",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/020efc06.asciidoc",
+          "line": 124,
+          "end_line": 124,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/020efc06.asciidoc",
+          "line": 180,
+          "end_line": 180,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/020efc06.asciidoc",
+          "line": 183,
+          "end_line": 183,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/020efc06.asciidoc",
+          "line": 230,
+          "end_line": 230,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/020efc06.asciidoc",
+          "line": 233,
+          "end_line": 233,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/020efc06.asciidoc",
+          "line": 279,
+          "end_line": 279,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/020efc06.asciidoc",
+          "line": 282,
+          "end_line": 282,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/020efc06.asciidoc",
+          "line": 283,
+          "end_line": 283,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/185213d9.asciidoc",
+          "line": 1013,
+          "end_line": 1013,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/client/52181814.key",
+          "line": 1,
+          "end_line": 27,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/util/conf/resource/lib/1edbc8d7.pem",
+          "line": 1,
+          "end_line": 12,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/util/conf/resource/lib/22d57dd0.pem",
+          "line": 1,
+          "end_line": 15,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/util/conf/resource/lib/3754d6fe.pem",
+          "line": 4,
+          "end_line": 8,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/util/conf/resource/lib/cd2f735c.pem",
+          "line": 1,
+          "end_line": 7,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/cluster/89ce63c9.yml",
+          "line": 14,
+          "end_line": 14,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/cluster/89ce63c9.yml",
+          "line": 36,
+          "end_line": 36,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/45680f24.java",
+          "line": 82,
+          "end_line": 82,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/rest/client/3e3ad95b.java",
+          "line": 20,
+          "end_line": 20,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/rest/client/3e3ad95b.java",
+          "line": 28,
+          "end_line": 28,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/setting/client/a2972a9f.java",
+          "line": 191,
+          "end_line": 193,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/d76d7ec8",
+          "line": 10,
+          "end_line": 10,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/0690f4f4.rb",
+          "line": 27,
+          "end_line": 59,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/0690f4f4.rb",
+          "line": 85,
+          "end_line": 117,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/0690f4f4.rb",
+          "line": 143,
+          "end_line": 175,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/0690f4f4.rb",
+          "line": 201,
+          "end_line": 233,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/8b7c0a00.java",
+          "line": 42,
+          "end_line": 42,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/8b7c0a00.java",
+          "line": 43,
+          "end_line": 43,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/409ef336.tf",
+          "line": 16,
+          "end_line": 16,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/409ef336.tf",
+          "line": 31,
+          "end_line": 31,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/4fe4e5e3.tf",
+          "line": 14,
+          "end_line": 14,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/4fe4e5e3.tf",
+          "line": 27,
+          "end_line": 27,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/6ed71b6d.tf",
+          "line": 16,
+          "end_line": 16,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/6ed71b6d.tf",
+          "line": 32,
+          "end_line": 32,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/274df13c.tf",
+          "line": 20,
+          "end_line": 20,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/274df13c.tf",
+          "line": 33,
+          "end_line": 33,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/5fb4d9d0.gtpl",
+          "line": 7,
+          "end_line": 7,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/5fb4d9d0.gtpl",
+          "line": 20,
+          "end_line": 20,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/05ebaa5d.go",
+          "line": 230,
+          "end_line": 230,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/309ff482.go",
+          "line": 139,
+          "end_line": 139,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a71c03e1.tf",
+          "line": 23,
+          "end_line": 23,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a71c03e1.tf",
+          "line": 36,
+          "end_line": 36,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/4a7b7673.go",
+          "line": 316,
+          "end_line": 316,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/fixture/14cc9236",
+          "line": 1,
+          "end_line": 27,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f6c527d0.go",
+          "line": 226,
+          "end_line": 226,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/fab512bd.go",
+          "line": 233,
+          "end_line": 233,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/4b0b38cd.go",
+          "line": 573,
+          "end_line": 573,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/server/310fa594.go",
+          "line": 386,
+          "end_line": 400,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/99cfe84d.go",
+          "line": 312,
+          "end_line": 312,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f6903da3.go",
+          "line": 921,
+          "end_line": 921,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/6591b00a.go",
+          "line": 195,
+          "end_line": 195,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/6591b00a.go",
+          "line": 214,
+          "end_line": 214,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/6591b00a.go",
+          "line": 224,
+          "end_line": 224,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/6591b00a.go",
+          "line": 241,
+          "end_line": 241,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/6591b00a.go",
+          "line": 251,
+          "end_line": 251,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/app/87ecff12.go",
+          "line": 75,
+          "end_line": 75,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/app/87ecff12.go",
+          "line": 206,
+          "end_line": 206,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/app/87ecff12.go",
+          "line": 301,
+          "end_line": 315,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/b21082c1.markdown",
+          "line": 616,
+          "end_line": 616,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/python/2489fcb7.markdown",
+          "line": 652,
+          "end_line": 652,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/5c65515a.go",
+          "line": 447,
+          "end_line": 447,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f563bccc.go",
+          "line": 275,
+          "end_line": 275,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f563bccc.go",
+          "line": 294,
+          "end_line": 294,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f563bccc.go",
+          "line": 581,
+          "end_line": 581,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f563bccc.go",
+          "line": 626,
+          "end_line": 626,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/5706ef94.markdown",
+          "line": 761,
+          "end_line": 761,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/38be0f74.go",
+          "line": 1264,
+          "end_line": 1264,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/77ce4bbb.go",
+          "line": 1958,
+          "end_line": 1958,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/38be0f74.go",
+          "line": 2796,
+          "end_line": 2796,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/39d9fbf7.go",
+          "line": 1436,
+          "end_line": 1436,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/39d9fbf7.go",
+          "line": 1461,
+          "end_line": 1461,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f38cb185.go",
+          "line": 517,
+          "end_line": 517,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f38cb185.go",
+          "line": 580,
+          "end_line": 580,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/docs/3de55037.md",
+          "line": 23,
+          "end_line": 23,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/e9bc4964.go",
+          "line": 1793,
+          "end_line": 1793,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/test/fixture/dab45cee.json",
+          "line": 2,
+          "end_line": 2,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/38be0f74.go",
+          "line": 3734,
+          "end_line": 3734,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/38be0f74.go",
+          "line": 3806,
+          "end_line": 3806,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1099,
+          "end_line": 1099,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1135,
+          "end_line": 1135,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1152,
+          "end_line": 1152,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1193,
+          "end_line": 1193,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1236,
+          "end_line": 1236,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1252,
+          "end_line": 1252,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1291,
+          "end_line": 1291,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1309,
+          "end_line": 1309,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1343,
+          "end_line": 1343,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1403,
+          "end_line": 1403,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1425,
+          "end_line": 1425,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1455,
+          "end_line": 1455,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1477,
+          "end_line": 1477,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1637,
+          "end_line": 1637,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1702,
+          "end_line": 1702,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1741,
+          "end_line": 1741,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1761,
+          "end_line": 1761,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1782,
+          "end_line": 1782,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1807,
+          "end_line": 1807,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1827,
+          "end_line": 1827,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1880,
+          "end_line": 1880,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1925,
+          "end_line": 1925,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/38be0f74.go",
+          "line": 3940,
+          "end_line": 3940,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/2483a0a8.java",
+          "line": 21,
+          "end_line": 21,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/e9bc4964.go",
+          "line": 2982,
+          "end_line": 2982,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/9a2542c8.java",
+          "line": 21,
+          "end_line": 21,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/64c83f9f.java",
+          "line": 18,
+          "end_line": 18,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/docs/8063d825.md",
+          "line": 35,
+          "end_line": 35,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/2a92f882.java",
+          "line": 48,
+          "end_line": 48,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9128de73/test/cc3efc56.yaml",
+          "line": 6,
+          "end_line": 6,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9128de73/test/cc3efc56.yaml",
+          "line": 15,
+          "end_line": 15,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/_/ccaf232a.rst",
+          "line": 87,
+          "end_line": 87,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/f5e5719b/test/internal/e4348ea4.key",
+          "line": 1,
+          "end_line": 28,
+          "rule": "private-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/conf/docs/6743e0de.md",
+          "line": 59,
+          "end_line": 59,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/conf/docs/6743e0de.md",
+          "line": 157,
+          "end_line": 157,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/conf/docs/api/fcb28afe.md",
+          "line": 88,
+          "end_line": 88,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/conf/docs/api/fcb28afe.md",
+          "line": 118,
+          "end_line": 118,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/conf/docs/api/fcb28afe.md",
+          "line": 133,
+          "end_line": 133,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/f31843d1.properties",
+          "line": 61,
+          "end_line": 61,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/f31843d1.properties",
+          "line": 64,
+          "end_line": 64,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/e9bc4964.go",
+          "line": 4192,
+          "end_line": 4192,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/e9bc4964.go",
+          "line": 4227,
+          "end_line": 4227,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/e9bc4964.go",
+          "line": 4302,
+          "end_line": 4302,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/f5e5719b/test/0204df43.go",
+          "line": 231,
+          "end_line": 231,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/f5e5719b/test/0204df43.go",
+          "line": 304,
+          "end_line": 304,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/test/conf/ee18e1cb.py",
+          "line": 25,
+          "end_line": 25,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/test/conf/ee18e1cb.py",
+          "line": 26,
+          "end_line": 26,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/test/conf/ee18e1cb.py",
+          "line": 28,
+          "end_line": 28,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/test/conf/ee18e1cb.py",
+          "line": 29,
+          "end_line": 29,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/test/29093b48.py",
+          "line": 48,
+          "end_line": 48,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/test/29093b48.py",
+          "line": 50,
+          "end_line": 50,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/test/29093b48.py",
+          "line": 51,
+          "end_line": 51,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/test/29093b48.py",
+          "line": 133,
+          "end_line": 133,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a13e9342.go",
+          "line": 4470,
+          "end_line": 4470,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/_/5246398e.py",
+          "line": 152,
+          "end_line": 152,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/9eef4790.properties",
+          "line": 189,
+          "end_line": 189,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/9eef4790.properties",
+          "line": 541,
+          "end_line": 541,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f41c550e.go",
+          "line": 4609,
+          "end_line": 4609,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f41c550e.go",
+          "line": 4692,
+          "end_line": 4692,
+          "rule": "generic-api-key",
+          "masked_value": "[REDACTED]"
+        }
+      ],
+      "configuration": {}
+    },
+    "detect-secrets": {
+      "status": "complete",
+      "version": "1.5.0",
+      "executable_sha256": "58b15bfa0b6c6a421cad60929a0eb3bd5b8d8deccb5aa507b779ff0e509f0739",
+      "arguments": [
+        "scan",
+        ".",
+        "--all-files",
+        "--no-verify"
+      ],
+      "seconds": 3.4728,
+      "metrics": {
+        "tp": 350,
+        "fp": 80,
+        "tn": 1767,
+        "fn": 1282,
+        "x_lines": 267,
+        "x_predicted_lines": 115,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 55,
+        "precision_labeled": 0.813953488372093,
+        "recall_labeled": 0.21446078431372548,
+        "f1_labeled": 0.3394762366634336
+      },
+      "findings_count": 602,
+      "predicted_lines": 600,
+      "findings": [
+        {
+          "path": "data/387016a6/_/04c11067.yml",
+          "line": 49,
+          "end_line": 49,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/build/3750bf37.gradle",
+          "line": 17,
+          "end_line": 17,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/build/3750bf37.gradle",
+          "line": 18,
+          "end_line": 18,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/build/55466edf.gradle",
+          "line": 31,
+          "end_line": 31,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/build/55466edf.gradle",
+          "line": 32,
+          "end_line": 32,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/build/61d0d876.gradle",
+          "line": 248,
+          "end_line": 248,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/build/a1e4d7af.gradle",
+          "line": 31,
+          "end_line": 31,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/build/b25f8b87.gradle",
+          "line": 38,
+          "end_line": 38,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/build/faa39a43.gradle",
+          "line": 326,
+          "end_line": 326,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/conf/docs/2864c178.asciidoc",
+          "line": 86,
+          "end_line": 86,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/conf/docs/2864c178.asciidoc",
+          "line": 156,
+          "end_line": 156,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/conf/docs/978c0e20.asciidoc",
+          "line": 74,
+          "end_line": 74,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/conf/docs/978c0e20.asciidoc",
+          "line": 110,
+          "end_line": 110,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/docs/build/c6a26b2b.gradle",
+          "line": 52,
+          "end_line": 52,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/example/docs/cluster/0c09a021.asciidoc",
+          "line": 91,
+          "end_line": 91,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/rest/build/55f02a45.gradle",
+          "line": 24,
+          "end_line": 24,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/rest/build/6cb80b88.gradle",
+          "line": 21,
+          "end_line": 21,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/rest/build/6cb80b88.gradle",
+          "line": 22,
+          "end_line": 22,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/rest/client/build/7f086ade.gradle",
+          "line": 116,
+          "end_line": 116,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/build/1ab23d09.gradle",
+          "line": 22,
+          "end_line": 22,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/build/1ab23d09.gradle",
+          "line": 23,
+          "end_line": 23,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/build/1ab23d09.gradle",
+          "line": 24,
+          "end_line": 24,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/build/1ab23d09.gradle",
+          "line": 25,
+          "end_line": 25,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/build/1cefb1f6.gradle",
+          "line": 25,
+          "end_line": 25,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/build/1fd2e71d.gradle",
+          "line": 15,
+          "end_line": 15,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/build/3b1aa1b2.gradle",
+          "line": 226,
+          "end_line": 226,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/build/c836fc91.gradle",
+          "line": 23,
+          "end_line": 23,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/build/ca81e156.gradle",
+          "line": 23,
+          "end_line": 23,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/build/f7aed313.gradle",
+          "line": 35,
+          "end_line": 35,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/185213d9.asciidoc",
+          "line": 970,
+          "end_line": 970,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/d3f39ad6.asciidoc",
+          "line": 665,
+          "end_line": 665,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/d3f39ad6.asciidoc",
+          "line": 666,
+          "end_line": 666,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/d3f39ad6.asciidoc",
+          "line": 682,
+          "end_line": 682,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/020efc06.asciidoc",
+          "line": 124,
+          "end_line": 124,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/020efc06.asciidoc",
+          "line": 180,
+          "end_line": 180,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/020efc06.asciidoc",
+          "line": 230,
+          "end_line": 230,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/020efc06.asciidoc",
+          "line": 266,
+          "end_line": 266,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/020efc06.asciidoc",
+          "line": 279,
+          "end_line": 279,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/020efc06.asciidoc",
+          "line": 283,
+          "end_line": 283,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/08f889f5.asciidoc",
+          "line": 69,
+          "end_line": 69,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/27e24e2f.asciidoc",
+          "line": 81,
+          "end_line": 81,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/27e24e2f.asciidoc",
+          "line": 182,
+          "end_line": 182,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/399ed397.asciidoc",
+          "line": 86,
+          "end_line": 86,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/399ed397.asciidoc",
+          "line": 87,
+          "end_line": 87,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/399ed397.asciidoc",
+          "line": 103,
+          "end_line": 103,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/399ed397.asciidoc",
+          "line": 104,
+          "end_line": 104,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/399ed397.asciidoc",
+          "line": 116,
+          "end_line": 116,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/399ed397.asciidoc",
+          "line": 142,
+          "end_line": 142,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/4b6228ca.asciidoc",
+          "line": 84,
+          "end_line": 84,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/4b6228ca.asciidoc",
+          "line": 117,
+          "end_line": 117,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/4b6228ca.asciidoc",
+          "line": 141,
+          "end_line": 141,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/8930c0cb.asciidoc",
+          "line": 138,
+          "end_line": 138,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/89d4a42e.asciidoc",
+          "line": 80,
+          "end_line": 80,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/89d4a42e.asciidoc",
+          "line": 90,
+          "end_line": 90,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/9b92dfd3.asciidoc",
+          "line": 87,
+          "end_line": 87,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/a24a43f9.asciidoc",
+          "line": 87,
+          "end_line": 87,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/a24a43f9.asciidoc",
+          "line": 97,
+          "end_line": 97,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/db1c0971.asciidoc",
+          "line": 50,
+          "end_line": 50,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/db1c0971.asciidoc",
+          "line": 63,
+          "end_line": 63,
+          "rule": "JSON Web Token",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/df705651.asciidoc",
+          "line": 72,
+          "end_line": 72,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/docs/rest/df705651.asciidoc",
+          "line": 86,
+          "end_line": 86,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/security/rest/build/1e370f54.gradle",
+          "line": 17,
+          "end_line": 17,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/setting/secure/docs/c24cd19b.asciidoc",
+          "line": 38,
+          "end_line": 38,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/setting/secure/docs/cluster/e6ab953e.asciidoc",
+          "line": 66,
+          "end_line": 66,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/setting/secure/docs/cluster/e6ab953e.asciidoc",
+          "line": 70,
+          "end_line": 70,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/src/conf/lib/20581464.java",
+          "line": 57,
+          "end_line": 57,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/src/conf/lib/20581464.java",
+          "line": 62,
+          "end_line": 62,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/src/conf/lib/20581464.java",
+          "line": 82,
+          "end_line": 82,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/src/conf/lib/20581464.java",
+          "line": 87,
+          "end_line": 87,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/src/conf/lib/20581464.java",
+          "line": 92,
+          "end_line": 92,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/src/conf/lib/20581464.java",
+          "line": 98,
+          "end_line": 98,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/src/util/conf/lib/ce05eafb.java",
+          "line": 56,
+          "end_line": 56,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/src/util/conf/lib/ce05eafb.java",
+          "line": 58,
+          "end_line": 58,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/src/util/conf/lib/ce05eafb.java",
+          "line": 62,
+          "end_line": 62,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/src/util/conf/lib/ce05eafb.java",
+          "line": 66,
+          "end_line": 66,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/build/0047d95d.gradle",
+          "line": 100,
+          "end_line": 100,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/build/c3aca57e.gradle",
+          "line": 38,
+          "end_line": 38,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/build/d20c3c74.gradle",
+          "line": 44,
+          "end_line": 44,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/build/d20c3c74.gradle",
+          "line": 45,
+          "end_line": 45,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/build/ede5e659.gradle",
+          "line": 40,
+          "end_line": 40,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/build/f5c8b0d1.gradle",
+          "line": 79,
+          "end_line": 79,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/conf/fixture/381e402d.properties",
+          "line": 47,
+          "end_line": 47,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/fixture/docker/4efc52cf.yml",
+          "line": 124,
+          "end_line": 124,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/fixture/ee038c44.key",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/security/build/15cd8f39.gradle",
+          "line": 20,
+          "end_line": 20,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/security/build/758a0267.gradle",
+          "line": 39,
+          "end_line": 39,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/security/build/75a6a4c2.gradle",
+          "line": 45,
+          "end_line": 45,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/73cd6bff.java",
+          "line": 55,
+          "end_line": 55,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/73cd6bff.java",
+          "line": 57,
+          "end_line": 57,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/73cd6bff.java",
+          "line": 169,
+          "end_line": 169,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/73cd6bff.java",
+          "line": 201,
+          "end_line": 201,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/73cd6bff.java",
+          "line": 265,
+          "end_line": 265,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/73cd6bff.java",
+          "line": 289,
+          "end_line": 289,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/73cd6bff.java",
+          "line": 290,
+          "end_line": 290,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/73cd6bff.java",
+          "line": 324,
+          "end_line": 324,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/7a9acb92.java",
+          "line": 44,
+          "end_line": 44,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/91d8124a.java",
+          "line": 59,
+          "end_line": 59,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/build/33e3c4f0.java",
+          "line": 62,
+          "end_line": 62,
+          "rule": "Basic Auth Credentials",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/client/modul/a873451a.java",
+          "line": 96,
+          "end_line": 96,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/d59ac85f.java",
+          "line": 58,
+          "end_line": 58,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/docker/b8da60f9.java",
+          "line": 286,
+          "end_line": 286,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/docker/b8da60f9.java",
+          "line": 287,
+          "end_line": 287,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/docker/b8da60f9.java",
+          "line": 335,
+          "end_line": 335,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/docker/b8da60f9.java",
+          "line": 427,
+          "end_line": 427,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/document/rest/client/fba7385f.java",
+          "line": 837,
+          "end_line": 837,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/document/rest/client/fe72bf0a.java",
+          "line": 485,
+          "end_line": 485,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/document/rest/client/fe72bf0a.java",
+          "line": 486,
+          "end_line": 486,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/example/security/d65413a8.java",
+          "line": 39,
+          "end_line": 39,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/example/security/e819bbc9.java",
+          "line": 29,
+          "end_line": 29,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/internal/cluster/2617a7bc.java",
+          "line": 174,
+          "end_line": 174,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/internal/cluster/2617a7bc.java",
+          "line": 175,
+          "end_line": 175,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/internal/cluster/98dd0ea6.java",
+          "line": 74,
+          "end_line": 74,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/internal/cluster/98dd0ea6.java",
+          "line": 80,
+          "end_line": 80,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/internal/cluster/98dd0ea6.java",
+          "line": 86,
+          "end_line": 86,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/internal/secret/cluster/751faaae.java",
+          "line": 60,
+          "end_line": 60,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/internal/security/cluster/169b2067.java",
+          "line": 104,
+          "end_line": 104,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/internal/security/cluster/ab81ab3a.java",
+          "line": 46,
+          "end_line": 46,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/modul/ca691e77.java",
+          "line": 171,
+          "end_line": 171,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/b40522ba.key",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/0ebfb276.yml",
+          "line": 13,
+          "end_line": 13,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/352b9f04.yml",
+          "line": 139,
+          "end_line": 139,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/352b9f04.yml",
+          "line": 147,
+          "end_line": 147,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/352b9f04.yml",
+          "line": 155,
+          "end_line": 155,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/352b9f04.yml",
+          "line": 163,
+          "end_line": 163,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/39b83f1b.yml",
+          "line": 13,
+          "end_line": 13,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/3f4bfd09.yml",
+          "line": 149,
+          "end_line": 149,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/4a69e538.yml",
+          "line": 15,
+          "end_line": 15,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/4c58bcca.yml",
+          "line": 55,
+          "end_line": 55,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/5a728af8.yml",
+          "line": 14,
+          "end_line": 14,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/7566c4bf.yml",
+          "line": 57,
+          "end_line": 57,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/7566c4bf.yml",
+          "line": 65,
+          "end_line": 65,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/aa31c733.yml",
+          "line": 29,
+          "end_line": 29,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/b3dad140.yml",
+          "line": 132,
+          "end_line": 132,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/b3dad140.yml",
+          "line": 143,
+          "end_line": 143,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/bf343cf3.yml",
+          "line": 14,
+          "end_line": 14,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/cluster/aa27cc4b.yml",
+          "line": 25,
+          "end_line": 25,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/d4f7f193.yml",
+          "line": 12,
+          "end_line": 12,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/d6f4c6d6.yml",
+          "line": 14,
+          "end_line": 14,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/resource/rest/d8fef7c5.yml",
+          "line": 50,
+          "end_line": 50,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/rest/41f49d06.java",
+          "line": 115,
+          "end_line": 115,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/rest/41f49d06.java",
+          "line": 120,
+          "end_line": 120,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/rest/41f49d06.java",
+          "line": 121,
+          "end_line": 121,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/3957dde5.java",
+          "line": 60,
+          "end_line": 60,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/3957dde5.java",
+          "line": 61,
+          "end_line": 61,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/45680f24.java",
+          "line": 77,
+          "end_line": 77,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/45680f24.java",
+          "line": 82,
+          "end_line": 82,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/45680f24.java",
+          "line": 82,
+          "end_line": 82,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/45680f24.java",
+          "line": 84,
+          "end_line": 84,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/8a0f0701.java",
+          "line": 86,
+          "end_line": 86,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/8b7c0a00.java",
+          "line": 42,
+          "end_line": 42,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/8b7c0a00.java",
+          "line": 43,
+          "end_line": 43,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/b475c48b.java",
+          "line": 110,
+          "end_line": 110,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/b475c48b.java",
+          "line": 111,
+          "end_line": 111,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/b475c48b.java",
+          "line": 112,
+          "end_line": 112,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/b475c48b.java",
+          "line": 118,
+          "end_line": 118,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/b475c48b.java",
+          "line": 119,
+          "end_line": 119,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/b475c48b.java",
+          "line": 120,
+          "end_line": 120,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/bf398449.java",
+          "line": 24,
+          "end_line": 24,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/document/rest/client/e03d5beb.java",
+          "line": 1115,
+          "end_line": 1115,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/document/rest/client/e03d5beb.java",
+          "line": 1123,
+          "end_line": 1123,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/document/rest/client/e03d5beb.java",
+          "line": 1135,
+          "end_line": 1135,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/document/rest/client/e03d5beb.java",
+          "line": 1143,
+          "end_line": 1143,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/document/rest/client/e03d5beb.java",
+          "line": 1479,
+          "end_line": 1479,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/efcc3a68.java",
+          "line": 86,
+          "end_line": 86,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/0f388cab.key",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/1d5b0bff.key",
+          "line": 15,
+          "end_line": 15,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/20026816.key",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/2a6fe145.key",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/2cedcd0c.pem",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/353717b0.key",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/73c36deb.key",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/98700ed4.key",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/c92f5fd9.key",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/caceef37.key",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/cf06c19c.key",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/ec71e8b1.key",
+          "line": 10,
+          "end_line": 10,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/5b1255b0.yml",
+          "line": 51,
+          "end_line": 51,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/8ce860c7.yml",
+          "line": 31,
+          "end_line": 31,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/9288a1ce.yml",
+          "line": 51,
+          "end_line": 51,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/97a38776.yml",
+          "line": 28,
+          "end_line": 28,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/b6a4aa2a.yml",
+          "line": 30,
+          "end_line": 30,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/b6a4aa2a.yml",
+          "line": 381,
+          "end_line": 381,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/client/52181814.key",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/cluster/17601823.yml",
+          "line": 14,
+          "end_line": 14,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/cluster/75648780.yml",
+          "line": 14,
+          "end_line": 14,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/cluster/89ce63c9.yml",
+          "line": 14,
+          "end_line": 14,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/cluster/89ce63c9.yml",
+          "line": 36,
+          "end_line": 36,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/cluster/9214aa55.yml",
+          "line": 14,
+          "end_line": 14,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/cluster/99bfbef8.yml",
+          "line": 14,
+          "end_line": 14,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/cluster/99bfbef8.yml",
+          "line": 335,
+          "end_line": 335,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/cluster/a1894e6d.yml",
+          "line": 15,
+          "end_line": 15,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/cluster/a40eac6a.yml",
+          "line": 14,
+          "end_line": 14,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/cluster/ca3c80a1.yml",
+          "line": 14,
+          "end_line": 14,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/cluster/cac9d97b.yml",
+          "line": 15,
+          "end_line": 15,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/cluster/cac9d97b.yml",
+          "line": 36,
+          "end_line": 36,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/cluster/e2d8d9a5.yml",
+          "line": 14,
+          "end_line": 14,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/template/1045a9d1.yml",
+          "line": 15,
+          "end_line": 15,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/resource/rest/template/62c9c42b.yml",
+          "line": 15,
+          "end_line": 15,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/rest/client/3e3ad95b.java",
+          "line": 20,
+          "end_line": 20,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/rest/client/3e3ad95b.java",
+          "line": 24,
+          "end_line": 24,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/rest/client/d495d126.java",
+          "line": 30,
+          "end_line": 30,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/security/server/d3c55133.java",
+          "line": 43,
+          "end_line": 43,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/server/7f56107e.java",
+          "line": 42,
+          "end_line": 42,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/setting/client/a2972a9f.java",
+          "line": 191,
+          "end_line": 191,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/setting/secure/2125c66c.java",
+          "line": 28,
+          "end_line": 28,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/setting/security/4e97a7a5.java",
+          "line": 13,
+          "end_line": 13,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/setting/security/4e97a7a5.java",
+          "line": 14,
+          "end_line": 14,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/setting/security/b8b50c40.java",
+          "line": 18,
+          "end_line": 18,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/7ee59dea.java",
+          "line": 35,
+          "end_line": 35,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/security/a6d561a8.java",
+          "line": 393,
+          "end_line": 393,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/7e3c662c.java",
+          "line": 35,
+          "end_line": 35,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/7e3c662c.java",
+          "line": 43,
+          "end_line": 43,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/7e3c662c.java",
+          "line": 52,
+          "end_line": 52,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/7e3c662c.java",
+          "line": 61,
+          "end_line": 61,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/7e3c662c.java",
+          "line": 69,
+          "end_line": 69,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/7e3c662c.java",
+          "line": 81,
+          "end_line": 81,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/eedec1c5.java",
+          "line": 45,
+          "end_line": 45,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/eedec1c5.java",
+          "line": 86,
+          "end_line": 86,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/eedec1c5.java",
+          "line": 95,
+          "end_line": 95,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/eedec1c5.java",
+          "line": 104,
+          "end_line": 104,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/eedec1c5.java",
+          "line": 114,
+          "end_line": 114,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/eedec1c5.java",
+          "line": 123,
+          "end_line": 123,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/eedec1c5.java",
+          "line": 132,
+          "end_line": 132,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/eedec1c5.java",
+          "line": 141,
+          "end_line": 141,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/eedec1c5.java",
+          "line": 150,
+          "end_line": 150,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/eedec1c5.java",
+          "line": 163,
+          "end_line": 163,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/eedec1c5.java",
+          "line": 172,
+          "end_line": 172,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/eedec1c5.java",
+          "line": 181,
+          "end_line": 181,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/eedec1c5.java",
+          "line": 190,
+          "end_line": 190,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/eedec1c5.java",
+          "line": 199,
+          "end_line": 199,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/eedec1c5.java",
+          "line": 208,
+          "end_line": 208,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/eedec1c5.java",
+          "line": 219,
+          "end_line": 219,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/tool/setting/eedec1c5.java",
+          "line": 234,
+          "end_line": 234,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/util/conf/lib/ec2934b5.java",
+          "line": 33,
+          "end_line": 33,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/util/conf/resource/lib/1edbc8d7.pem",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/util/conf/resource/lib/22d57dd0.pem",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/util/conf/resource/lib/3754d6fe.pem",
+          "line": 4,
+          "end_line": 4,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/387016a6/test/src/util/conf/resource/lib/cd2f735c.pem",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/conf/template/b5f84ab3",
+          "line": 83,
+          "end_line": 83,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/conf/template/b5f84ab3",
+          "line": 93,
+          "end_line": 93,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/lib/7a820c92.rb",
+          "line": 12,
+          "end_line": 12,
+          "rule": "Basic Auth Credentials",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/0690f4f4.rb",
+          "line": 27,
+          "end_line": 27,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/0e464c7a.rb",
+          "line": 45,
+          "end_line": 45,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/0e464c7a.rb",
+          "line": 267,
+          "end_line": 267,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/0e464c7a.rb",
+          "line": 309,
+          "end_line": 309,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/0e464c7a.rb",
+          "line": 346,
+          "end_line": 346,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/0e464c7a.rb",
+          "line": 412,
+          "end_line": 412,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/0e464c7a.rb",
+          "line": 452,
+          "end_line": 452,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/123eb21e.rb",
+          "line": 26,
+          "end_line": 26,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/14a6877f.rb",
+          "line": 28,
+          "end_line": 28,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/14a6877f.rb",
+          "line": 30,
+          "end_line": 30,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/21ad650d.rb",
+          "line": 125,
+          "end_line": 125,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/2a054fac.rb",
+          "line": 42,
+          "end_line": 42,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/2a054fac.rb",
+          "line": 375,
+          "end_line": 375,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/3b048855.rb",
+          "line": 20,
+          "end_line": 20,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/438f1f52.rb",
+          "line": 6,
+          "end_line": 6,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/438f1f52.rb",
+          "line": 46,
+          "end_line": 46,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/438f1f52.rb",
+          "line": 104,
+          "end_line": 104,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/438f1f52.rb",
+          "line": 113,
+          "end_line": 113,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/4a465bfe.rb",
+          "line": 38,
+          "end_line": 38,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/51efbd88.rb",
+          "line": 19,
+          "end_line": 19,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/6389ae55.rb",
+          "line": 414,
+          "end_line": 414,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/6389ae55.rb",
+          "line": 450,
+          "end_line": 450,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/64e791a9.rb",
+          "line": 48,
+          "end_line": 48,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/69dfdb73.rb",
+          "line": 8,
+          "end_line": 8,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/6e4c7e42.rb",
+          "line": 45,
+          "end_line": 45,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/79358c60.rb",
+          "line": 9,
+          "end_line": 9,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/7e9b3bf5.rb",
+          "line": 29,
+          "end_line": 29,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/7e9b3bf5.rb",
+          "line": 67,
+          "end_line": 67,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/8349f09f.rb",
+          "line": 189,
+          "end_line": 189,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/8349f09f.rb",
+          "line": 218,
+          "end_line": 218,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/90731e60.rb",
+          "line": 29,
+          "end_line": 29,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/90731e60.rb",
+          "line": 30,
+          "end_line": 30,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/9b8a42b3.rb",
+          "line": 30,
+          "end_line": 30,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/9b8a42b3.rb",
+          "line": 71,
+          "end_line": 71,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/a35a845f.rb",
+          "line": 32,
+          "end_line": 32,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/a35a845f.rb",
+          "line": 68,
+          "end_line": 68,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/a76c5e7f.rb",
+          "line": 22,
+          "end_line": 22,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/a76c5e7f.rb",
+          "line": 99,
+          "end_line": 99,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/a76c5e7f.rb",
+          "line": 134,
+          "end_line": 134,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/a76c5e7f.rb",
+          "line": 340,
+          "end_line": 340,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/a76c5e7f.rb",
+          "line": 391,
+          "end_line": 391,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/b3d5c854.rb",
+          "line": 29,
+          "end_line": 29,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/b3d5c854.rb",
+          "line": 67,
+          "end_line": 67,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/b765542b.rb",
+          "line": 9,
+          "end_line": 9,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/d0392256.rb",
+          "line": 16,
+          "end_line": 16,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/e34ea69d.rb",
+          "line": 9,
+          "end_line": 9,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/e4606572.rb",
+          "line": 472,
+          "end_line": 472,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/e4606572.rb",
+          "line": 496,
+          "end_line": 496,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/e4606572.rb",
+          "line": 652,
+          "end_line": 652,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/e4606572.rb",
+          "line": 653,
+          "end_line": 653,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/e74228f3.rb",
+          "line": 20,
+          "end_line": 20,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/f012e074.rb",
+          "line": 58,
+          "end_line": 58,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/f012e074.rb",
+          "line": 348,
+          "end_line": 348,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/spec/ffbbbb2d.rb",
+          "line": 8,
+          "end_line": 8,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/0115f5c0",
+          "line": 5,
+          "end_line": 5,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/2107698d",
+          "line": 21,
+          "end_line": 21,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/2e2e3b6d",
+          "line": 10,
+          "end_line": 10,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/2e2e3b6d",
+          "line": 12,
+          "end_line": 12,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/32617a0b",
+          "line": 7,
+          "end_line": 7,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/34d1b4ca",
+          "line": 6,
+          "end_line": 6,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/3d6171a9",
+          "line": 9,
+          "end_line": 9,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/3d6171a9",
+          "line": 10,
+          "end_line": 10,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/3e2d67a3",
+          "line": 14,
+          "end_line": 14,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/693f3391",
+          "line": 6,
+          "end_line": 6,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/819e128c",
+          "line": 5,
+          "end_line": 5,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/a39eccbf",
+          "line": 7,
+          "end_line": 7,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/b9311aeb",
+          "line": 12,
+          "end_line": 12,
+          "rule": "Basic Auth Credentials",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/c4db55d4",
+          "line": 7,
+          "end_line": 7,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/d76d7ec8",
+          "line": 10,
+          "end_line": 10,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/d76d7ec8",
+          "line": 10,
+          "end_line": 10,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/d90ed18f",
+          "line": 6,
+          "end_line": 6,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/4dccc5be/template/e4843df9",
+          "line": 9,
+          "end_line": 9,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/7ba140d7/conf/899b5d0f.json",
+          "line": 14,
+          "end_line": 14,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/7ba140d7/conf/899b5d0f.json",
+          "line": 33,
+          "end_line": 33,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/7ba140d7/conf/server/2cf1f54b.json",
+          "line": 14,
+          "end_line": 14,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/7ba140d7/conf/server/2cf1f54b.json",
+          "line": 33,
+          "end_line": 33,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/7ba140d7/src/9b6a585f.ts",
+          "line": 4,
+          "end_line": 4,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/7ba140d7/src/server/6f3cb91e.ts",
+          "line": 24,
+          "end_line": 24,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/7ba140d7/src/server/d744a0d2.ts",
+          "line": 3,
+          "end_line": 3,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/7ba140d7/src/server/modul/419082d1.ts",
+          "line": 3,
+          "end_line": 3,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/2388095d.markdown",
+          "line": 55,
+          "end_line": 55,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/2388095d.markdown",
+          "line": 79,
+          "end_line": 79,
+          "rule": "AWS Access Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/45068b3c.markdown",
+          "line": 110,
+          "end_line": 110,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/5706ef94.markdown",
+          "line": 265,
+          "end_line": 265,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/5706ef94.markdown",
+          "line": 282,
+          "end_line": 282,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/6a5091b9.markdown",
+          "line": 64,
+          "end_line": 64,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/6a5091b9.markdown",
+          "line": 100,
+          "end_line": 100,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/8dc05ac4.markdown",
+          "line": 20,
+          "end_line": 20,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/a0a7ff4d.markdown",
+          "line": 22,
+          "end_line": 22,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/b21082c1.markdown",
+          "line": 200,
+          "end_line": 200,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/b21082c1.markdown",
+          "line": 213,
+          "end_line": 213,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/cluster/1df8066f.markdown",
+          "line": 48,
+          "end_line": 48,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/cluster/1df8066f.markdown",
+          "line": 137,
+          "end_line": 137,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/cluster/1df8066f.markdown",
+          "line": 259,
+          "end_line": 259,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/cluster/2562df2b.markdown",
+          "line": 45,
+          "end_line": 45,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/cluster/4c5178a5.markdown",
+          "line": 33,
+          "end_line": 33,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/cluster/4c5178a5.markdown",
+          "line": 104,
+          "end_line": 104,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/cluster/4c5178a5.markdown",
+          "line": 193,
+          "end_line": 193,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/cluster/76df5dab.markdown",
+          "line": 46,
+          "end_line": 46,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/cluster/90fa2e81.markdown",
+          "line": 33,
+          "end_line": 33,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/cluster/ac59a8ba.markdown",
+          "line": 34,
+          "end_line": 34,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/cluster/edbf0490.markdown",
+          "line": 21,
+          "end_line": 21,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/cluster/fdda8869.markdown",
+          "line": 33,
+          "end_line": 33,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/cluster/python/62527f76.markdown",
+          "line": 46,
+          "end_line": 46,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/cluster/python/6d5a85e9.markdown",
+          "line": 33,
+          "end_line": 33,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/cluster/python/7b655d32.markdown",
+          "line": 49,
+          "end_line": 49,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/cluster/python/7b655d32.markdown",
+          "line": 128,
+          "end_line": 128,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/cluster/python/7b655d32.markdown",
+          "line": 235,
+          "end_line": 235,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/dddc4084.markdown",
+          "line": 40,
+          "end_line": 40,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/f9cd9bbe.markdown",
+          "line": 22,
+          "end_line": 22,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/fad11a81.markdown",
+          "line": 39,
+          "end_line": 39,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/python/2489fcb7.markdown",
+          "line": 228,
+          "end_line": 228,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/python/2489fcb7.markdown",
+          "line": 240,
+          "end_line": 240,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/python/8cad2330.markdown",
+          "line": 40,
+          "end_line": 40,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/docs/python/fdfecdbf.markdown",
+          "line": 39,
+          "end_line": 39,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/05ebaa5d.go",
+          "line": 230,
+          "end_line": 230,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/1117fc60.go",
+          "line": 55,
+          "end_line": 55,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/274df13c.tf",
+          "line": 20,
+          "end_line": 20,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/274df13c.tf",
+          "line": 33,
+          "end_line": 33,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/38be0f74.go",
+          "line": 2796,
+          "end_line": 2796,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/38be0f74.go",
+          "line": 3706,
+          "end_line": 3706,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/38be0f74.go",
+          "line": 3734,
+          "end_line": 3734,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/38be0f74.go",
+          "line": 3806,
+          "end_line": 3806,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/38be0f74.go",
+          "line": 3940,
+          "end_line": 3940,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/39d9fbf7.go",
+          "line": 1427,
+          "end_line": 1427,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/39d9fbf7.go",
+          "line": 1436,
+          "end_line": 1436,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/39d9fbf7.go",
+          "line": 1461,
+          "end_line": 1461,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/3ae6d05e.go",
+          "line": 19,
+          "end_line": 19,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/409ef336.tf",
+          "line": 16,
+          "end_line": 16,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/409ef336.tf",
+          "line": 31,
+          "end_line": 31,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/4b0b38cd.go",
+          "line": 507,
+          "end_line": 507,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/4d5ba687.go",
+          "line": 113,
+          "end_line": 113,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/4fe4e5e3.tf",
+          "line": 14,
+          "end_line": 14,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/4fe4e5e3.tf",
+          "line": 27,
+          "end_line": 27,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/5c65515a.go",
+          "line": 447,
+          "end_line": 447,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/5e72cebc.go",
+          "line": 230,
+          "end_line": 230,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/5fb4d9d0.gtpl",
+          "line": 7,
+          "end_line": 7,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/5fb4d9d0.gtpl",
+          "line": 20,
+          "end_line": 20,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/62c4d66e.go",
+          "line": 110,
+          "end_line": 110,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/62c4d66e.go",
+          "line": 115,
+          "end_line": 115,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/6591b00a.go",
+          "line": 195,
+          "end_line": 195,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/6591b00a.go",
+          "line": 214,
+          "end_line": 214,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/6591b00a.go",
+          "line": 224,
+          "end_line": 224,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/6591b00a.go",
+          "line": 241,
+          "end_line": 241,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/6591b00a.go",
+          "line": 251,
+          "end_line": 251,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/6ed71b6d.tf",
+          "line": 16,
+          "end_line": 16,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/6ed71b6d.tf",
+          "line": 32,
+          "end_line": 32,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/746d0bfe.go",
+          "line": 51,
+          "end_line": 51,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/77ce4bbb.go",
+          "line": 1958,
+          "end_line": 1958,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/8650b458.go",
+          "line": 203,
+          "end_line": 203,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/8b955171.go",
+          "line": 2747,
+          "end_line": 2747,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/8b955171.go",
+          "line": 3184,
+          "end_line": 3184,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/99cfe84d.go",
+          "line": 289,
+          "end_line": 289,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/99cfe84d.go",
+          "line": 312,
+          "end_line": 312,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a13e9342.go",
+          "line": 2357,
+          "end_line": 2357,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a13e9342.go",
+          "line": 2381,
+          "end_line": 2381,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a13e9342.go",
+          "line": 2426,
+          "end_line": 2426,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a13e9342.go",
+          "line": 2427,
+          "end_line": 2427,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a13e9342.go",
+          "line": 2447,
+          "end_line": 2447,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a13e9342.go",
+          "line": 3449,
+          "end_line": 3449,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a13e9342.go",
+          "line": 4143,
+          "end_line": 4143,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a13e9342.go",
+          "line": 4453,
+          "end_line": 4453,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a13e9342.go",
+          "line": 4470,
+          "end_line": 4470,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a13e9342.go",
+          "line": 4693,
+          "end_line": 4693,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a13e9342.go",
+          "line": 4705,
+          "end_line": 4705,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a13e9342.go",
+          "line": 4835,
+          "end_line": 4835,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a13e9342.go",
+          "line": 4857,
+          "end_line": 4857,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a71c03e1.tf",
+          "line": 23,
+          "end_line": 23,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/a71c03e1.tf",
+          "line": 36,
+          "end_line": 36,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/app/87ecff12.go",
+          "line": 75,
+          "end_line": 75,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/app/b6ad2d5e.go",
+          "line": 1215,
+          "end_line": 1215,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/app/b6ad2d5e.go",
+          "line": 1218,
+          "end_line": 1218,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/app/b6ad2d5e.go",
+          "line": 1229,
+          "end_line": 1229,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/app/b6ad2d5e.go",
+          "line": 1290,
+          "end_line": 1290,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/214f9140.go",
+          "line": 449,
+          "end_line": 449,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/214f9140.go",
+          "line": 473,
+          "end_line": 473,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/309ff482.go",
+          "line": 139,
+          "end_line": 139,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1099,
+          "end_line": 1099,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1116,
+          "end_line": 1116,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1135,
+          "end_line": 1135,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1152,
+          "end_line": 1152,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1193,
+          "end_line": 1193,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1236,
+          "end_line": 1236,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1252,
+          "end_line": 1252,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1291,
+          "end_line": 1291,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1309,
+          "end_line": 1309,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1326,
+          "end_line": 1326,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1343,
+          "end_line": 1343,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1403,
+          "end_line": 1403,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1425,
+          "end_line": 1425,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1455,
+          "end_line": 1455,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1477,
+          "end_line": 1477,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1497,
+          "end_line": 1497,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1569,
+          "end_line": 1569,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1637,
+          "end_line": 1637,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1702,
+          "end_line": 1702,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1720,
+          "end_line": 1720,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1741,
+          "end_line": 1741,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1761,
+          "end_line": 1761,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1782,
+          "end_line": 1782,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1807,
+          "end_line": 1807,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1827,
+          "end_line": 1827,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1842,
+          "end_line": 1842,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1880,
+          "end_line": 1880,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/427ab3e2.go",
+          "line": 1925,
+          "end_line": 1925,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/4a7b7673.go",
+          "line": 159,
+          "end_line": 159,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/4a7b7673.go",
+          "line": 316,
+          "end_line": 316,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/63094fdd.go",
+          "line": 823,
+          "end_line": 823,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/63094fdd.go",
+          "line": 895,
+          "end_line": 895,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/63094fdd.go",
+          "line": 981,
+          "end_line": 981,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/63094fdd.go",
+          "line": 1204,
+          "end_line": 1204,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/63094fdd.go",
+          "line": 1233,
+          "end_line": 1233,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/63094fdd.go",
+          "line": 1263,
+          "end_line": 1263,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 3657,
+          "end_line": 3657,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 3752,
+          "end_line": 3752,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 3880,
+          "end_line": 3880,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 3944,
+          "end_line": 3944,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 4079,
+          "end_line": 4079,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 4109,
+          "end_line": 4109,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 4140,
+          "end_line": 4140,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 4170,
+          "end_line": 4170,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 4209,
+          "end_line": 4209,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 4223,
+          "end_line": 4223,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 4383,
+          "end_line": 4383,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 4396,
+          "end_line": 4396,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 4520,
+          "end_line": 4520,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 4535,
+          "end_line": 4535,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 4549,
+          "end_line": 4549,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 4565,
+          "end_line": 4565,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 4582,
+          "end_line": 4582,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 4670,
+          "end_line": 4670,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 4759,
+          "end_line": 4759,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 4852,
+          "end_line": 4852,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 4909,
+          "end_line": 4909,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 5250,
+          "end_line": 5250,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 5263,
+          "end_line": 5263,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 5276,
+          "end_line": 5276,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 5383,
+          "end_line": 5383,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 5424,
+          "end_line": 5424,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 5529,
+          "end_line": 5529,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 5640,
+          "end_line": 5640,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 5712,
+          "end_line": 5712,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 5803,
+          "end_line": 5803,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 5822,
+          "end_line": 5822,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 5846,
+          "end_line": 5846,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 5872,
+          "end_line": 5872,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 5908,
+          "end_line": 5908,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 5937,
+          "end_line": 5937,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 5962,
+          "end_line": 5962,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 5987,
+          "end_line": 5987,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 6012,
+          "end_line": 6012,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 6043,
+          "end_line": 6043,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 6069,
+          "end_line": 6069,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 6094,
+          "end_line": 6094,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 6131,
+          "end_line": 6131,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 6165,
+          "end_line": 6165,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 6196,
+          "end_line": 6196,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 6225,
+          "end_line": 6225,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 6239,
+          "end_line": 6239,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 6249,
+          "end_line": 6249,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 6311,
+          "end_line": 6311,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 6333,
+          "end_line": 6333,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/6694e012.go",
+          "line": 6445,
+          "end_line": 6445,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/66e5f6bd.go",
+          "line": 1199,
+          "end_line": 1199,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/66e5f6bd.go",
+          "line": 1237,
+          "end_line": 1237,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/66e5f6bd.go",
+          "line": 1434,
+          "end_line": 1434,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/66e5f6bd.go",
+          "line": 1491,
+          "end_line": 1491,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/66e5f6bd.go",
+          "line": 1637,
+          "end_line": 1637,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/66e5f6bd.go",
+          "line": 1696,
+          "end_line": 1696,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/66e5f6bd.go",
+          "line": 1724,
+          "end_line": 1724,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/66e5f6bd.go",
+          "line": 1753,
+          "end_line": 1753,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/cluster/66e5f6bd.go",
+          "line": 1778,
+          "end_line": 1778,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/conf/0da1bb14.go",
+          "line": 403,
+          "end_line": 403,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/conf/0da1bb14.go",
+          "line": 414,
+          "end_line": 414,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/e9bc4964.go",
+          "line": 2982,
+          "end_line": 2982,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/e9bc4964.go",
+          "line": 4080,
+          "end_line": 4080,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/e9bc4964.go",
+          "line": 4192,
+          "end_line": 4192,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/e9bc4964.go",
+          "line": 4227,
+          "end_line": 4227,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/e9bc4964.go",
+          "line": 4302,
+          "end_line": 4302,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f38cb185.go",
+          "line": 517,
+          "end_line": 517,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f38cb185.go",
+          "line": 580,
+          "end_line": 580,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f38cb185.go",
+          "line": 928,
+          "end_line": 928,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f38cb185.go",
+          "line": 1006,
+          "end_line": 1006,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f41c550e.go",
+          "line": 3186,
+          "end_line": 3186,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f41c550e.go",
+          "line": 4334,
+          "end_line": 4334,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f41c550e.go",
+          "line": 4354,
+          "end_line": 4354,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f41c550e.go",
+          "line": 4379,
+          "end_line": 4379,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f41c550e.go",
+          "line": 4448,
+          "end_line": 4448,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f563bccc.go",
+          "line": 275,
+          "end_line": 275,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f563bccc.go",
+          "line": 294,
+          "end_line": 294,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f563bccc.go",
+          "line": 581,
+          "end_line": 581,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f563bccc.go",
+          "line": 626,
+          "end_line": 626,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f6903da3.go",
+          "line": 887,
+          "end_line": 887,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f6903da3.go",
+          "line": 921,
+          "end_line": 921,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/f6c527d0.go",
+          "line": 226,
+          "end_line": 226,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/fab512bd.go",
+          "line": 233,
+          "end_line": 233,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/fc42b791.go",
+          "line": 709,
+          "end_line": 709,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/fc42b791.go",
+          "line": 1141,
+          "end_line": 1141,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/fc42b791.go",
+          "line": 1202,
+          "end_line": 1202,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/ffe06b6c.go",
+          "line": 202,
+          "end_line": 202,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/ffe06b6c.go",
+          "line": 214,
+          "end_line": 214,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/ffe06b6c.go",
+          "line": 230,
+          "end_line": 230,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/fixture/14cc9236",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/8f4427e8/test/internal/server/310fa594.go",
+          "line": 386,
+          "end_line": 386,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9128de73/_/eaf30260.yaml",
+          "line": 36,
+          "end_line": 36,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9128de73/server/19133b7a.yaml",
+          "line": 41,
+          "end_line": 41,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9128de73/test/cc3efc56.yaml",
+          "line": 6,
+          "end_line": 6,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9128de73/test/cc3efc56.yaml",
+          "line": 7,
+          "end_line": 7,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9128de73/test/cc3efc56.yaml",
+          "line": 8,
+          "end_line": 8,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9128de73/test/cc3efc56.yaml",
+          "line": 15,
+          "end_line": 15,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9128de73/test/cc3efc56.yaml",
+          "line": 16,
+          "end_line": 16,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/9128de73/test/pkg/e9f5b47b.go",
+          "line": 52,
+          "end_line": 52,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/92f440ce/_/03382004.php",
+          "line": 46,
+          "end_line": 46,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/92f440ce/_/c733849e.php",
+          "line": 58,
+          "end_line": 58,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/92f440ce/test/8078b294.php",
+          "line": 53,
+          "end_line": 53,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/92f440ce/test/8d704628.php",
+          "line": 30,
+          "end_line": 30,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/92f440ce/test/cfd4c67c.php",
+          "line": 98,
+          "end_line": 98,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/92f440ce/test/code/5e954272.php",
+          "line": 25,
+          "end_line": 25,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/92f440ce/test/code/65359cbe.php",
+          "line": 24,
+          "end_line": 24,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/92f440ce/test/code/65359cbe.php",
+          "line": 33,
+          "end_line": 33,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/92f440ce/test/code/65359cbe.php",
+          "line": 36,
+          "end_line": 36,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/92f440ce/test/edd46b33.php",
+          "line": 73,
+          "end_line": 73,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/92f440ce/test/edd46b33.php",
+          "line": 103,
+          "end_line": 103,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/a0abd87c/test/fixture/dab45cee.json",
+          "line": 2,
+          "end_line": 2,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/afdd01d8/_/344c39fb.yml",
+          "line": 17,
+          "end_line": 17,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/afdd01d8/_/344c39fb.yml",
+          "line": 20,
+          "end_line": 20,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/afdd01d8/_/84f0ebf3.dist",
+          "line": 5,
+          "end_line": 5,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/afdd01d8/_/84f0ebf3.dist",
+          "line": 13,
+          "end_line": 13,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/afdd01d8/_/84f0ebf3.dist",
+          "line": 21,
+          "end_line": 21,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/afdd01d8/_/84f0ebf3.dist",
+          "line": 29,
+          "end_line": 29,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/afdd01d8/_/84f0ebf3.dist",
+          "line": 38,
+          "end_line": 38,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/afdd01d8/_/84f0ebf3.dist",
+          "line": 41,
+          "end_line": 41,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/afdd01d8/docker/e45e45ba.yml",
+          "line": 11,
+          "end_line": 11,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/afdd01d8/docker/e45e45ba.yml",
+          "line": 13,
+          "end_line": 13,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/afdd01d8/docker/e45e45ba.yml",
+          "line": 23,
+          "end_line": 23,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/afdd01d8/docker/e45e45ba.yml",
+          "line": 46,
+          "end_line": 46,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/afdd01d8/docker/e45e45ba.yml",
+          "line": 57,
+          "end_line": 57,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/afdd01d8/test/03609cb6.yml",
+          "line": 16,
+          "end_line": 16,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/afdd01d8/test/03609cb6.yml",
+          "line": 23,
+          "end_line": 23,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/afdd01d8/test/03609cb6.yml",
+          "line": 37,
+          "end_line": 37,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/4126f97d.java",
+          "line": 45,
+          "end_line": 45,
+          "rule": "Base64 High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/9eef4790.properties",
+          "line": 176,
+          "end_line": 176,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/9eef4790.properties",
+          "line": 496,
+          "end_line": 496,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/9eef4790.properties",
+          "line": 498,
+          "end_line": 498,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/9eef4790.properties",
+          "line": 537,
+          "end_line": 537,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/9eef4790.properties",
+          "line": 541,
+          "end_line": 541,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/9eef4790.properties",
+          "line": 620,
+          "end_line": 620,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/f31843d1.properties",
+          "line": 99,
+          "end_line": 99,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/f31843d1.properties",
+          "line": 101,
+          "end_line": 101,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/resource/app/b204a7df.properties",
+          "line": 8,
+          "end_line": 8,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/b6263275/src/resource/app/b204a7df.properties",
+          "line": 9,
+          "end_line": 9,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/f5e5719b/internal/init/b535c2ca.go",
+          "line": 37,
+          "end_line": 37,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/f5e5719b/internal/init/b535c2ca.go",
+          "line": 38,
+          "end_line": 38,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/f5e5719b/test/0204df43.go",
+          "line": 231,
+          "end_line": 231,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/f5e5719b/test/0204df43.go",
+          "line": 304,
+          "end_line": 304,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/f5e5719b/test/9d9c3767.go",
+          "line": 285,
+          "end_line": 285,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/f5e5719b/test/ab68b514.go",
+          "line": 220,
+          "end_line": 220,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/f5e5719b/test/ab68b514.go",
+          "line": 237,
+          "end_line": 237,
+          "rule": "Secret Keyword",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/f5e5719b/test/internal/9ebaf615.go",
+          "line": 32,
+          "end_line": 32,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/f5e5719b/test/internal/9ebaf615.go",
+          "line": 35,
+          "end_line": 35,
+          "rule": "Hex High Entropy String",
+          "masked_value": "[REDACTED]"
+        },
+        {
+          "path": "data/f5e5719b/test/internal/e4348ea4.key",
+          "line": 1,
+          "end_line": 1,
+          "rule": "Private Key",
+          "masked_value": "[REDACTED]"
+        }
+      ],
+      "configuration": {
+        "plugins_used": [
+          {
+            "name": "ArtifactoryDetector"
+          },
+          {
+            "name": "AWSKeyDetector"
+          },
+          {
+            "name": "AzureStorageKeyDetector"
+          },
+          {
+            "name": "Base64HighEntropyString",
+            "limit": 4.5
+          },
+          {
+            "name": "BasicAuthDetector"
+          },
+          {
+            "name": "CloudantDetector"
+          },
+          {
+            "name": "DiscordBotTokenDetector"
+          },
+          {
+            "name": "GitHubTokenDetector"
+          },
+          {
+            "name": "GitLabTokenDetector"
+          },
+          {
+            "name": "HexHighEntropyString",
+            "limit": 3.0
+          },
+          {
+            "name": "IbmCloudIamDetector"
+          },
+          {
+            "name": "IbmCosHmacDetector"
+          },
+          {
+            "name": "IPPublicDetector"
+          },
+          {
+            "name": "JwtTokenDetector"
+          },
+          {
+            "name": "KeywordDetector",
+            "keyword_exclude": ""
+          },
+          {
+            "name": "MailchimpDetector"
+          },
+          {
+            "name": "NpmDetector"
+          },
+          {
+            "name": "OpenAIDetector"
+          },
+          {
+            "name": "PrivateKeyDetector"
+          },
+          {
+            "name": "PypiTokenDetector"
+          },
+          {
+            "name": "SendGridDetector"
+          },
+          {
+            "name": "SlackDetector"
+          },
+          {
+            "name": "SoftlayerDetector"
+          },
+          {
+            "name": "SquareOAuthDetector"
+          },
+          {
+            "name": "StripeDetector"
+          },
+          {
+            "name": "TelegramBotTokenDetector"
+          },
+          {
+            "name": "TwilioKeyDetector"
+          }
+        ],
+        "filters_used": [
+          {
+            "path": "detect_secrets.filters.allowlist.is_line_allowlisted"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_indirect_reference"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_likely_id_string"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_lock_file"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_not_alphanumeric_string"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_potential_uuid"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_prefixed_with_dollar_sign"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_sequential_string"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_swagger_file"
+          },
+          {
+            "path": "detect_secrets.filters.heuristic.is_templated_secret"
+          }
+        ]
+      }
+    }
+  },
+  "notes": [
+    "Metrics concern annotated T/F lines only; unlabeled and X findings are separate.",
+    "Multiline ranges are expanded as reported by each tool. A header-only private-key report does not cover body lines.",
+    "Files are presented equally; tool-specific internal filters may still skip content. Successful exit is not proof every byte was inspected."
+  ],
+  "runner_sha256": "dc0bd5a80c59408dbf24bf3c4ab365343ee46db6c9c323048ed225abc1db1271",
+  "scoring_sha256": "5848c2bfbab57c0866e37f47140a13fa17ed29960516819e43a88e59bdebe7e5",
+  "previous_version_same_inputs": {
+    "status": "heldout_evaluation",
+    "secretguard_version": "0.4.0",
+    "creddata_commit": "01e3d135a90f46c9a7965683b24a05d12e136b33",
+    "scoring_unit": "unique annotated file/line",
+    "scanned_files": 657,
+    "skipped_files": [],
+    "unscanned_annotated_lines": 0,
+    "coverage_policy": "Skipped files remain in denominators; missing T predictions count as FN",
+    "evaluation_split_scanned": true,
+    "settings": {
+      "entropy_threshold": 4.0,
+      "entropy_min_length": 20,
+      "entropy_max_length": 256,
+      "max_file_bytes": 1000000,
+      "generic_key_min_length": 16,
+      "generic_key_min_entropy": 3.5,
+      "filtered_entropy_requires_secret_context": true
+    },
+    "modes": {
+      "regex": {
+        "tp": 1363,
+        "fp": 701,
+        "tn": 1146,
+        "fn": 269,
+        "x_lines": 267,
+        "x_predicted_lines": 233,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 547,
+        "precision_labeled": 0.6603682170542635,
+        "recall_labeled": 0.835171568627451,
+        "f1_labeled": 0.7375541125541125,
+        "findings": 2878,
+        "predicted_lines": 2844,
+        "seconds": 1.7316
+      },
+      "regex_entropy": {
+        "tp": 1422,
+        "fp": 797,
+        "tn": 1050,
+        "fn": 210,
+        "x_lines": 267,
+        "x_predicted_lines": 236,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 3231,
+        "precision_labeled": 0.6408292023433979,
+        "recall_labeled": 0.8713235294117647,
+        "f1_labeled": 0.7385094780576473,
+        "findings": 5743,
+        "predicted_lines": 5686,
+        "seconds": 2.0394
+      },
+      "filtered": {
+        "tp": 1368,
+        "fp": 696,
+        "tn": 1151,
+        "fn": 264,
+        "x_lines": 267,
+        "x_predicted_lines": 230,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 534,
+        "precision_labeled": 0.6627906976744186,
+        "recall_labeled": 0.8382352941176471,
+        "f1_labeled": 0.7402597402597403,
+        "findings": 2861,
+        "predicted_lines": 2828,
+        "seconds": 2.0983
+      }
+    }
+  },
+  "freeze_sha256": "92390026f6ac302953aff2cfb00204f802b39a69eaaca71ee9e7e3d42cafa56b",
+  "final_runner_sha256": "e0b439db87ca5089b3539d2246ffb7ff80c0d2366f77c19dfad3da4d5b2f3434",
+  "completed_at": "2026-11-29T20:28:03.014857+00:00",
+  "label_summary": {
+    "F": 1807,
+    "T": 1066,
+    "X": 273
+  },
+  "supplementary_views": {
+    "0.4.0 regex": {
+      "pem_blocks": {
+        "tp": 23,
+        "fp": 3,
+        "tn": 2,
+        "fn": 6,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": 0.8846153846153846,
+        "recall_labeled": 0.7931034482758621,
+        "f1_labeled": 0.8363636363636363
+      },
+      "non_pem_lines": {
+        "tp": 890,
+        "fp": 653,
+        "tn": 1129,
+        "fn": 135,
+        "x_lines": 267,
+        "x_predicted_lines": 233,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 547,
+        "precision_labeled": 0.5767984445884641,
+        "recall_labeled": 0.8682926829268293,
+        "f1_labeled": 0.6931464174454829
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 913,
+        "fp": 656,
+        "tn": 1131,
+        "fn": 141,
+        "x_lines": 267,
+        "x_predicted_lines": 233,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 547,
+        "precision_labeled": 0.5818992989165074,
+        "recall_labeled": 0.8662239089184061,
+        "f1_labeled": 0.6961494471978651
+      },
+      "pem_annotation_blocks": 34,
+      "pem_annotation_lines": 672
+    },
+    "0.4.0 regex_entropy": {
+      "pem_blocks": {
+        "tp": 25,
+        "fp": 3,
+        "tn": 2,
+        "fn": 4,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": 0.8928571428571429,
+        "recall_labeled": 0.8620689655172413,
+        "f1_labeled": 0.8771929824561403
+      },
+      "non_pem_lines": {
+        "tp": 947,
+        "fp": 749,
+        "tn": 1033,
+        "fn": 78,
+        "x_lines": 267,
+        "x_predicted_lines": 236,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 3231,
+        "precision_labeled": 0.558372641509434,
+        "recall_labeled": 0.9239024390243903,
+        "f1_labeled": 0.6960676221977214
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 972,
+        "fp": 752,
+        "tn": 1035,
+        "fn": 82,
+        "x_lines": 267,
+        "x_predicted_lines": 236,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 3231,
+        "precision_labeled": 0.5638051044083526,
+        "recall_labeled": 0.9222011385199241,
+        "f1_labeled": 0.6997840172786177
+      },
+      "pem_annotation_blocks": 34,
+      "pem_annotation_lines": 672
+    },
+    "0.4.0 filtered": {
+      "pem_blocks": {
+        "tp": 25,
+        "fp": 3,
+        "tn": 2,
+        "fn": 4,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": 0.8928571428571429,
+        "recall_labeled": 0.8620689655172413,
+        "f1_labeled": 0.8771929824561403
+      },
+      "non_pem_lines": {
+        "tp": 893,
+        "fp": 648,
+        "tn": 1134,
+        "fn": 132,
+        "x_lines": 267,
+        "x_predicted_lines": 230,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 534,
+        "precision_labeled": 0.5794938351719663,
+        "recall_labeled": 0.871219512195122,
+        "f1_labeled": 0.696024941543258
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 918,
+        "fp": 651,
+        "tn": 1136,
+        "fn": 136,
+        "x_lines": 267,
+        "x_predicted_lines": 230,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 534,
+        "precision_labeled": 0.5850860420650096,
+        "recall_labeled": 0.8709677419354839,
+        "f1_labeled": 0.6999618757148304
+      },
+      "pem_annotation_blocks": 34,
+      "pem_annotation_lines": 672
+    },
+    "0.5.0 regex": {
+      "pem_blocks": {
+        "tp": 23,
+        "fp": 3,
+        "tn": 2,
+        "fn": 6,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": 0.8846153846153846,
+        "recall_labeled": 0.7931034482758621,
+        "f1_labeled": 0.8363636363636363
+      },
+      "non_pem_lines": {
+        "tp": 904,
+        "fp": 656,
+        "tn": 1126,
+        "fn": 121,
+        "x_lines": 267,
+        "x_predicted_lines": 233,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 562,
+        "precision_labeled": 0.5794871794871795,
+        "recall_labeled": 0.8819512195121951,
+        "f1_labeled": 0.6994197292069633
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 927,
+        "fp": 659,
+        "tn": 1128,
+        "fn": 127,
+        "x_lines": 267,
+        "x_predicted_lines": 233,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 562,
+        "precision_labeled": 0.5844892812105927,
+        "recall_labeled": 0.8795066413662239,
+        "f1_labeled": 0.7022727272727273
+      },
+      "pem_annotation_blocks": 34,
+      "pem_annotation_lines": 672
+    },
+    "0.5.0 regex_entropy": {
+      "pem_blocks": {
+        "tp": 25,
+        "fp": 3,
+        "tn": 2,
+        "fn": 4,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": 0.8928571428571429,
+        "recall_labeled": 0.8620689655172413,
+        "f1_labeled": 0.8771929824561403
+      },
+      "non_pem_lines": {
+        "tp": 961,
+        "fp": 752,
+        "tn": 1030,
+        "fn": 64,
+        "x_lines": 267,
+        "x_predicted_lines": 236,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 3246,
+        "precision_labeled": 0.5610040863981319,
+        "recall_labeled": 0.937560975609756,
+        "f1_labeled": 0.701972242512783
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 986,
+        "fp": 755,
+        "tn": 1032,
+        "fn": 68,
+        "x_lines": 267,
+        "x_predicted_lines": 236,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 3246,
+        "precision_labeled": 0.5663411832280298,
+        "recall_labeled": 0.9354838709677419,
+        "f1_labeled": 0.7055456171735242
+      },
+      "pem_annotation_blocks": 34,
+      "pem_annotation_lines": 672
+    },
+    "0.5.0 filtered": {
+      "pem_blocks": {
+        "tp": 25,
+        "fp": 3,
+        "tn": 2,
+        "fn": 4,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": 0.8928571428571429,
+        "recall_labeled": 0.8620689655172413,
+        "f1_labeled": 0.8771929824561403
+      },
+      "non_pem_lines": {
+        "tp": 907,
+        "fp": 643,
+        "tn": 1139,
+        "fn": 118,
+        "x_lines": 267,
+        "x_predicted_lines": 220,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 541,
+        "precision_labeled": 0.5851612903225807,
+        "recall_labeled": 0.8848780487804878,
+        "f1_labeled": 0.7044660194174758
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 932,
+        "fp": 646,
+        "tn": 1141,
+        "fn": 122,
+        "x_lines": 267,
+        "x_predicted_lines": 220,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 541,
+        "precision_labeled": 0.5906210392902408,
+        "recall_labeled": 0.8842504743833017,
+        "f1_labeled": 0.7082066869300911
+      },
+      "pem_annotation_blocks": 34,
+      "pem_annotation_lines": 672
+    },
+    "gitleaks": {
+      "pem_blocks": {
+        "tp": 29,
+        "fp": 3,
+        "tn": 2,
+        "fn": 0,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": 0.90625,
+        "recall_labeled": 1.0,
+        "f1_labeled": 0.9508196721311475
+      },
+      "non_pem_lines": {
+        "tp": 142,
+        "fp": 3,
+        "tn": 1779,
+        "fn": 883,
+        "x_lines": 267,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 19,
+        "precision_labeled": 0.9793103448275862,
+        "recall_labeled": 0.13853658536585367,
+        "f1_labeled": 0.24273504273504273
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 171,
+        "fp": 6,
+        "tn": 1781,
+        "fn": 883,
+        "x_lines": 267,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 19,
+        "precision_labeled": 0.9661016949152542,
+        "recall_labeled": 0.16223908918406071,
+        "f1_labeled": 0.2778229082047116
+      },
+      "pem_annotation_blocks": 34,
+      "pem_annotation_lines": 672
+    },
+    "detect-secrets": {
+      "pem_blocks": {
+        "tp": 24,
+        "fp": 3,
+        "tn": 2,
+        "fn": 5,
+        "x_lines": 0,
+        "x_predicted_lines": 0,
+        "conflicting_lines": 0,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 0,
+        "precision_labeled": 0.8888888888888888,
+        "recall_labeled": 0.8275862068965517,
+        "f1_labeled": 0.8571428571428571
+      },
+      "non_pem_lines": {
+        "tp": 326,
+        "fp": 77,
+        "tn": 1705,
+        "fn": 699,
+        "x_lines": 267,
+        "x_predicted_lines": 115,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 55,
+        "precision_labeled": 0.8089330024813896,
+        "recall_labeled": 0.3180487804878049,
+        "f1_labeled": 0.4565826330532213
+      },
+      "pem_collapsed_mixed_units": {
+        "tp": 350,
+        "fp": 80,
+        "tn": 1707,
+        "fn": 704,
+        "x_lines": 267,
+        "x_predicted_lines": 115,
+        "conflicting_lines": 17,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 55,
+        "precision_labeled": 0.813953488372093,
+        "recall_labeled": 0.33206831119544594,
+        "f1_labeled": 0.4716981132075472
+      },
+      "pem_annotation_blocks": 34,
+      "pem_annotation_lines": 672
+    }
+  }
+}

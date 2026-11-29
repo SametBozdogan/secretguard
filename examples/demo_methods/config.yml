@@ -1,0 +1,5 @@
+# Synthetic demo fixture. No value here is a usable credential.
+database:
+  db_password: SyntheticDemoPass-77
+  api_token: ${API_TOKEN}
+session_secret: Session Secret goes here

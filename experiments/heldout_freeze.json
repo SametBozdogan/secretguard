@@ -1,0 +1,14 @@
+{
+  "frozen_before_evaluation": true,
+  "created_at": "2026-11-17T10:57:32.697936+00:00",
+  "hashes": {
+    "secretguard\\scanner.py": "be41b1c764b31a55e70c20f11020f736cd6794d0a6f6a0da4ab21071ef7aec8b",
+    "secretguard\\benchmark.py": "9cdd1e716b95a617b16fcf0d770ffcd62c4614b3a20473d0b9c53012005b9872",
+    "secretguard\\compare.py": "dc0bd5a80c59408dbf24bf3c4ab365343ee46db6c9c323048ed225abc1db1271",
+    "secretguard\\supplement.py": "ee4718ff1f4af0bc771d05a05c139021f44524daff8f1be5a9793b5db5d4254c",
+    "experiments\\creddata_manifest.json": "14f4d27cd23db98f4ec96b4b4fc589e3745fdf5562b6f42d5ae36bcb697f4dfe",
+    ".tools\\gitleaks.exe": "17157e2ee8b76fc8b1d8bee607a250e34b8a8023c8bc81822d4b5ee4d78fcb7c",
+    ".venv\\Scripts\\detect-secrets.exe": "58b15bfa0b6c6a421cad60929a0eb3bd5b8d8deccb5aa507b779ff0e509f0739"
+  },
+  "policy": "Existing v0.2 rules and thresholds unchanged; reserved evaluation repositories only."
+}

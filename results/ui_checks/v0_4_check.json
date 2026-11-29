@@ -1,0 +1,17 @@
+{
+  "version": "0.4.0",
+  "browser_verified": [
+    "AI version selection",
+    "new evaluation table and chart",
+    "real comparison CSV download"
+  ],
+  "download": {
+    "path": "C:\\Users\\Samet\\Downloads\\secretguard_comparison (2).csv",
+    "sha256": "2533a34b25e78506ac14f1372fd972d0aea4b819c864e86104cd3dd7944bf819",
+    "rows": 8,
+    "passed": true
+  },
+  "unit_tests_passed": 47,
+  "freeze_verified": true,
+  "demo_verified": true
+}

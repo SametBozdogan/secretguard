@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-11-29",
+  "app_version": "0.5.0",
+  "how": "Streamlit 1.67 on 127.0.0.1:8501 driven in the Claude desktop built-in browser",
+  "checks": {
+    "demo_methods filtered scan": "4 files read, 3 findings (client.js:2, config.yml:3, vectors.txt:3), 0 skipped",
+    "json_download": "fetched the real download payload: 3 x [REDACTED], none of the three synthetic raw values present",
+    "csv_download": "fetched the real download payload (UTF-8 BOM CSV): 3 x [REDACTED], no raw values",
+    "nonexistent folder": "error shown: 'Mevcut bir klasör yolu girin.'",
+    "reserved final-test folder (afdd01d8)": "blocked: 'Bu klasör ayrılmış değerlendirme verisini içeriyor...'",
+    "demo_empty": "1 read, 0 findings, 1 skipped (logo.bin binary) with warning and 'no guarantee' info",
+    "comparison page": "Final değerlendirme (v0.5) selected by default; 657 input / 657 read / 0 skipped; table equals results/final_comparison.json non-PEM view",
+    "ai page": "v0.5.0 default; remeasurement caption shown (not an independent AI test)"
+  },
+  "not_checked": "tests/test_app.py (Streamlit AppTest) was not run in this check"
+}

@@ -1,0 +1,98 @@
+{
+  "status": "incomplete",
+  "split": "development",
+  "evaluation_split_scanned": false,
+  "manifest_sha256": "14f4d27cd23db98f4ec96b4b4fc589e3745fdf5562b6f42d5ae36bcb697f4dfe",
+  "creddata_commit": "01e3d135a90f46c9a7965683b24a05d12e136b33",
+  "secretguard": {
+    "status": "development_baseline_only",
+    "secretguard_version": "0.2.0",
+    "creddata_commit": "01e3d135a90f46c9a7965683b24a05d12e136b33",
+    "scoring_unit": "unique annotated file/line",
+    "scanned_files": 261,
+    "skipped_files": [],
+    "unscanned_annotated_lines": 0,
+    "coverage_policy": "Skipped files remain in denominators; missing T predictions count as FN",
+    "evaluation_split_scanned": false,
+    "settings": {
+      "entropy_threshold": 4.0,
+      "entropy_min_length": 20,
+      "entropy_max_length": 256,
+      "max_file_bytes": 1000000,
+      "generic_key_min_length": 16,
+      "generic_key_min_entropy": 3.5,
+      "filtered_entropy_requires_secret_context": true
+    },
+    "modes": {
+      "regex": {
+        "tp": 229,
+        "fp": 54,
+        "tn": 551,
+        "fn": 62,
+        "x_lines": 88,
+        "x_predicted_lines": 73,
+        "conflicting_lines": 1,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 17,
+        "precision_labeled": 0.8091872791519434,
+        "recall_labeled": 0.7869415807560137,
+        "f1_labeled": 0.7979094076655052,
+        "findings": 287,
+        "predicted_lines": 373,
+        "seconds": 0.649
+      },
+      "regex_entropy": {
+        "tp": 234,
+        "fp": 66,
+        "tn": 539,
+        "fn": 57,
+        "x_lines": 88,
+        "x_predicted_lines": 73,
+        "conflicting_lines": 1,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 4760,
+        "precision_labeled": 0.78,
+        "recall_labeled": 0.8041237113402062,
+        "f1_labeled": 0.7918781725888325,
+        "findings": 5058,
+        "predicted_lines": 5133,
+        "seconds": 0.7187
+      },
+      "filtered": {
+        "tp": 231,
+        "fp": 60,
+        "tn": 545,
+        "fn": 60,
+        "x_lines": 88,
+        "x_predicted_lines": 42,
+        "conflicting_lines": 1,
+        "conflicting_predicted_lines": 0,
+        "unlabeled_predicted_lines": 22,
+        "precision_labeled": 0.7938144329896907,
+        "recall_labeled": 0.7938144329896907,
+        "f1_labeled": 0.7938144329896907,
+        "findings": 268,
+        "predicted_lines": 355,
+        "seconds": 0.7199
+      }
+    },
+    "detector_sha256": "be41b1c764b31a55e70c20f11020f736cd6794d0a6f6a0da4ab21071ef7aec8b"
+  },
+  "input_files": 261,
+  "input_bytes": 3880902,
+  "external_tools": {
+    "gitleaks": {
+      "status": "not_installed"
+    },
+    "detect-secrets": {
+      "status": "not_installed"
+    }
+  },
+  "notes": [
+    "Metrics concern annotated T/F lines only; unlabeled and X findings are separate.",
+    "Multiline ranges are expanded as reported by each tool. A header-only private-key report does not cover body lines.",
+    "Files are presented equally; tool-specific internal filters may still skip content. Successful exit is not proof every byte was inspected."
+  ],
+  "runner_sha256": "0b49679ef65e7fb89e8faf041c03f2dd884427c5944fd56f94078de2504f1085",
+  "scoring_sha256": "81a44902318b5fd467e483bda6b73b633123c078adec442708b4bfdaf8e1a1b3"
+}

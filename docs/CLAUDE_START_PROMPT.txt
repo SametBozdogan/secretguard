@@ -1,0 +1,52 @@
+Bu klasördeki BİL420 SecretGuard projesini devralıp final teslimine hazırlamanı istiyorum.
+Proje kökü C:\Users\Samet\bil420-project. Bu görev arXivisual projesiyle ilgili değil;
+arXivisual-main, arXivisual-pdf.zip ve NVIDIA Corporation klasörlerine dokunma.
+
+Önce sırasıyla CLAUDE.md, docs/CLAUDE_HANDOFF.md ve docs/FINAL_WORK_PLAN.md dosyalarını
+tam oku. Ardından proje önerisi PDF'sini, ders dosyasının final teslim sayfalarını,
+güncel motor/arayüzü ve v0.4 deney kayıtlarını incele. Veri setini veya tüm klasörü
+gelişigüzel tarama: yeni değerlendirme verilerini tuning sırasında görmemeliyiz.
+
+Hocanın ara durum raporuma verdiği feedback şu:
+“Merhaba Samet,
+CredData ile test etmen, aynı dosyalarda gitleaks ve detect-secrets'ı da çalıştırman
+ve kuralları ölçümden önce sabitlemen doğru bir yöntem. Bundan sonraki değişiklikleri
+de yine yeni ayrılmış veride ölçme kuralına sadık kal.
+Kolay gelsin.”
+
+Mevcut motor v0.4.0. 29 Kasım'da 47 arayüz dışı test tekrar geçti; kaynaklar v0.4
+freeze kaydıyla eşleşti. Çalışan uygulama ve deneyler var, sıfırdan yazma. Eski skorları,
+manifestleri, etiketleri ve dondurulmuş kaynakları koru. Devir belgesindeki sayıları
+kanıt dosyalarından doğrula, sadece yazılanlara güvenme.
+
+Hedefim açıklamalarla eksikleri geçiştirmek değil; kapsam içinde gerekli son kalite
+düzeltmelerini yapıp çalışan ürünü, final sunumunu ve raporunu tamamlamak. Son motor
+değişikliklerini ilan edilmiş geliştirme verisinde yap. Motor değişirse önceki tüm
+40 görülmüş repodan farklı yeni test bölümü ayır; kod/ayar/araçları sabitleyip üç mod,
+Gitleaks ve detect-secrets'ı aynı yeni girdilerde çalıştır. Test açıldıktan sonra o
+sonuca bakıp tuning yapma; skor ne olursa olsun dürüstçe koru. Farklı verilerdeki
+skorları aynı girdide sürüm iyileşmesi gibi sunma.
+
+İşi şu sırayla ilerlet:
+1) Kısa mevcut durum/kanıt denetimi ve dosya sınırları; docs/FINAL_PROGRESS.md aç.
+2) Geliştirme verisinde gerekli son hata düzeltmeleri ve anlamlı regresyon testleri.
+3) Gerekliyse yeni final split + sürüm dondurma + ortak girdide bağımsız ölçüm.
+4) Final arayüzü, maskeleme ve gerçek JSON/CSV indirme kontrolü; demo akışı.
+5) Sonuçlara dayalı düzenlenebilir final PPTX ve PDF yedeği; Türkçe konuşma notları.
+   İlk tercih İngilizce slaytlar, sade ve teknik tasarım; süre hedefi 6–8 dk + 2 dk demo.
+6) 8–10 sayfalık final PDF raporu ve düzenlenebilir kaynağı; sayfa/grafik kontrolü.
+7) Exact dosya listesiyle yerel Git kaydı, güncel README ve temiz teslim paketi.
+   Uzak depoya push için hedefi benim belirlemem gerekir; şu an hedef uydurma.
+
+Ders dosyasına göre sunumlar 1/3 Aralık, rapor 5 Aralık 2026. Bana atanmış sunum günü
+henüz bu bağlamda yok; 1 Aralık'a hazır olmayı hedefle. Bunlar için yeni duyuru verirse
+onu esas al. AI deneyi zaten 15 çıktı ile tamamlandı; yeni API/ücretli servis isteme.
+Bilinen AI örneklerindeki 5/5'i bağımsız test diye sunma. Ayrı insan onayı/etiketleme
+iş akışı ekleme; mevcut etiketlerin nasıl hazırlandığını doğru belirt.
+
+Önce kısa somut durum ve çalışma sırası ver, sonra yetkilendirilmiş yerel işe başla;
+yalnızca plan sunup bırakma. Rutin düzeltmelerde tekrar tekrar izin isteme. Hesap
+bağlama, yeni ücret, dışarı yayımlama veya benim karar vermem gereken gerçek bir
+eksik varsa bunu açıkça belirt. Bilmediğin şeyleri varsayım diye etiketle.
+Hiçbir test, skor, ekran kontrolü veya teslimi gerçekleşmeden tamamlandı sayma.
+Bir soru sorarsam yürüttüğün işi çöpe atma; kısaca yanıtlayıp çalışmayı sürdür.
