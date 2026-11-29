@@ -158,7 +158,7 @@ Notlarda her slaydın süresi yazılı; `KONUSMA_VE_DEMO_NOTLARI.md` 4:00 süre 
   ders PDF'i, ekran görüntüsü, devir zip'i. `results/*.json` değer alanı içermediği kontrol
   edilerek eklendi.
 - 30 Kasım: belgeler düzenlendi (git mv): tarihsel notlar `docs/history/`, asistan devir notları `docs/claude/`, proje önerisi `docs/reports/`; `docs/README.md` dizin açıklaması ve README'ye depo yapısı eklendi. Kod/sonuç/dondurulmuş dosyalar taşınmadı; 65 test geçti.
-- Kullanıcı GitHub hesabına push istedi (özel depo).
+- 30 Kasım: kullanıcının isteğiyle GitHub CLI 2.106.0 kuruldu; herkese açık depo https://github.com/SametBozdogan/secretguard oluşturuldu ve `main` gönderildi. Uzak commit/tree hash'i yerel ile aynı (903d5ca), 120 dosya; veri/araç klasörleri yok.
 
 ## Kalanlar / kullanıcı kararı gerekenler
 
