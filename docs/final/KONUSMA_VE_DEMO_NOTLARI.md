@@ -1,61 +1,65 @@
-# SecretGuard — final sunum konuşma ve demo notları
+# SecretGuard — final sunum konuşma ve demo notları (5 dk: 4 dk sunum + 1 dk soru)
 
-Slaytlar İngilizce, konuşma Türkçe. Her slaydın ayrıntılı Türkçe notu PPTX'in
-"Konuşmacı notları" bölümündedir (`SecretGuard_Final_Sunumu.pptx`). Bu dosya akış,
-süre, demo adımları ve olası sorular içindir. Hedef: ~7 dk anlatım + ~2 dk demo.
+Slaytlar İngilizce, konuşma Türkçe. Desteden yalnız **ilk 6 slayt** anlatılır; demo 3. slaytta.
+7. slayttan sonrası "Backup": yalnız soru gelirse açılır. Her slaydın tam konuşma metni
+PPTX'in konuşmacı notlarında, süresiyle birlikte yazılı.
 
-## Süre planı
+## Süre planı (toplam 4:00)
 
-| Slayt | Konu | Süre |
-|---|---|---|
-| 1–2 | Giriş, problem, kapsam | 0:50 |
-| 3–4 | Motor ve üç mod; 8 / 9 / 3 örneği | 1:20 |
-| 5–6 | Hoca geri bildirimi; veri bölümleri ve ölçüm kuralı | 1:30 |
-| 7–8 | Final sonuç; v0.4 → v0.5 aynı girdide | 1:40 |
-| 9–10 | Hata örnekleri; AI deneyi | 1:30 |
-| 11 | Canlı demo | 2:00 |
-| 12 | Sonuç, sınırlılıklar, dersler | 0:40 |
+| Slayt | Ne anlatılır | Süre | Bitiş |
+|---|---|---:|---:|
+| 1 | Problem: koda yazılan sır, depo kopyalandıkça yayılır | 0:20 | 0:20 |
+| 2 | Akış ve üç mod (regex / entropi / filtre) | 0:30 | 0:50 |
+| 3 | **Canlı demo** | 1:20 | 2:10 |
+| 4 | Ölçüm yöntemi: CredData, aynı dosyalarda 2 araç, dondur + yeni veri | 0:30 | 2:40 |
+| 5 | Final sonuç ve v0.4 → v0.5 | 0:50 | 3:30 |
+| 6 | LLM kodu sonucu + özet + ders | 0:25 | 3:55 |
 
-## Sunumdan önce (5 dk)
+Süre aşılırsa: 4. slaytta yalnız "gerçek veri, iki araç, kurallar ölçümden önce donduruldu"
+cümlesini söyle ve geç. 5. slaytta yalnız iki sayı: "recall %88, precision %59; Gitleaks tam tersi".
+
+## Sunumdan önce (5 dk, sırayla)
 
 ```powershell
 cd C:\Users\Samet\bil420-project
 python scripts/run_app.py
 ```
 
-- Tarayıcıda `http://127.0.0.1:8501` açık olsun; terminal kapanmasın.
-- Klasör yolu kutusuna yapıştırmak için hazır tut:
-  `C:\Users\Samet\bil420-project\examples\demo_methods`
-- Yedek: `SecretGuard_Final_Sunumu.pdf` ve `results/ui_checks/final_*.jpg`.
-- İnternet gerekmez. Sahnede paket kurulumu, büyük veri taraması, API çağrısı yok.
+1. Tarayıcıda `http://127.0.0.1:8501` açılsın; terminal açık kalsın.
+2. Klasör yolu kutusuna önceden yaz: `C:\Users\Samet\bil420-project\examples\demo_methods`.
+   Yöntem: **Regex + entropi + filtre**. Henüz *Taramayı başlat*'a basma.
+3. Tarayıcıyı ve PowerPoint'i Alt+Tab ile hızlı geçilecek şekilde aç.
+4. Yedek: `SecretGuard_Final_Sunumu.pdf` ve `results/ui_checks/final_scan_demo_methods.jpg`.
+   Uygulama açılmazsa bu ekran görüntüsünü göster ve aynı cümleleri söyle.
 
-## Demo akışı (~2 dk)
+İnternet gerekmez. Sahnede paket kurulumu, büyük veri taraması veya API çağrısı yok.
 
-1. **Klasör tara** → yol: `examples\demo_methods`, yöntem **Regex** → *Taramayı başlat* → **8 bulgu**.
-   "Çeviri dosyasındaki 'Password' etiketi ve adını taşıyan sabit de işaretlendi."
-2. Yöntem **Regex + entropi** → **9 bulgu**. "Bağlamsız rastgele bir kimlik eklendi."
-3. Yöntem **Regex + entropi + filtre** → **3 bulgu**: `client.js:2`, `config.yml:3`, `vectors.txt:3`.
-   Tabloda *Değer* sütunu `[REDACTED]`, *Açıklama* sütunu kuralın nedenini veriyor.
-4. **Tüm bulguları CSV indir** → dosyayı aç: değer yok, yalnız `[REDACTED]`.
-5. Yol: `examples\demo_empty` → 0 bulgu, 1 atlanan (`logo.bin`, binary) ve
-   "sır olmadığını garanti etmez" uyarısı. İsteğe bağlı: var olmayan yol → hata mesajı.
-6. **Araç karşılaştırması** → "Final değerlendirme (v0.5)", "PEM dışı satırlar": tabloyu göster.
-7. Zaman kalırsa **AI kodu deneyi** → v0.5 notu: "bilinen örneklerde yeniden ölçüm".
+## Demo (1:20) — üç adım
 
-Beklenen değerler `tests/test_demo_methods.py` ile sabittir; demo öncesi
-`.\.venv\Scripts\python.exe -m unittest tests.test_demo_methods` ile kontrol edilebilir.
+1. *Taramayı başlat* → **3 bulgu** (`client.js:2`, `config.yml:3`, `vectors.txt:3`).
+   "Her bulguda dosya, satır, yöntem ve neden var; değer sütunu her zaman REDACTED."
+2. Yöntemi **Regex** yap → *Taramayı başlat* → **8 bulgu**.
+   "Çeviri dosyasındaki 'Password' etiketi gibi zararsız satırlar da geldi; filtrelerin işi bu."
+3. *Tüm bulguları CSV indir* → dosyayı aç → yalnız `[REDACTED]`.
+   "Araç bulduğu sırrı başka bir yere sızdırmıyor."
 
-## Olası sorular ve kısa cevaplar
+Zaman kalmazsa 3. adımı atla, yalnız "dışa aktarımlar da maskeli" de.
+Beklenen sayılar `tests/test_demo_methods.py` ile sabit:
+`.\.venv\Scripts\python.exe -m unittest tests.test_demo_methods`
 
-- **Neden Gitleaks'ten düşük precision?** Gitleaks bilinen biçimlere odaklı; genel parola
-  atamalarını çoğunlukla bırakıyor. Biz recall'u önceledik; yanlış alarmların çoğu test
-  verisi ve UI metni. Final PEM dışı: biz P %58,5 / R %88,5; Gitleaks P %97,9 / R %13,9.
-- **v0.5 gerçekten daha mı iyi?** Aynı 657 dosyada evet ama az: +14 TP, −5 FP, F1 +0,85 puan.
-  Geliştirme verisindeki büyük kazanç yeni veride küçüldü; bunu açıkça raporluyoruz.
-- **Testi gördükten sonra değiştirdin mi?** Hayır. Bölüm motor değişikliğinden önce
-  ayrıldı, kod/araç hash'leri `experiments/final_freeze.json`'da, tek çalıştırma.
-- **Neden test klasörlerini dışlamıyorsun?** Gerçek sızıntılar test ve örnek dosyalarda da
-  olur; toplu dışlama skoru artırır ama gerçek riski gizler.
-- **AI'da 5/5 bağımsız mı?** Hayır; o örnekleri gördükten sonra motoru geliştirdim. Etiketler
-  de bağımsız insan değil, tarama öncesi asistan statik incelemesi.
-- **Anahtarlar gerçek mi?** Doğrulama yapılmıyor; bulgu "incelenmesi gereken aday" demektir.
+## 1 dakikalık soru-cevap için kısa cevaplar
+
+Cevaplar 15–20 saniye olmalı; ayrıntı gerekirse ilgili yedek slaydı aç.
+
+- **Neden Gitleaks'ten düşük precision?** Gitleaks bilinen biçimlere odaklanıyor, genel
+  parolaları bırakıyor. Biz kaçırmamayı önceledik; yanlış alarmların çoğu test verisi.
+  (Yedek: "Where it still fails".)
+- **v0.5 gerçekten daha mı iyi?** Aynı 657 dosyada evet ama az: +14 TP, −5 FP.
+  (Yedek: "Final changes, measured on identical inputs".)
+- **Testi gördükten sonra değiştirdin mi?** Hayır; bölüm önceden ayrıldı, kod hash ile
+  donduruldu, test bir kez çalıştı.
+- **Neden test klasörlerini dışlamıyorsun?** Gerçek sızıntılar oralarda da olur; skor artar
+  ama risk gizlenir.
+- **AI sonucu bağımsız mı?** Hayır; örnekleri önceden gördüm, etiketler bağımsız insan değil.
+  (Yedek: "LLM code: 4 of 15 files embed a credential".)
+- **Anahtarlar gerçek mi?** Doğrulama yapmıyoruz; bulgu "incelenmesi gereken aday" demek.

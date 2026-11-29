@@ -10,6 +10,7 @@ const R = JSON.parse(fs.readFileSync(path.join(root, "results/final_comparison.j
 const AI = JSON.parse(fs.readFileSync(path.join(root, "results/ai_comparison_v0_5_0.json"), "utf8"));
 const nonPem = (name) => R.supplementary_views[name].non_pem_lines;
 const pct = (v) => Math.round(v * 1000) / 10;
+const f = nonPem("0.5.0 filtered"), g = nonPem("gitleaks");
 
 const THEME = {
   name: "SecretGuard",
@@ -61,17 +62,17 @@ function pill(slide, x, y, text, fill) { // motif: amber "redacted" tag
   textBox(slide, text, { x, y, w: Math.max(0.9, 0.11 * text.length + 0.3), h: 0.32, fontSize: 11, bold: true, color: C.text1, align: "center", valign: "middle", fontFace: "Courier New" });
 }
 
-// 1 — Title
-pres.addSection({ title: "Opening" });
-let s = pres.addSlide({ masterName: "DARK", sectionTitle: "Opening" });
+let SECTION = "Talk";
+function slide1() {
+let s = pres.addSlide({ masterName: "DARK", sectionTitle: SECTION });
 s.addText("SecretGuard", { placeholder: "title" });
-s.addText("Detecting hard-coded secrets in source code — regex, entropy and context filters\nSamet Bozdoğan · 211101009 · BIL420/520 Introduction to Cybersecurity · Dr. Çağrı Burak Aslan", { placeholder: "body" });
+s.addText("Finds passwords, API keys and tokens written into code — before the code is shared\nSamet Bozdoğan · 211101009 · BIL420/520 Introduction to Cybersecurity · Dr. Çağrı Burak Aslan", { placeholder: "body" });
 pill(s, 0.6, 4.6, 'password = "[REDACTED]"');
-s.addNotes("Merhaba, ben Samet Bozdoğan. Projem SecretGuard: kaynak kodun içine gömülmüş parola, API anahtarı ve token gibi sırları bulan yerel bir araç. Bugün ne yaptığını, nasıl ölçtüğümü ve sonuçların dürüst bir özetini göstereceğim; sonunda kısa bir canlı demo var.");
+s.addNotes("(~20 sn) Merhaba, ben Samet Bozdoğan. Bir parola ya da API anahtarı koda yazıldığında, depo her kopyalandığında onunla birlikte yayılır. SecretGuard bunu kod paylaşılmadan önce, internete bir şey göndermeden yakalayan yerel bir araç.");
 
-// 2 — Problem
-pres.addSection({ title: "Problem and design" });
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Problem and design" });
+}
+function slide2() {
+let s = pres.addSlide({ masterName: "CONTENT", sectionTitle: SECTION });
 s.addText("Secrets in code travel with every copy", { placeholder: "title" });
 const probs = [
   ["Who", "Students and small teams who commit config files, scripts and tests without review"],
@@ -94,8 +95,9 @@ textBox(s, [
 ], { x: 6.75, y: 1.95, w: 2.6, h: 2.6, fontSize: 14, color: C.background1, paraSpaceAfter: 8 });
 s.addNotes("Problem şu: koda yazılmış bir parola, depo her kopyalandığında onunla birlikte yayılır. Hedef kullanıcı, kodunu yayımlamadan önce kontrol etmek isteyen öğrenciler ve küçük ekipler. Amaç: internete bir şey göndermeden çalışan, bulgunun dosya, satır ve yöntemini gösteren, ama değerin kendisini asla göstermeyen bir tarayıcı. Kapsam dışı olanlar: Git geçmişi taraması ve anahtarın gerçekten çalışıp çalışmadığını doğrulamak.");
 
-// 3 — Pipeline
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Problem and design" });
+}
+function slide3() {
+let s = pres.addSlide({ masterName: "CONTENT", sectionTitle: SECTION });
 s.addText("One engine, three detection modes", { placeholder: "title" });
 const steps = [
   ["Read", "UTF-8 text files\n≤ 1 MB; binary and\nlarge files reported"],
@@ -117,10 +119,11 @@ modes.forEach(([m, d], i) => {
   pill(s, x, 4.0, m, i === 2 ? C.accent1 : C.background2);
   textBox(s, d, { x, y: 4.4, w: 2.8, h: 0.35, fontSize: 13, color: C.accent4 });
 });
-s.addNotes("Motor tek; üç modda çalışıyor. Regex modu sırla ilişkili atamaları, yapılandırma satırlarını, URL içindeki parolaları, PEM özel anahtarlarını ve bilinen sağlayıcı kalıplarını arar. Entropi modu buna rastgele görünen uzun dizeleri ekler; Shannon entropisi karakterlerin ne kadar düzensiz dağıldığını ölçer. Filtreli mod ise yer tutucuları, OID gibi sayıları, kendi adını taşıyan sabitleri, çeviri dosyalarını ve benzerlerini eler. Her bulgu maskelenerek raporlanır.");
+s.addNotes("(~30 sn) Araç dosyaları okur, kurallarla sırla ilişkili atamaları ve bilinen biçimleri arar; isteğe bağlı olarak Shannon entropisiyle rastgele görünen dizeleri ekler; son olarak yer tutucu, çeviri metni gibi zararsız durumları filtreler. Üç mod bu adımların birleşimi. Bulgular dosya, satır ve nedenle gelir; değer hiçbir yerde gösterilmez. Şimdi bunu canlı göstereyim.");
 
-// 4 — Demo numbers per mode
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Problem and design" });
+}
+function slide4() {
+let s = pres.addSlide({ masterName: "CONTENT", sectionTitle: SECTION });
 s.addText("Same folder, three answers", { placeholder: "title" });
 [["8", "regex", "finds every assignment-shaped line, including UI text and names"],
  ["9", "regex + entropy", "adds a random ID that has no secret context"],
@@ -134,9 +137,9 @@ s.addText("Same folder, three answers", { placeholder: "title" });
 textBox(s, "examples/demo_methods: 4 synthetic files (config.yml, client.js, Localizable.strings, vectors.txt). Expected counts are fixed by a unit test.", { x: 0.5, y: 4.45, w: 9, h: 0.5, fontSize: 11, color: C.accent4 });
 s.addNotes("Bunu küçük bir örnek klasörle görelim. Dört sahte dosya var. Regex sekiz satır işaretliyor: gerçek sahte parolaların yanında çeviri dosyasındaki 'Password' etiketi ve adını taşıyan bir sabit de var. Entropi modu bir de bağlamsız rastgele kimlik ekliyor. Filtreli mod yalnız yerleştirdiğim üç sahte sırrı bırakıyor. Bu sayılar bir birim testiyle sabit; demoda aynısını göstereceğim.");
 
-// 5 — Feedback
-pres.addSection({ title: "Evaluation" });
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evaluation" });
+}
+function slide5() {
+let s = pres.addSlide({ masterName: "CONTENT", sectionTitle: SECTION });
 s.addText("Instructor feedback turned into the method", { placeholder: "title" });
 const fb = [
   ["Real data", "Samsung CredData labelled subset instead of only synthetic files"],
@@ -156,9 +159,10 @@ textBox(s, "“Freeze the rules before measuring, and measure every later change
 textBox(s, "Paraphrase of the mid-term feedback", { x: 5.65, y: 3.45, w: 3.6, h: 0.4, fontSize: 11, color: C.background2 });
 s.addNotes("Hocamın geri bildirimi projenin yöntemini belirledi. Bir: sentetik örnekler yerine Samsung CredData etiketli verisi. İki: aynı dosyalarda Gitleaks ve detect-secrets. Üç: ücretsiz bir LLM'in ürettiği kodlarda gömülü kimlik bilgisi incelemesi. Ara rapora gelen son yorum da şuydu: kuralları ölçümden önce sabitle ve her yeni değişikliği yeni ayrılmış veride ölç. Final sürümde bu kurala uydum.");
 
-// 6 — Protocol timeline
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Evaluation" });
-s.addText("Each engine version got its own unseen test", { placeholder: "title" });
+}
+function slide6() {
+let s = pres.addSlide({ masterName: "CONTENT", sectionTitle: SECTION });
+s.addText("Measured as asked: fresh data, frozen rules", { placeholder: "title" });
 const tl = [
   ["v0.2", "dev 10 repos\ntest 10 repos (248 files)"],
   ["v0.3", "new test 10 repos\n(736 files)"],
@@ -174,14 +178,14 @@ tl.forEach(([v, d], i) => {
   textBox(s, d, { x: x + 0.05, y: 2.55, w: 1.8, h: 0.95, fontSize: 12, align: "center", color: i === 3 ? C.background1 : C.text1 });
 });
 textBox(s, [
-  { text: "Split = next repository IDs in SHA-256 order, chosen before any scan; exact file duplicates of all 40 seen repos checked (0 found).", options: { bullet: true, breakLine: true } },
-  { text: "Unit: unique annotated file/line, T vs F only; X and conflicts excluded; unlabelled findings reported separately; PEM blocks scored apart.", options: { bullet: true } },
+  { text: "Real labelled data: Samsung CredData. Same file copies scanned by Gitleaks 8.30.1 and detect-secrets 1.5.0.", options: { bullet: true, breakLine: true } },
+  { text: "Test repos chosen in SHA-256 order before any scan; code and tools hash-frozen; one run, no tuning afterwards.", options: { bullet: true } },
 ], { x: 0.5, y: 3.8, w: 9, h: 1.2, fontSize: 13, paraSpaceAfter: 6 });
-s.addNotes("Her motor sürümü için daha önce görülmemiş ayrı bir test bölümü ayırdım. Seçim, repo kimliklerinin SHA-256 sırasıyla, taramadan önce yapıldı; skora göre seçim yok. Final için daha önce görülen 40 reponun tamamı geliştirme verisi oldu; test için 10 yeni repo, 657 dosya ayrıldı. Ölçüm birimi etiketli dosya-satır; X ve çelişkili etiketler dışarıda, etiketsiz bulgular ayrı. Farklı bölümlerin skorları birbiriyle karşılaştırılamaz; bunu özellikle belirtiyorum.");
+s.addNotes("(~30 sn) Hocamın önerisiyle gerçek etiketli veri kullandım: Samsung CredData. Aynı dosyaları Gitleaks ve detect-secrets ile de taradım. Ara rapora gelen geri bildirim: kuralları önce sabitle, her değişikliği yeni ayrılmış veride ölç. Her sürüm için daha önce görülmemiş 10 repo ayırdım; final sürümde test 657 dosya. Kod ve araçlar hash ile donduruldu, test bir kez çalıştı.");
 
-// 7 — Final results chart
-pres.addSection({ title: "Results" });
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Results" });
+}
+function slide7() {
+let s = pres.addSlide({ masterName: "CONTENT", sectionTitle: SECTION });
 s.addText(`Final test: ${R.input_files} unseen files, one frozen run`, { placeholder: "title" });
 const tools = [["SecretGuard v0.5 filtered", "0.5.0 filtered"], ["SecretGuard v0.5 regex+entropy", "0.5.0 regex_entropy"], ["Gitleaks 8.30.1", "gitleaks"], ["detect-secrets 1.5.0", "detect-secrets"]];
 const labels = tools.map((t) => t[0]);
@@ -199,21 +203,23 @@ s.addChart(pres.charts.BAR, [
   showLegend: true, legendPos: "b", legendFontSize: 11, legendFontFace: "+mn-lt", legendColor: HEX.dk1,
   showTitle: true, title: "Non-PEM annotated lines (%)", titleFontSize: 12, titleColor: HEX.dk2, titleFontFace: "+mn-lt",
 });
-const f = nonPem("0.5.0 filtered"), g = nonPem("gitleaks");
+const o4 = nonPem("0.4.0 filtered");
 card(s, 6.8, 1.2, 2.7, 3.8, C.background2);
 textBox(s, [
   { text: "SecretGuard filtered", options: { bold: true, color: C.text2, breakLine: true } },
-  { text: `${f.tp} TP · ${f.fp} FP · ${f.fn} FN`, options: { breakLine: true } },
   { text: "High recall; most false alarms are test fixtures and UI strings.", options: { breakLine: true } },
   { text: " ", options: { breakLine: true } },
   { text: "Gitleaks", options: { bold: true, color: C.text2, breakLine: true } },
-  { text: `${g.tp} TP · ${g.fp} FP · ${g.fn} FN`, options: { breakLine: true } },
-  { text: "Almost no false alarms, but misses most generic passwords." },
+  { text: "Almost no false alarms, but misses most generic passwords.", options: { breakLine: true } },
+  { text: " ", options: { breakLine: true } },
+  { text: "v0.4 → v0.5, same files", options: { bold: true, color: C.text2, breakLine: true } },
+  { text: `F1 ${(o4.f1_labeled * 100).toFixed(2)} → ${(f.f1_labeled * 100).toFixed(2)}%: small but real (+${f.tp - o4.tp} TP, ${f.fp - o4.fp} FP)` },
 ], { x: 6.95, y: 1.35, w: 2.4, h: 3.5, fontSize: 12 });
-s.addNotes(`Bu, dondurulmuş v0.5 ile 657 yeni dosyada tek seferlik ölçüm. PEM dışı satırlarda filtreli mod precision yüzde ${pct(f.precision_labeled)}, recall yüzde ${pct(f.recall_labeled)}, F1 yüzde ${pct(f.f1_labeled)}. Gitleaks precision'da açık ara önde, yüzde ${pct(g.precision_labeled)}; ama genel parola atamalarını çoğunlukla kaçırdığı için recall yüzde ${pct(g.recall_labeled)}. detect-secrets arada. Asıl zayıflığımız yanlış alarm: ${f.fp} F etiketli satırı işaretledik. Gitleaks PEM bloklarında ise 29 bloğun hepsini buldu, biz 25'ini. Bu sonuç test açıldıktan sonra değiştirilmedi.`);
+s.addNotes(`(~50 sn) Sonuç: dondurulmuş sürüm, 657 yeni dosyada tek çalıştırma. Filtreli modumuz gerçek sırların yüzde ${pct(f.recall_labeled)}'ini buluyor; ama precision yüzde ${pct(f.precision_labeled)} — yani yanlış alarm çok, çoğu test verisi ve arayüz metni. Gitleaks'in tersi: neredeyse hiç yanlış alarm yok, ama genel parolaların çoğunu kaçırıyor, recall yüzde ${pct(g.recall_labeled)}. Son değişikliklerim aynı dosyalarda v0.4'e göre F1'i yaklaşık bir puan artırdı; küçük ama gerçek bir kazanç.`);
 
-// 8 — v0.4 vs v0.5
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Results" });
+}
+function slide8() {
+let s = pres.addSlide({ masterName: "CONTENT", sectionTitle: SECTION });
 s.addText("Final changes, measured on identical inputs", { placeholder: "title" });
 const o = nonPem("0.4.0 filtered");
 const rows = [
@@ -237,8 +243,9 @@ card(s, 0.5, 4.15, 9.0, 0.8, C.background2);
 textBox(s, "Honest reading: a small, consistent gain (+14 TP, −5 FP). Development data improved far more (FP 602 → 506, FN 326 → 241) — the gap is why a fresh split matters.", { x: 0.7, y: 4.22, w: 8.6, h: 0.66, fontSize: 13, color: C.text2 });
 s.addNotes("Final değişikliklerin etkisini aynı 657 dosyada v0.4 ile ölçtüm. Filtreli modda 14 TP kazandık, 5 FP azaldı; F1 yaklaşık bir puan arttı. Değişiklikleri yalnız 40 geliştirme reposunda yaptım: camelCase adlar, OpenSSL hex seçenekleri ve bir dizi genel filtre. Hiçbir filtre geliştirme verisinde gerçek bir sırrı kaybettirmedi; zayıf parolaları bilerek elemiyoruz. Geliştirme verisinde kazanç çok daha büyüktü; yeni testteki küçük kazanç bize kuralların kısmen o veriye özgü olduğunu gösteriyor. Bu yüzden ayrı test gerekliydi.");
 
-// 9 — Errors
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Results" });
+}
+function slide9() {
+let s = pres.addSlide({ masterName: "CONTENT", sectionTitle: SECTION });
 s.addText("Where it still fails (masked dev examples)", { placeholder: "title" });
 const ex = [
   ["False alarm", C.accent3, '{name: "case 3", secret: "[REDACTED]", expectErr: ...}', "A Go table test: a literal in a field called secret, labelled F (test fixture). Syntax alone cannot tell fixture from config."],
@@ -256,8 +263,9 @@ const re = nonPem("0.5.0 regex_entropy");
 textBox(s, `Filter vs recall: regex + entropy reaches ${pct(re.recall_labeled)}% recall but adds ${re.fp - f.fp} more false alarms and ${R.secretguard.modes.regex_entropy.unlabeled_predicted_lines} unlabelled lines to review.`, { x: 0.5, y: 4.5, w: 9, h: 0.5, fontSize: 13, color: C.text2 });
 s.addNotes("İki maskeli hata örneği; ikisi de geliştirme verisinden, değerler gizli. Birincisi yanlış alarm: Go test tablosunda 'secret' alanına yazılmış sabit. Veri seti bunu test verisi diye F etiketlemiş; sözdizimine bakarak test verisini gerçek yapılandırmadan ayırmak zor ve test klasörlerini topluca elemek gerçek sırları kaçırtır. İkincisi kaçan sır: veri seti bazı GUID'leri kimlik bilgisi saymış, ama sır kelimesi de yüksek entropi de yok. Filtre ile recall arasındaki dengeyi de görüyoruz: entropi modu daha çok yakalıyor ama inceleme yükü çok artıyor.");
 
-// 10 — AI experiment
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Results" });
+}
+function slide10() {
+let s = pres.addSlide({ masterName: "CONTENT", sectionTitle: SECTION });
 s.addText("LLM code: 4 of 15 files embed a credential", { placeholder: "title" });
 [["15", "Python outputs\n5 tasks × 3 requests"], ["4", "files with a hard-\ncoded credential"], ["7", "placeholder\nlines"]].forEach(([num, d], i) => {
   const x = 0.5 + i * 1.65;
@@ -276,20 +284,21 @@ s.addTable(aiRows, { objectName: "aiTable", x: 5.6, y: 1.3, w: 3.9, colW: [3.0, 
 textBox(s, "Groq · openai/gpt-oss-20b · prompts never asked for secrets · code never executed. Labels by assistant static review before scanning — not independent human labels. 5/5 is a re-measurement on known outputs, not an independent AI result.", { x: 0.5, y: 3.55, w: 9.0, h: 0.9, fontSize: 12, color: C.accent4 });
 s.addNotes("Üçüncü ek çalışma: Groq üzerinde ücretsiz gpt-oss-20b modeline beş geliştirme görevi verdim, her birini üç kez istedim; 15 Python çıktısı. İstemler sır istemiyordu ve kodlar çalıştırılmadı. 15 dosyanın 4'ünde örnek bir kimlik bilgisi doğrudan koda yazılmıştı. SecretGuard bu 5 satırın hepsini buluyor, Gitleaks hiçbirini bulmuyor. Ama dürüst olmak gerekirse: bu örnekleri daha önce gördüm ve motoru onlardan sonra geliştirdim; bu yüzden 5/5 bağımsız bir sonuç değil, yeniden ölçüm. Etiketleri de bağımsız bir insan değil, tarama öncesi asistan statik incelemesi hazırladı.");
 
-// 11 — Demo
-pres.addSection({ title: "Demo and close" });
-s = pres.addSlide({ masterName: "DARK", sectionTitle: "Demo and close" });
+}
+function slide11() {
+let s = pres.addSlide({ masterName: "DARK", sectionTitle: SECTION });
 s.addText("Live demo", { placeholder: "title" });
-s.addText("1  Scan examples/demo_methods in the three modes\n2  Open the masked JSON / CSV export\n3  Wrong path and binary-file handling\n4  Final comparison and AI pages", { placeholder: "body" });
-s.addNotes("Şimdi canlı demo. Önce örnek klasörü üç modda tarayacağım; bulgu sayısının 8, 9 ve 3 olduğunu göreceğiz. Sonra JSON ve CSV indirmesini açıp değerlerin maskeli olduğunu göstereceğim. Ardından var olmayan bir klasör ve binary dosya atlaması. Son olarak karşılaştırma ve AI ekranları. İnternet gerekmiyor; bir sorun olursa bu sunumdaki ekran görüntüleri yedek.");
+s.addText("1  Scan a demo folder: filtered → 3 masked findings\n2  Switch to regex → 8 findings: why filters matter\n3  Download CSV: only [REDACTED], no secret values", { placeholder: "body" });
+s.addNotes("(~1 dk 20 sn) Uygulamaya geçiyorum. [Yol hazır: examples\\demo_methods, yöntem filtreli, Taramayı başlat] Dört sahte dosya var; filtreli mod üç bulgu veriyor. Her satırda dosya, satır, yöntem ve neden yazıyor; değer sütunu her zaman REDACTED. [Yöntemi Regex yap, tekrar tara] Sadece regex sekiz bulgu veriyor: çeviri dosyasındaki 'Password' etiketi, adını taşıyan bir sabit gibi zararsız satırlar da geliyor. Filtrelerin işi bu. [CSV indir, aç] Dışa aktarılan dosyada da değer yok; araç sırrı başka bir yere sızdırmıyor. [Slaytlara dön]");
 
-// 12 — Conclusion
-s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Demo and close" });
-s.addText("Conclusion, limits and lessons", { placeholder: "title" });
+}
+function slide12() {
+let s = pres.addSlide({ masterName: "CONTENT", sectionTitle: SECTION });
+s.addText("Conclusion", { placeholder: "title" });
 const cols = [
-  ["Delivered", C.accent2, ["Local scanner, 3 modes, masked exports", "4 frozen evaluations on unseen splits", "Same-input Gitleaks / detect-secrets runs", "65 automated tests incl. UI flow"]],
-  ["Limits", C.accent3, ["Precision ~59% (non-PEM, final split)", "Line-level labels, not credential spans", "No Git history, no near-duplicate check", "AI labels not independently reviewed"]],
-  ["Lessons", C.accent6, ["Dev gains shrink on fresh data", "High precision and high recall are different tools", "Freezing first keeps results honest"]],
+  ["Delivered", C.accent2, ["Local scanner, 3 modes, masked exports", "Frozen tests on unseen CredData splits", "Same-input Gitleaks / detect-secrets runs", "65 automated tests incl. UI flow"]],
+  ["LLM-written code", C.accent1, ["15 outputs of a free LLM", "4 files embed a credential", "SecretGuard 5/5 lines, Gitleaks 0/5", "Known samples: a re-measurement"]],
+  ["Limits and lessons", C.accent3, ["Precision ~59%: too many alarms", "Dev gains shrink on fresh data", "No Git history, no key validation"]],
 ];
 cols.forEach(([h, col, items], i) => {
   const x = 0.5 + i * 3.05;
@@ -298,7 +307,21 @@ cols.forEach(([h, col, items], i) => {
   textBox(s, items.map((t, k) => ({ text: t, options: { bullet: true, breakLine: k < items.length - 1 } })), { x: x + 0.15, y: 1.8, w: 2.6, h: 2.55, fontSize: 13, paraSpaceAfter: 5 });
 });
 textBox(s, "Sources: Samsung CredData (github.com/Samsung/CredData) · Gitleaks 8.30.1 · Yelp detect-secrets 1.5.0 · C. E. Shannon, A Mathematical Theory of Communication (1948)", { x: 0.5, y: 4.6, w: 9, h: 0.45, fontSize: 10, color: C.accent4 });
-s.addNotes("Toparlarsam: çalışan, yerel, maskeleyen bir tarayıcı; dört ayrı dondurulmuş değerlendirme; aynı girdide iki referans araçla karşılaştırma ve arayüz akışı dahil 65 otomatik test. Sınırlılıklar: final testte precision yaklaşık yüzde 59; ölçüm satır düzeyinde; Git geçmişi ve yakın kopya kontrolü yok; AI etiketleri bağımsız değil. En önemli ders: geliştirme verisindeki kazanç yeni veride küçüldü; kuralları önce dondurmak sonuçları dürüst tuttu. Teşekkürler, sorularınızı alabilirim.");
+s.addNotes("(~25 sn) Son olarak hocamın üçüncü önerisi: ücretsiz bir LLM'den 15 kod aldım; 4'ü koda bir kimlik bilgisi yazmıştı. SecretGuard bunların hepsini buluyor, Gitleaks hiçbirini; ama bu örnekleri önceden gördüğüm için bağımsız sonuç saymıyorum. Özetle: çalışan, maskeleyen bir araç ve dürüst ölçülmüş sonuçlar. En önemli ders: geliştirme verisindeki kazanç yeni veride küçüldü. Teşekkürler.");
 
+}
+function backupDivider() {
+let s = pres.addSlide({ masterName: "DARK", sectionTitle: SECTION });
+s.addText("Backup slides", { placeholder: "title" });
+s.addText("For questions: demo counts per mode, v0.4 vs v0.5, error examples, AI experiment, feedback, problem scope", { placeholder: "body" });
+s.addNotes("Sunum burada biter. Aşağıdaki slaytlar yalnız soru gelirse açılır.");
+}
+// ORDER: 4-minute talk (with live demo) first, details for Q&A after the backup divider.
+pres.addSection({ title: "Talk" });
+SECTION = "Talk";
+[slide1, slide3, slide11, slide6, slide7, slide12].forEach((make) => make());
+pres.addSection({ title: "Backup" });
+SECTION = "Backup";
+[backupDivider, slide4, slide8, slide9, slide10, slide5, slide2].forEach((make) => make());
 const out = path.join(__dirname, "SecretGuard_Final_Sunumu.pptx");
 pres.writeFile({ fileName: out }).then(async () => { await applyTheme(out, THEME); console.log("Wrote", out); });

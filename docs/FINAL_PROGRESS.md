@@ -144,6 +144,12 @@ Yer tutucu satırı uyarısı 1→3/7 (camelCase adlar). Bağımsız AI testi DE
 - Yeniden üretim: `.work-docs/` (git dışı) içinde `pptxgenjs@3.12.0`, python-pptx 1.0.2,
   python-docx 1.1.2, matplotlib 3.9.2; PDF: `powershell -ExecutionPolicy Bypass -File docs\final\export_pdf.ps1`.
 
+**Güncelleme (29 Kasım):** Sunum 5 dakika olacak (4 dk anlatım + 1 dk soru) ve hoca demo
+istiyor. Deste yeniden düzenlendi: 6 sunum slaytı (problem, akış, canlı demo, ölçüm yöntemi,
+final sonuç, sonuç + LLM kodu) ve "Backup" ayracından sonra 7 yedek slayt (soru-cevap için).
+Notlarda her slaydın süresi yazılı; `KONUSMA_VE_DEMO_NOTLARI.md` 4:00 süre planı ve 3 adımlı
+1:20'lik demoya göre yeniden yazıldı. Rapor değişmedi. Sesli prova henüz yapılmadı.
+
 ## 8. Git (tamamlandı, yerel)
 
 - `git init -b main`; açık izin listesiyle 119 dosya. `.gitattributes` (`* -text`) baytları
