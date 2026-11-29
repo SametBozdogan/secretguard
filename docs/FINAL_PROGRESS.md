@@ -157,11 +157,12 @@ Notlarda her slaydın süresi yazılı; `KONUSMA_VE_DEMO_NOTLARI.md` 4:00 süre 
 - Dışarıda: `.venv`, `.tools`, `.work-docs`, CredData, `data/ai_experiment`, arXivisual/NVIDIA,
   ders PDF'i, ekran görüntüsü, devir zip'i. `results/*.json` değer alanı içermediği kontrol
   edilerek eklendi.
-- Uzak depo YOK; push için hedef depoyu kullanıcı belirlemeli.
+- 30 Kasım: belgeler düzenlendi (git mv): tarihsel notlar `docs/history/`, asistan devir notları `docs/claude/`, proje önerisi `docs/reports/`; `docs/README.md` dizin açıklaması ve README'ye depo yapısı eklendi. Kod/sonuç/dondurulmuş dosyalar taşınmadı; 65 test geçti.
+- Kullanıcı GitHub hesabına push istedi (özel depo).
 
 ## Kalanlar / kullanıcı kararı gerekenler
 
-1. Sunumu bir kez sesli prova et (hedef ~7 dk + 2 dk demo); gerekirse notları kısalt.
+1. Sunumu bir kez sesli prova et (hedef 4:00, demo dahil); gerekirse notları kısalt.
 2. Raporu ve slaytları kişisel olarak gözden geçir (ad, ifade, vurgu tercihleri).
-3. Uzak depo istenirse adres ver; teslim kanalı (Piazza/e-posta) kullanıcıda.
+3. Teslim kanalı (Piazza/e-posta) kullanıcıda.
 4. Ders yeni bir duyuru yaparsa (süre/format), sunum ve rapor ona göre uyarlanmalı.

@@ -144,20 +144,20 @@ kullanılıyorsa güvenli kabul edilmez; `ai_label_sensitivity.json` bunu ayrıc
 
 | Öncelik | Dosya / klasör | İşlev |
 |---|---|---|
-| 1 | `CLAUDE.md`, bu belge, `docs/FINAL_WORK_PLAN.md` | Kararlar, sınırlar, kapanış planı |
-| 2 | `SecretGuard_Project_Proposal_Samet_Bozdogan.pdf` | Onaylı kapsam ve hedefler |
+| 1 | `CLAUDE.md`, bu belge, `docs/claude/FINAL_WORK_PLAN.md` | Kararlar, sınırlar, kapanış planı |
+| 2 | `docs/reports/SecretGuard_Project_Proposal_Samet_Bozdogan.pdf` | Onaylı kapsam ve hedefler |
 | 2 | `Intro_to_Cyber_Security.pdf`, sayfa 3/4/9 | Teslim biçimi/takvimi |
-| 3 | `docs/refinement_v0_4.md`, `docs/evaluation_protocol.md` | Güncel deney açıklaması |
+| 3 | `docs/history/refinement_v0_4.md`, `docs/evaluation_protocol.md` | Güncel deney açıklaması |
 | 3 | `secretguard/scanner.py`, `app.py`, `ui_support.py` | Motor ve arayüz |
 | 4 | `benchmark.py`, `compare.py`, `supplement.py`, `iteration_v04.py` | Ölçüm/araç entegrasyonu |
 | 4 | `tests/` ve `scripts/` | Regresyonlar, açılış/kurulum |
 | 5 | Üç CredData manifesti ve `v0_4_freeze.json` | Görülen repolar, değişmez kayıtlar |
 | 5 | `results/v0_4_fresh_comparison.json` | Ana test; önce özet alanları, tüm bulguları bağlama doldurma |
 | 5 | `results/ai_comparison_v0_4_0.json`, AI manifest/etiketler | AI deneyi kanıtları |
-| 6 | `docs/refinement_v0_3.md`, `heldout_results.md`, `error_analysis.md` | Gelişim ve geçmiş sınırlılıklar |
+| 6 | `docs/history/refinement_v0_3.md`, `heldout_results.md`, `error_analysis.md` | Gelişim ve geçmiş sınırlılıklar |
 | 6 | `docs/reports/SecretGuard_Ara_Durum_Raporu_Samet_Bozdogan.pdf` | Hocaya hazırlanan tek sayfa rapor |
 
-`docs/plan.md`, `README.md`, `docs/mid_milestone_script.md` bazı tarihsel/stale
+`docs/history/plan.md`, `README.md`, `docs/history/mid_milestone_script.md` bazı tarihsel/stale
 ifadeler içerir. Sunum taslağı v0.2 ağırlıklıdır; güncel final sunumu değildir.
 Rapor/sunum üretirken JSON kanıtlarına ve yeni plana dayan, metinleri de güncelle.
 

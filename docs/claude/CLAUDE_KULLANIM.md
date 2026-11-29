@@ -30,7 +30,7 @@ klasörünü açıp eklentinin Code sohbetine aşağıdaki prompt dosyasının m
 
 ## İlk mesaj
 
-`docs/CLAUDE_START_PROMPT.txt` dosyasının tamamını yapıştır. Sonra Claude'un:
+`docs/claude/CLAUDE_START_PROMPT.txt` dosyasının tamamını yapıştır. Sonra Claude'un:
 
 - projenin **SecretGuard** olduğunu,
 - hocanın son feedbackini,
@@ -64,11 +64,11 @@ Varsayılan izinleri kapatan bayraklarla başlatma zorunluluğu yoktur.
 Gerekli dosyalar bu klasörde zaten var. İlk okunacaklar:
 
 1. `CLAUDE.md`
-2. `docs/CLAUDE_HANDOFF.md`
-3. `docs/FINAL_WORK_PLAN.md`
-4. `SecretGuard_Project_Proposal_Samet_Bozdogan.pdf`
+2. `docs/claude/CLAUDE_HANDOFF.md`
+3. `docs/claude/FINAL_WORK_PLAN.md`
+4. `docs/reports/SecretGuard_Project_Proposal_Samet_Bozdogan.pdf`
 5. `Intro_to_Cyber_Security.pdf` (final şartları: s.3/4/9)
-6. `docs/refinement_v0_4.md` ve sonuç/manifest kaynakları.
+6. `docs/history/refinement_v0_4.md` ve sonuç/manifest kaynakları.
 
 **Başka bilgisayara/yalnız sohbet ekranına aktarım:**
 `docs/handoff/SecretGuard_Claude_Devir_Paketi.zip` içindeki seçili kod, testler,

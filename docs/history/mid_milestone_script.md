@@ -1,13 +1,13 @@
 # SecretGuard — 19 Kasım ara değerlendirme içeriği
 
-> En güncel sürüm v0.4'tür: `docs/refinement_v0_4.md`. Yeni 172 dosyada aynı
+> En güncel sürüm v0.4'tür: `docs/history/refinement_v0_4.md`. Yeni 172 dosyada aynı
 > girdilerde v0.3 filtreli F1 %44,70, v0.4 %50,90; entropili mod %53,64.
 > Önceki v0.3 değerlendirme bölümü v0.4 geliştirmesinde kullanıldı.
 > Aşağıdaki tarihsel taslak sunum dosyasına dönüştürülmeden bu sonuçlarla yenilenmeli.
 
 > Sürüm notu (17 Kasım): Aşağıdaki ilk taslak v0.2 sonuçlarına aittir. Güncel motor
 > v0.3'tür; yeni geliştirme, 736 dosyalı değerlendirme ve AI yeniden ölçümü
-> `docs/refinement_v0_3.md` içinde kayıtlıdır. v0.2 tablolarını güncel motor sonucu
+> `docs/history/refinement_v0_3.md` içinde kayıtlıdır. v0.2 tablolarını güncel motor sonucu
 > olarak kullanma. Canlı demo/dört indirme v0.2'de; yeni karşılaştırma ve AI ekranları
 > ile iki CSV v0.3'te doğrulandı. Slayt dosyası hazırlanırken bu güncellemeler işlenmeli.
 

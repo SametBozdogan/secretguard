@@ -1,7 +1,7 @@
 # SecretGuard — BİL420 project instructions
 
 This folder contains the user's SecretGuard university cybersecurity project.
-Start with `docs/CLAUDE_HANDOFF.md`, then `docs/FINAL_WORK_PLAN.md`.
+Start with `docs/claude/CLAUDE_HANDOFF.md`, then `docs/claude/FINAL_WORK_PLAN.md`.
 Communicate in Turkish. User wants a finished, tested application, final demo/slides,
 and the required 8–10-page report, within the approved scope.
 

@@ -80,10 +80,24 @@ Belge üreticileri ayrı bir araç klasörü kullanır (`.work-docs/`, depoya da
 `pptxgenjs@3.12.0` (npm) ve `python-pptx`, `python-docx`, `matplotlib` (pip). PDF dışa
 aktarımı yerel Microsoft Office ile yapılır.
 
+## Depo yapısı
+
+| Klasör | İçerik |
+|---|---|
+| `secretguard/` | Tarayıcı motoru (`scanner.py`), CLI, değerlendirme ve karşılaştırma modülleri |
+| `app.py`, `scripts/` | Streamlit arayüzü, başlatıcı ve harici araç kurulum betiği |
+| `tests/` | Birim, regresyon ve AppTest testleri |
+| `examples/` | Sahte değerli demo klasörleri |
+| `experiments/` | Veri bölümü manifestleri, dondurma kayıtları, dondurulmuş motor kopyaları |
+| `results/` | Maskeli ölçüm sonuçları (JSON) ve arayüz kontrol ekran görüntüleri |
+| `docs/` | Final teslim belgeleri, çalışma kaydı ve tarihsel notlar (`docs/README.md`) |
+
+CredData, LLM ile üretilen örnekler ve araç ortamları depoya dahil değildir.
+
 ## Sınırlılıklar
 
 Final testte precision ~%59 (PEM dışı); yanlış alarmların çoğu test verisi ve arayüz
 metinleri. Ölçüm satır düzeyindedir. 1 MB üzeri, binary ve UTF-8 olmayan dosyalar atlanıp
 raporlanır. Test klasörleri ve zayıf parolalar bilinçli olarak elenmez. AI deneyi (15 çıktı)
 küçük bir örneklemdir; v0.3–v0.5'in 5/5 sonucu bilinen örneklerde yeniden ölçümdür.
-Geçmiş sürüm ayrıntıları: `docs/refinement_v0_3.md`, `docs/refinement_v0_4.md`.
+Geçmiş sürüm ayrıntıları: `docs/history/refinement_v0_3.md`, `docs/history/refinement_v0_4.md`.

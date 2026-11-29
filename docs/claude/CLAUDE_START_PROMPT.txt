@@ -2,7 +2,7 @@ Bu klasördeki BİL420 SecretGuard projesini devralıp final teslimine hazırlam
 Proje kökü C:\Users\Samet\bil420-project. Bu görev arXivisual projesiyle ilgili değil;
 arXivisual-main, arXivisual-pdf.zip ve NVIDIA Corporation klasörlerine dokunma.
 
-Önce sırasıyla CLAUDE.md, docs/CLAUDE_HANDOFF.md ve docs/FINAL_WORK_PLAN.md dosyalarını
+Önce sırasıyla CLAUDE.md, docs/claude/CLAUDE_HANDOFF.md ve docs/claude/FINAL_WORK_PLAN.md dosyalarını
 tam oku. Ardından proje önerisi PDF'sini, ders dosyasının final teslim sayfalarını,
 güncel motor/arayüzü ve v0.4 deney kayıtlarını incele. Veri setini veya tüm klasörü
 gelişigüzel tarama: yeni değerlendirme verilerini tuning sırasında görmemeliyiz.
