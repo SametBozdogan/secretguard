@@ -154,6 +154,8 @@ Notlarda her slaydın süresi yazılı; `KONUSMA_VE_DEMO_NOTLARI.md` 4:00 süre 
 kartlar, tablo, grafik etiketleri, bölüm adları "Sunum"/"Yedek") Türkçeye çevrildi; ondalıklar
 virgülle. Sayılar aynı JSON dosyalarından okunuyor, içerik değişmedi. 13 slayt PowerPoint'ten
 görüntü olarak kontrol edildi; taşan üç metin kısaltıldı. PPTX ve PDF yeniden üretildi.
+Aynı gün kullanıcı isteğiyle yedek slaytlar çıkarıldı: deste artık **6 slayt** (soru-cevap için
+ayrı slayt yok). Yedek slayt fonksiyonları `build_slides.js` içinde duruyor ama desteye eklenmiyor.
 
 ## 8. Git (tamamlandı, yerel)
 

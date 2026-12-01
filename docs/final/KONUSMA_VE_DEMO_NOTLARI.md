@@ -1,8 +1,7 @@
 # SecretGuard — final sunum konuşma ve demo notları (5 dk: 4 dk sunum + 1 dk soru)
 
-Slaytlar ve konuşma Türkçe. Desteden yalnız **ilk 6 slayt** anlatılır; demo 3. slaytta.
-7. slayttan sonrası "Backup": yalnız soru gelirse açılır. Her slaydın tam konuşma metni
-PPTX'in konuşmacı notlarında, süresiyle birlikte yazılı.
+Slaytlar ve konuşma Türkçe. Deste **6 slayt**; demo 3. slaytta. Soru-cevap için ayrı slayt yok.
+Her slaydın tam konuşma metni PPTX'in konuşmacı notlarında, süresiyle birlikte yazılı.
 
 ## Süre planı (toplam 4:00)
 
@@ -49,17 +48,14 @@ Beklenen sayılar `tests/test_demo_methods.py` ile sabit:
 
 ## 1 dakikalık soru-cevap için kısa cevaplar
 
-Cevaplar 15–20 saniye olmalı; ayrıntı gerekirse ilgili yedek slaydı aç.
+Cevaplar 15–20 saniye olmalı; sayılar gerekirse 5. slayttaki grafiğe dön.
 
 - **Neden Gitleaks'ten düşük precision?** Gitleaks bilinen biçimlere odaklanıyor, genel
   parolaları bırakıyor. Biz kaçırmamayı önceledik; yanlış alarmların çoğu test verisi.
-  (Yedek: "Where it still fails".)
 - **v0.5 gerçekten daha mı iyi?** Aynı 657 dosyada evet ama az: +14 TP, −5 FP.
-  (Yedek: "Final changes, measured on identical inputs".)
 - **Testi gördükten sonra değiştirdin mi?** Hayır; bölüm önceden ayrıldı, kod hash ile
   donduruldu, test bir kez çalıştı.
 - **Neden test klasörlerini dışlamıyorsun?** Gerçek sızıntılar oralarda da olur; skor artar
   ama risk gizlenir.
 - **AI sonucu bağımsız mı?** Hayır; örnekleri önceden gördüm, etiketler bağımsız insan değil.
-  (Yedek: "LLM code: 4 of 15 files embed a credential".)
 - **Anahtarlar gerçek mi?** Doğrulama yapmıyoruz; bulgu "incelenmesi gereken aday" demek.

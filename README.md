@@ -70,7 +70,7 @@ Harici araçlar: `python scripts/run_comparison.py` detect-secrets 1.5.0'ı kura
 
 | Dosya | İçerik |
 |---|---|
-| `docs/final/SecretGuard_Final_Sunumu.pptx` / `.pdf` | 4 dk sunum: 6 slayt (canlı demo dahil) + 7 yedek slayt; Türkçe slaytlar ve konuşmacı notları |
+| `docs/final/SecretGuard_Final_Sunumu.pptx` / `.pdf` | 4 dk sunum: 6 slayt (canlı demo dahil); Türkçe slaytlar ve konuşmacı notları |
 | `docs/final/SecretGuard_Final_Rapor.docx` / `.pdf` | 8 sayfalık Türkçe final rapor |
 | `docs/final/KONUSMA_VE_DEMO_NOTLARI.md` | Süre planı, demo adımları, olası sorular |
 | `docs/final/build_slides.js`, `build_report.py`, `export_pdf.ps1` | Belgeleri sonuç dosyalarından yeniden üretir |

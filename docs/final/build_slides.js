@@ -322,8 +322,7 @@ s.addNotes("Sunum burada biter. Aşağıdaki slaytlar yalnız soru gelirse açı
 pres.addSection({ title: "Sunum" });
 SECTION = "Sunum";
 [slide1, slide3, slide11, slide6, slide7, slide12].forEach((make) => make());
-pres.addSection({ title: "Yedek" });
-SECTION = "Yedek";
-[backupDivider, slide4, slide8, slide9, slide10, slide5, slide2].forEach((make) => make());
+// Backup slides (backupDivider, slide4, slide8, slide9, slide10, slide5, slide2) are no longer
+// included: the 5-minute slot has no separate Q&A slides. The functions are kept for reuse.
 const out = path.join(__dirname, "SecretGuard_Final_Sunumu.pptx");
 pres.writeFile({ fileName: out }).then(async () => { await applyTheme(out, THEME); console.log("Wrote", out); });
