@@ -1,6 +1,6 @@
 # SecretGuard — final sunum konuşma ve demo notları (5 dk: 4 dk sunum + 1 dk soru)
 
-Slaytlar İngilizce, konuşma Türkçe. Desteden yalnız **ilk 6 slayt** anlatılır; demo 3. slaytta.
+Slaytlar ve konuşma Türkçe. Desteden yalnız **ilk 6 slayt** anlatılır; demo 3. slaytta.
 7. slayttan sonrası "Backup": yalnız soru gelirse açılır. Her slaydın tam konuşma metni
 PPTX'in konuşmacı notlarında, süresiyle birlikte yazılı.
 

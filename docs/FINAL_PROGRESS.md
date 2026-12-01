@@ -150,6 +150,11 @@ final sonuç, sonuç + LLM kodu) ve "Backup" ayracından sonra 7 yedek slayt (so
 Notlarda her slaydın süresi yazılı; `KONUSMA_VE_DEMO_NOTLARI.md` 4:00 süre planı ve 3 adımlı
 1:20'lik demoya göre yeniden yazıldı. Rapor değişmedi. Sesli prova henüz yapılmadı.
 
+**Güncelleme (1 Aralık):** Kullanıcı sunumu Türkçe yapacak. Tüm slayt metinleri (başlıklar,
+kartlar, tablo, grafik etiketleri, bölüm adları "Sunum"/"Yedek") Türkçeye çevrildi; ondalıklar
+virgülle. Sayılar aynı JSON dosyalarından okunuyor, içerik değişmedi. 13 slayt PowerPoint'ten
+görüntü olarak kontrol edildi; taşan üç metin kısaltıldı. PPTX ve PDF yeniden üretildi.
+
 ## 8. Git (tamamlandı, yerel)
 
 - `git init -b main`; açık izin listesiyle 119 dosya. `.gitattributes` (`* -text`) baytları
