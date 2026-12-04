@@ -455,7 +455,8 @@ for ref in [
 ]:
     p = doc.add_paragraph(ref, style='List Number'); p.paragraph_format.space_after = Pt(1)
     for r in p.runs: r.font.size = Pt(9.5)
-para('Kod, testler, manifestler, dondurma kayıtları ve maskeli sonuç dosyaları proje klasöründedir; yeniden üretim '
+para('Kod, testler, manifestler, dondurma kayıtları ve maskeli sonuç dosyaları https://github.com/SametBozdogan/secretguard '
+     'deposundadır (CredData verisi depoya dahil değildir); yeniden üretim '
      'komutları README.md ve docs/FINAL_PROGRESS.md içinde verilmiştir.', size=9, italic=True)
 
 target = OUT / 'SecretGuard_Final_Rapor.docx'

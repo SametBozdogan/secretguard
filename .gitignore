@@ -28,3 +28,6 @@ docs/CLAUDE_HANDOFF_AUDIT.json
 results/*
 !results/*.json
 !results/ui_checks/
+
+# Local copy of the file uploaded for submission (same as docs/final/SecretGuard_Final_Rapor.pdf)
+teslim/
