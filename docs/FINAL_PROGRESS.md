@@ -157,6 +157,11 @@ görüntü olarak kontrol edildi; taşan üç metin kısaltıldı. PPTX ve PDF y
 Aynı gün kullanıcı isteğiyle yedek slaytlar çıkarıldı: deste artık **6 slayt** (soru-cevap için
 ayrı slayt yok). Yedek slayt fonksiyonları `build_slides.js` içinde duruyor ama desteye eklenmiyor.
 
+**Güncelleme (5 Aralık, rapor teslimi):** Raporun anlatımı sadeleştirildi (birinci tekil şahıs,
+kısa cümleler); tablolar, şekiller ve sayılar değişmedi. Sona "Yapay zekâ kullanımı beyanı"
+bölümü eklendi; GitHub adresi kaynakçada. Rapor 8 sayfa. Yüklenecek kopya:
+`teslim/SecretGuard_Final_Rapor_Samet_Bozdogan_211101009.pdf` (git dışı, PDF'in birebir kopyası).
+
 ## 8. Git (tamamlandı, yerel)
 
 - `git init -b main`; açık izin listesiyle 119 dosya. `.gitattributes` (`* -text`) baytları
